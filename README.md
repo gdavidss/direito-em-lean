@@ -4,7 +4,7 @@ All of Brazilian federal law is loaded into Lean 4 as data and checked for cross
 
 The same repository proves, for every input, what the 2026 income tax reform (Lei 15.270/2025) does.
 
-Page (Portuguese): [movimento-cibernetico-brasileiro.gdavidss.chatgpt.site/pesquisa/lei](https://movimento-cibernetico-brasileiro.gdavidss.chatgpt.site/pesquisa/lei)
+Page (Portuguese), on the site of the Movimento Cibernético Brasileiro: `/pesquisa/lei` ([source](https://github.com/gdavidss/mcbr/blob/main/site/content/lei.html)).
 
 This replicates, for Brazil, Lexifina's [formalization of US Title 26](https://lexifina.com/blog/formalizing-the-us-tax-code), which found 138 faults in the Internal Revenue Code. The legal texts come from Lexifina's public-domain [brazil-law](https://github.com/lexifina/brazil-law) history.
 
