@@ -1,0 +1,1435 @@
+[
+ {
+  "id": 29,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lc-70-1991/art-12/par-1",
+  "citing_act": "Contribuição para o Financiamento da Seguridade Social - Cofins (Lei Complementar nº 70, de 30 de dezembro de 1991)",
+  "citing_words": [
+   "lc-70-1991/art-12: Sem prejuízo do disposto na legislação em vigor, as instituições financeiras, as sociedades corretoras e distribuidoras de títulos e valores mobiliários, as sociedades de investimento e as de arrendamento mercantil, os agentes do Sistema Financeiro da Habitação, as bolsas de valores, de mercadorias, de futuros e instituições assemelhadas e seus associados, e as empresas administradoras de cartões ",
+   "lc-70-1991/art-12/par-1: As informações recebidas nos termos deste artigo aplica-se o disposto no § 7º do art. 38 da Lei n° 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "§ 7º do art. 38",
+  "target": "lei-4595-1964/art-38/par-7",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 66,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-12618-2012/art-17/par-2/inc-IV",
+  "citing_act": "Previdência complementar dos servidores públicos federais - Funpresp (Lei nº 12.618, de 30 de abril de 2012)",
+  "citing_words": [
+   "lei-12618-2012/art-17: O plano de custeio previsto no art. 18 da Lei Complementar nº 109, de 29 de maio de 2001, discriminará o percentual da contribuição do participante e do patrocinador, conforme o caso, para cada um dos benefícios previstos no plano de benefícios, observado o disposto no art. 6º da Lei Complementar nº 108, de 29 de maio de 2001.",
+   "lei-12618-2012/art-17/par-2: As contribuições extraordinárias a que se refere o § 1º serão vertidas nas seguintes hipóteses:",
+   "lei-12618-2012/art-17/par-2/inc-IV: aposentadoria das mulheres, na hipótese da alínea \"a\" do inciso III do § 1º do art. 40 da Constituição Federal; e"
+  ],
+  "phrase": "alínea \"a\" do inciso III do § 1º do art. 40",
+  "target": "cf/art-40/par-1/inc-III/ali-a",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial"
+ },
+ {
+  "id": 107,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lc-141-2012/art-25",
+  "citing_act": "Aplicação mínima em ações e serviços públicos de saúde (Lei Complementar nº 141, de 13 de janeiro de 2012)",
+  "citing_words": [
+   "lc-141-2012/art-25: Eventual diferença que implique o não atendimento, em determinado exercício, dos recursos mínimos previstos nesta Lei Complementar deverá, observado o disposto no inciso II do parágrafo único do art. 160 da Constituição Federal, ser acrescida ao montante mínimo do exercício subsequente ao da apuração da diferença, sem prejuízo do montante mínimo do exercício de referência e das sanções cabíveis."
+  ],
+  "phrase": "inciso II do parágrafo único do art. 160",
+  "target": "cf/art-160/par-unico/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos."
+ },
+ {
+  "id": 108,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lc-141-2012/art-26",
+  "citing_act": "Aplicação mínima em ações e serviços públicos de saúde (Lei Complementar nº 141, de 13 de janeiro de 2012)",
+  "citing_words": [
+   "lc-141-2012/art-26: Para fins de efetivação do disposto no inciso II do parágrafo único do art. 160 da Constituição Federal, o condicionamento da entrega de recursos poderá ser feito mediante exigência da comprovação de aplicação adicional do percentual mínimo que deixou de ser aplicado em ações e serviços públicos de saúde no exercício imediatamente anterior, apurado e divulgado segundo as normas estatuídas nesta Le"
+  ],
+  "phrase": "inciso II do parágrafo único do art. 160",
+  "target": "cf/art-160/par-unico/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos."
+ },
+ {
+  "id": 109,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lc-141-2012/art-26/par-1",
+  "citing_act": "Aplicação mínima em ações e serviços públicos de saúde (Lei Complementar nº 141, de 13 de janeiro de 2012)",
+  "citing_words": [
+   "lc-141-2012/art-26: Para fins de efetivação do disposto no inciso II do parágrafo único do art. 160 da Constituição Federal, o condicionamento da entrega de recursos poderá ser feito mediante exigência da comprovação de aplicação adicional do percentual mínimo que deixou de ser aplicado em ações e serviços públicos de saúde no exercício imediatamente anterior, apurado e divulgado segundo as normas estatuídas nesta Le",
+   "lc-141-2012/art-26/par-1: No caso de descumprimento dos percentuais mínimos pelos Estados, pelo Distrito Federal e pelos Municípios, verificado a partir da fiscalização dos Tribunais de Contas ou das informações declaradas e homologadas na forma do sistema eletrônico instituído nesta Lei Complementar, a União e os Estados poderão restringir, a título de medida preliminar, o repasse dos recursos referidos nos incisos II e I"
+  ],
+  "phrase": "inciso II do parágrafo único do art. 160",
+  "target": "cf/art-160/par-unico/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos."
+ },
+ {
+  "id": 110,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lc-141-2012/art-39/par-1/inc-VI",
+  "citing_act": "Aplicação mínima em ações e serviços públicos de saúde (Lei Complementar nº 141, de 13 de janeiro de 2012)",
+  "citing_words": [
+   "lc-141-2012/art-39: Sem prejuízo das atribuições próprias do Poder Legislativo e do Tribunal de Contas de cada ente da Federação, o Ministério da Saúde manterá sistema de registro eletrônico centralizado das informações de saúde referentes aos orçamentos públicos da União, dos Estados, do Distrito Federal e dos Municípios, incluída sua execução, garantido o acesso público às informações.",
+   "lc-141-2012/art-39/par-1: O Sistema de Informação sobre Orçamento Público em Saúde (Siops), ou outro sistema que venha a substituí-lo, será desenvolvido com observância dos seguintes requisitos mínimos, além de outros estabelecidos pelo Ministério da Saúde mediante regulamento:",
+   "lc-141-2012/art-39/par-1/inc-VI: integração, mediante processamento automático, das informações do Siops ao sistema eletrônico centralizado de controle das transferências da União aos demais entes da Federação mantido pelo Ministério da Fazenda, para fins de controle das disposições do inciso II do parágrafo único do art. 160 da Constituição Federal e do art. 25 da Lei Complementar nº 101, de 4 de maio de 2000."
+  ],
+  "phrase": "inciso II do parágrafo único do art. 160",
+  "target": "cf/art-160/par-unico/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos."
+ },
+ {
+  "id": 111,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-14113-2020/art-14/par-1/inc-IV",
+  "citing_act": "Fundo de Manutenção e Desenvolvimento da Educação Básica - Fundeb (Lei nº 14.113, de 25 de dezembro de 2020)",
+  "citing_words": [
+   "lei-14113-2020/art-14: A complementação-VAAR será distribuída às redes públicas de ensino que cumprirem as condicionalidades e apresentarem melhoria dos indicadores referidos no inciso III do caput do art. 5º desta Lei.",
+   "lei-14113-2020/art-14/par-1: As condicionalidades referidas no caput deste artigo contemplarão:",
+   "lei-14113-2020/art-14/par-1/inc-IV: regime de colaboração entre Estado e Município formalizado na legislação estadual e em execução, nos termos do inciso II do parágrafo único do art. 158 da Constituição Federal e do art. 3º da Emenda Constitucional nº 108, de 26 de agosto de 2020;"
+  ],
+  "phrase": "inciso II do parágrafo único do art. 158",
+  "target": "cf/art-158/par-unico/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Pertencem aos Municípios:"
+ },
+ {
+  "id": 140,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4728-1965/art-3/inc-II",
+  "citing_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "citing_words": [
+   "lei-4728-1965/art-3: Compete ao Banco Central:",
+   "lei-4728-1965/art-3/inc-II: autorizar o funcionamento e fiscalizar as operações das sociedades corretoras membros das Bôlsas de Valôres (arts. 8º e 9°) e das sociedades de investimento;"
+  ],
+  "phrase": "arts. 8º e 9°",
+  "target": "lei-4728-1965/art-9",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": "wrong-level",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 141,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4728-1965/art-29/inc-V",
+  "citing_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "citing_words": [
+   "lei-4728-1965/art-29: Compete ao Banco Central autorizar a constituição de bancos de investimento de natureza privada cujas operações e condições de funcionamento serão reguladas pelo Conselho Monetário Nacional, prevendo:",
+   "lei-4728-1965/art-29/inc-V: a permissão para administração dos fundos em condomínio de que trata o art. 50;"
+  ],
+  "phrase": "art. 50",
+  "target": "lei-4728-1965/art-50",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 142,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4728-1965/art-53/par-2/ali-c",
+  "citing_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "citing_words": [
+   "lei-4728-1965/art-53: Está sujeito ao desconto do impôsto de renda na fonte, à razão de 15% (quinze por cento) o deságio concedido na venda, ou colocação no mercado por pessoa jurídica a pessoa física, de debêntures ou obrigações ao portador, letras de câmbio ou outros quaisquer títulos de crédito.",
+   "lei-4728-1965/art-53/par-2: Na circulação dos títulos referidos no presente artigo, o impôsto não incidirá na fonte nos deságios concedidos entre pessoas jurídicas, mas a primeira pessoa jurídica que vender ou revender o título a pessoa física deverá:",
+   "lei-4728-1965/art-53/par-2/ali-c: declarar no próprio título a retenção do impôsto nos têrmos da alínea a, e o montante do deságio sôbre o qual incidiu;"
+  ],
+  "phrase": "alínea a, e",
+  "target": "lei-4728-1965/art-53/par-1/ali-e",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Está sujeito ao desconto do impôsto de renda na fonte, à razão de 15% (quinze por cento) o deságio concedido na venda, ou colocação no mercado por pessoa jurídica a pessoa física, de debêntures ou obrigações ao portador, letras de câmbio ou outros quaisquer títulos de crédito."
+ },
+ {
+  "id": 144,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4728-1965/art-70/par-1",
+  "citing_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "citing_words": [
+   "lei-4728-1965/art-70: O impôsto de consumo, relativo a produto industrializado saído do estabelecimento produtor diretamente para depósito em armazém geral, poderá ser recolhido, mediante guia especial, na quinzena imediatamente subseqüente à sua saída do armazém geral.",
+   "lei-4728-1965/art-70/par-1: Para o transporte do produto até o armazém geral a que se destinar, o estabelecimento produtor remetente emitirá guia de trânsito, na forma do art. 54 da Lei n. 4.502, de 30 de novembro de 1964."
+  ],
+  "phrase": "art. 54",
+  "target": "lei-4502-1964/art-54",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 145,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4728-1965/art-70/par-4",
+  "citing_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "citing_words": [
+   "lei-4728-1965/art-70: O impôsto de consumo, relativo a produto industrializado saído do estabelecimento produtor diretamente para depósito em armazém geral, poderá ser recolhido, mediante guia especial, na quinzena imediatamente subseqüente à sua saída do armazém geral.",
+   "lei-4728-1965/art-70/par-4: Não terá aplicação êste artigo de lei nos casos do art. 26, incisos I e II, da Lei n. 4.502, de 30 de novembro de 1964."
+  ],
+  "phrase": "art. 26, incisos I e II",
+  "target": "lei-4502-1964/art-26/inc-II",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O recolhimento do impôsto far-se-á:"
+ },
+ {
+  "id": 146,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4728-1965/art-79",
+  "citing_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "citing_words": [
+   "lei-4728-1965/art-79: O art. 21 do Decreto-lei n. 2.627, de 26 de setembro de 1940, é acrescido do seguinte parágrafo: \"Parágrafo único. Nenhuma ação ou título que a represente poderá ostentar valor nominal inferior a Cr$1.000 (um mil cruzeiros)\"."
+  ],
+  "phrase": "Parágrafo único",
+  "target": "lei-4728-1965/art-79/par-unico",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O art. 21 do Decreto-lei n. 2.627, de 26 de setembro de 1940, é acrescido do seguinte parágrafo: \"Parágrafo único. Nenhuma ação ou título que a represente poderá ostentar valor nominal inferior a Cr$1.000 (um mil cruzeiros)\"."
+ },
+ {
+  "id": 179,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-123-2006/art-3/par-11",
+  "citing_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "citing_words": [
+   "lc-123-2006/art-3: Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte, a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, confo",
+   "lc-123-2006/art-3/par-11: Na hipótese de o Distrito Federal, os Estados e os respectivos Municípios adotarem um dos limites previstos nos incisos I e II do caput do art. 19 e no art. 20, caso a receita bruta auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolhe"
+  ],
+  "phrase": "incisos I e II do caput do art. 19",
+  "target": "lc-123-2006/art-19/inc-I",
+  "target_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação no Produto Interno Bruto brasileiro seja de até 1% (um por cento) poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na for"
+ },
+ {
+  "id": 180,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-123-2006/art-3/par-11",
+  "citing_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "citing_words": [
+   "lc-123-2006/art-3: Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte, a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, confo",
+   "lc-123-2006/art-3/par-11: Na hipótese de o Distrito Federal, os Estados e os respectivos Municípios adotarem um dos limites previstos nos incisos I e II do caput do art. 19 e no art. 20, caso a receita bruta auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolhe"
+  ],
+  "phrase": "incisos I e II do caput do art. 19",
+  "target": "lc-123-2006/art-19/inc-II",
+  "target_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei Complementar nº 155, de 2016",
+  "target_article_words": "Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação no Produto Interno Bruto brasileiro seja de até 1% (um por cento) poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na for"
+ },
+ {
+  "id": 184,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-123-2006/art-32/par-3",
+  "citing_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "citing_words": [
+   "lc-123-2006/art-32: As microempresas ou as empresas de pequeno porte excluídas do Simples Nacional sujeitar-se-ão, a partir do período em que se processarem os efeitos da exclusão, às normas de tributação aplicáveis às demais pessoas jurídicas.",
+   "lc-123-2006/art-32/par-3: Aplica-se o disposto no caput e no § 1º em relação ao ICMS e ao ISS à empresa impedida de recolher esses impostos na forma do Simples Nacional, em face da ultrapassagem dos limites a que se referem os incisos I e II do caput do art. 19, relativamente ao estabelecimento localizado na unidade da federação que os houver adotado."
+  ],
+  "phrase": "incisos I e II do caput do art. 19",
+  "target": "lc-123-2006/art-19/inc-I",
+  "target_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação no Produto Interno Bruto brasileiro seja de até 1% (um por cento) poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na for"
+ },
+ {
+  "id": 185,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-123-2006/art-32/par-3",
+  "citing_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "citing_words": [
+   "lc-123-2006/art-32: As microempresas ou as empresas de pequeno porte excluídas do Simples Nacional sujeitar-se-ão, a partir do período em que se processarem os efeitos da exclusão, às normas de tributação aplicáveis às demais pessoas jurídicas.",
+   "lc-123-2006/art-32/par-3: Aplica-se o disposto no caput e no § 1º em relação ao ICMS e ao ISS à empresa impedida de recolher esses impostos na forma do Simples Nacional, em face da ultrapassagem dos limites a que se referem os incisos I e II do caput do art. 19, relativamente ao estabelecimento localizado na unidade da federação que os houver adotado."
+  ],
+  "phrase": "incisos I e II do caput do art. 19",
+  "target": "lc-123-2006/art-19/inc-II",
+  "target_act": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional (Lei Complementar nº 123, de 14 de dezembro de 2006)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei Complementar nº 155, de 2016",
+  "target_article_words": "Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação no Produto Interno Bruto brasileiro seja de até 1% (um por cento) poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na for"
+ },
+ {
+  "id": 230,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-11101-2005/art-185",
+  "citing_act": "Lei de Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101, de 9 de fevereiro de 2005)",
+  "citing_words": [
+   "lei-11101-2005/art-185: Recebida a denúncia ou a queixa, observar-se-á o rito previsto nos arts. 531 a 540 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal."
+  ],
+  "phrase": "arts. 531 a 540",
+  "target": "dl-3689-1941/art-540",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 231,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11101-2005/art-199",
+  "citing_act": "Lei de Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101, de 9 de fevereiro de 2005)",
+  "citing_words": [
+   "lei-11101-2005/art-199: Não se aplica o disposto no art. 198 desta Lei às sociedades a que se refere o art. 187 da Lei nº 7.565, de 19 de dezembro de 1986."
+  ],
+  "phrase": "art. 187",
+  "target": "lei-7565-1986/art-187",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 236,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-101-2000/art-4/inc-I/ali-b",
+  "citing_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "citing_words": [
+   "lc-101-2000/art-4: A lei de diretrizes orçamentárias atenderá o disposto no § 2º do art. 165 da Constituição e:",
+   "lc-101-2000/art-4/inc-I: disporá também sobre:",
+   "lc-101-2000/art-4/inc-I/ali-b: critérios e forma de limitação de empenho, a ser efetivada nas hipóteses previstas na alínea b do inciso II deste artigo, no art. 9º e no inciso II do § 1º do art. 31;"
+  ],
+  "phrase": "alínea b do inciso II",
+  "target": "lc-101-2000/art-4/inc-II/ali-b",
+  "target_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "A lei de diretrizes orçamentárias atenderá o disposto no § 2º do art. 165 da Constituição e:"
+ },
+ {
+  "id": 238,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-101-2000/art-48-A",
+  "citing_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "citing_words": [
+   "lc-101-2000/art-48-A: Para os fins a que se refere o inciso II do parágrafo único do art. 48, os entes da Federação disponibilizarão a qualquer pessoa física ou jurídica o acesso a informações referentes a:."
+  ],
+  "phrase": "inciso II do parágrafo único do art. 48",
+  "target": "lc-101-2000/art-48/par-unico/inc-II",
+  "target_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório Resumido da Execução Orçamentária e"
+ },
+ {
+  "id": 241,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-101-2000/art-55/inc-III/ali-b/item-2",
+  "citing_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "citing_words": [
+   "lc-101-2000/art-55: O relatório conterá:",
+   "lc-101-2000/art-55/inc-III: demonstrativos, no último quadrimestre:",
+   "lc-101-2000/art-55/inc-III/ali-b: da inscrição em Restos a Pagar, das despesas:",
+   "lc-101-2000/art-55/inc-III/ali-b/item-2: empenhadas e não liquidadas, inscritas por atenderem a uma das condições do inciso II do art. 41;"
+  ],
+  "phrase": "inciso II do art. 41",
+  "target": "lc-101-2000/art-41/inc-II",
+  "target_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 243,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-101-2000/art-73-B",
+  "citing_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "citing_words": [
+   "lc-101-2000/art-73-B: Ficam estabelecidos os seguintes prazos para o cumprimento das determinações dispostas nos incisos II e III do parágrafo único do art. 48 e do art. 48-A:."
+  ],
+  "phrase": "incisos II e III do parágrafo único do art. 48",
+  "target": "lc-101-2000/art-48/par-unico/inc-II",
+  "target_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório Resumido da Execução Orçamentária e"
+ },
+ {
+  "id": 244,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-101-2000/art-73-B",
+  "citing_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "citing_words": [
+   "lc-101-2000/art-73-B: Ficam estabelecidos os seguintes prazos para o cumprimento das determinações dispostas nos incisos II e III do parágrafo único do art. 48 e do art. 48-A:."
+  ],
+  "phrase": "incisos II e III do parágrafo único do art. 48",
+  "target": "lc-101-2000/art-48/par-unico/inc-III",
+  "target_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório Resumido da Execução Orçamentária e"
+ },
+ {
+  "id": 245,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-101-2000/art-73-C",
+  "citing_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "citing_words": [
+   "lc-101-2000/art-73-C: O não atendimento, até o encerramento dos prazos previstos no art. 73-B, das determinações contidas nos incisos II e III do parágrafo único do art. 48 e no art. 48-A sujeita o ente à sanção prevista no inciso I do § 3º do art. 23."
+  ],
+  "phrase": "incisos II e III do parágrafo único do art. 48",
+  "target": "lc-101-2000/art-48/par-unico/inc-II",
+  "target_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório Resumido da Execução Orçamentária e"
+ },
+ {
+  "id": 246,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-101-2000/art-73-C",
+  "citing_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "citing_words": [
+   "lc-101-2000/art-73-C: O não atendimento, até o encerramento dos prazos previstos no art. 73-B, das determinações contidas nos incisos II e III do parágrafo único do art. 48 e no art. 48-A sujeita o ente à sanção prevista no inciso I do § 3º do art. 23."
+  ],
+  "phrase": "incisos II e III do parágrafo único do art. 48",
+  "target": "lc-101-2000/art-48/par-unico/inc-III",
+  "target_act": "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 4 de maio de 2000)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em meios eletrônicos de acesso público: os planos, orçamentos e leis de diretrizes orçamentárias; as prestações de contas e o respectivo parecer prévio; o Relatório Resumido da Execução Orçamentária e"
+ },
+ {
+  "id": 247,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10048-2000/art-6/inc-III",
+  "citing_act": "Atendimento prioritário (Lei nº 10.048, de 8 de novembro de 2000)",
+  "citing_words": [
+   "lei-10048-2000/art-6: A infração ao disposto nesta Lei sujeitará os responsáveis:",
+   "lei-10048-2000/art-6/inc-III: no caso das instituições financeiras, às penalidades previstas no art. 44, incisos I, II e III, da Lei nº 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "art. 44, incisos I, II e III",
+  "target": "lei-4595-1964/art-44",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 248,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10048-2000/art-6/inc-III",
+  "citing_act": "Atendimento prioritário (Lei nº 10.048, de 8 de novembro de 2000)",
+  "citing_words": [
+   "lei-10048-2000/art-6: A infração ao disposto nesta Lei sujeitará os responsáveis:",
+   "lei-10048-2000/art-6/inc-III: no caso das instituições financeiras, às penalidades previstas no art. 44, incisos I, II e III, da Lei nº 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "art. 44, incisos I, II e III",
+  "target": "lei-4595-1964/art-44/inc-I",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 249,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10048-2000/art-6/inc-III",
+  "citing_act": "Atendimento prioritário (Lei nº 10.048, de 8 de novembro de 2000)",
+  "citing_words": [
+   "lei-10048-2000/art-6: A infração ao disposto nesta Lei sujeitará os responsáveis:",
+   "lei-10048-2000/art-6/inc-III: no caso das instituições financeiras, às penalidades previstas no art. 44, incisos I, II e III, da Lei nº 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "art. 44, incisos I, II e III",
+  "target": "lei-4595-1964/art-44/inc-II",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 250,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10048-2000/art-6/inc-III",
+  "citing_act": "Atendimento prioritário (Lei nº 10.048, de 8 de novembro de 2000)",
+  "citing_words": [
+   "lei-10048-2000/art-6: A infração ao disposto nesta Lei sujeitará os responsáveis:",
+   "lei-10048-2000/art-6/inc-III: no caso das instituições financeiras, às penalidades previstas no art. 44, incisos I, II e III, da Lei nº 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "art. 44, incisos I, II e III",
+  "target": "lei-4595-1964/art-44/inc-III",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 252,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-132/inc-III/ali-c",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-132: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:",
+   "lei-11196-2005/art-132/inc-III: a partir do 1º (primeiro) dia do mês subseqüente ao da publicação desta Lei, em relação ao disposto:",
+   "lei-11196-2005/art-132/inc-III/ali-c: no art. 43 desta Lei, relativamente ao art. 3º e ao inciso XXVII do art. 10 da Lei nº 10.833, de 29 de dezembro de 2003;"
+  ],
+  "phrase": "inciso XXVII do art. 10",
+  "target": "lei-10833-2003/art-10/inc-XXVII",
+  "target_act": "",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": "Lei nº 11.196, de 2005",
+  "target_article_words": "Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1º a 8º:"
+ },
+ {
+  "id": 253,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-132/inc-III/ali-d",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-132: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:",
+   "lei-11196-2005/art-132/inc-III: a partir do 1º (primeiro) dia do mês subseqüente ao da publicação desta Lei, em relação ao disposto:",
+   "lei-11196-2005/art-132/inc-III/ali-d: nos arts. 37, 45, 66 e 106 a 108;"
+  ],
+  "phrase": "arts. 37, 45, 66 e 106 a 108",
+  "target": "lei-11196-2005/art-66",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 254,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-132/inc-III/ali-d",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-132: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:",
+   "lei-11196-2005/art-132/inc-III: a partir do 1º (primeiro) dia do mês subseqüente ao da publicação desta Lei, em relação ao disposto:",
+   "lei-11196-2005/art-132/inc-III/ali-d: nos arts. 37, 45, 66 e 106 a 108;"
+  ],
+  "phrase": "arts. 37, 45, 66 e 106 a 108",
+  "target": "lei-11196-2005/art-106",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 255,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-132/inc-III/ali-d",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-132: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:",
+   "lei-11196-2005/art-132/inc-III: a partir do 1º (primeiro) dia do mês subseqüente ao da publicação desta Lei, em relação ao disposto:",
+   "lei-11196-2005/art-132/inc-III/ali-d: nos arts. 37, 45, 66 e 106 a 108;"
+  ],
+  "phrase": "arts. 37, 45, 66 e 106 a 108",
+  "target": "lei-11196-2005/art-108",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 256,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-132/inc-IV/ali-b",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-132: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:",
+   "lei-11196-2005/art-132/inc-IV: a partir de 1º de janeiro de 2006, em relação ao disposto:",
+   "lei-11196-2005/art-132/inc-IV/ali-b: nos arts. 17 a 27, 31 e 32, 34, 70 a 75 e 76 a 90 desta Lei;"
+  ],
+  "phrase": "arts. 17 a 27, 31 e 32, 34, 70 a 75 e 76 a 90",
+  "target": "lei-11196-2005/art-27",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 257,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-132/inc-V/ali-c",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-132: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:",
+   "lei-11196-2005/art-132/inc-V: a partir do 1º (primeiro) dia do 4º (quarto) mês subseqüente ao da publicação desta Lei, em relação ao disposto:",
+   "lei-11196-2005/art-132/inc-V/ali-c: nos arts. 47 e 48, 51, 56 a 59, 60 a 62, 64 e 65;"
+  ],
+  "phrase": "arts. 47 e 48, 51, 56 a 59, 60 a 62, 64 e 65",
+  "target": "lei-11196-2005/art-60",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 258,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-22/inc-II",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-22: Os dispêndios e pagamentos de que tratam os arts. 17 a 20 desta Lei:",
+   "lei-11196-2005/art-22/inc-II: somente poderão ser deduzidos se pagos a pessoas físicas ou jurídicas residentes e domiciliadas no País, ressalvados os mencionados nos incisos V e VI do caput do art. 17 desta Lei."
+  ],
+  "phrase": "incisos V e VI do caput do art. 17",
+  "target": "lei-11196-2005/art-17/inc-V",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "A pessoa jurídica poderá usufruir dos seguintes incentivos fiscais:"
+ },
+ {
+  "id": 259,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-26",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-26: O disposto neste Capítulo não se aplica às pessoas jurídicas que utilizarem os benefícios de que tratam as Leis nºs 8.248, de 23 de outubro de 1991, 8.387, de 30 de dezembro de 1991, e 10.176, de 11 de janeiro de 2001, observado o art. 27 desta Lei."
+  ],
+  "phrase": "art. 27",
+  "target": "lei-11196-2005/art-27",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 260,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-36",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-36: Fica o Ministro da Fazenda autorizado a instituir, por prazo certo, mecanismo de ajuste para fins de determinação de preços de transferência, relativamente ao que dispõe o caput do art. 19 da Lei nº 9.430, de 27 de dezembro de 1996, bem como aos métodos de cálculo que especificar, aplicáveis à exportação, de forma a reduzir impactos relativos à apreciação da moeda nacional em relação a outras moed"
+  ],
+  "phrase": "caput do art. 19",
+  "target": "lei-9430-1996/art-19",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 261,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-36/par-unico",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-36: Fica o Ministro da Fazenda autorizado a instituir, por prazo certo, mecanismo de ajuste para fins de determinação de preços de transferência, relativamente ao que dispõe o caput do art. 19 da Lei nº 9.430, de 27 de dezembro de 1996, bem como aos métodos de cálculo que especificar, aplicáveis à exportação, de forma a reduzir impactos relativos à apreciação da moeda nacional em relação a outras moed",
+   "lei-11196-2005/art-36/par-unico: O Secretário-Geral da Receita Federal do Brasil poderá determinar a aplicação do mecanismo de ajuste de que trata o caput deste artigo às hipóteses referidas no art. 45 da Lei nº 10.833, de 29 de dezembro de 2003."
+  ],
+  "phrase": "art. 45",
+  "target": "lei-10833-2003/art-45",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 262,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-65",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-65: Nas vendas efetuadas por produtor, fabricante ou importador estabelecido fora da ZFM dos produtos relacionados nos incisos I a VII do § 1º do art. 2º da Lei nº 10.833, de 29 de dezembro de 2003, destinadas ao consumo ou industrialização na ZFM, aplica-se o disposto no art. 2º da Lei nº 10.996, de 15 de dezembro de 2004."
+  ],
+  "phrase": "incisos I a VII do § 1º do art. 2º",
+  "target": "lei-10833-2003/art-2/par-1/inc-VII",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Para determinação do valor da COFINS aplicar-se-á, sobre a base de cálculo apurada conforme o disposto no art. 1º, a alíquota de 7,6% (sete inteiros e seis décimos por cento)."
+ },
+ {
+  "id": 263,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-65/par-4/inc-I",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-65: Nas vendas efetuadas por produtor, fabricante ou importador estabelecido fora da ZFM dos produtos relacionados nos incisos I a VII do § 1º do art. 2º da Lei nº 10.833, de 29 de dezembro de 2003, destinadas ao consumo ou industrialização na ZFM, aplica-se o disposto no art. 2º da Lei nº 10.996, de 15 de dezembro de 2004.",
+   "lei-11196-2005/art-65/par-4: Para os efeitos do § 2º deste artigo, a Contribuição para o PIS/Pasep e a Cofins serão apuradas mediante a aplicação das alíquotas de que trata o § 1º deste artigo sobre:",
+   "lei-11196-2005/art-65/par-4/inc-I: o valor-base de que trata o art. 58-L da Lei nº 10.833, de 29 de dezembro de 2003, no caso do inciso VI do § 1º deste artigo;"
+  ],
+  "phrase": "art. 58-L",
+  "target": "lei-10833-2003/art-58-L",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 264,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-65/par-4/inc-I",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-65: Nas vendas efetuadas por produtor, fabricante ou importador estabelecido fora da ZFM dos produtos relacionados nos incisos I a VII do § 1º do art. 2º da Lei nº 10.833, de 29 de dezembro de 2003, destinadas ao consumo ou industrialização na ZFM, aplica-se o disposto no art. 2º da Lei nº 10.996, de 15 de dezembro de 2004.",
+   "lei-11196-2005/art-65/par-4: Para os efeitos do § 2º deste artigo, a Contribuição para o PIS/Pasep e a Cofins serão apuradas mediante a aplicação das alíquotas de que trata o § 1º deste artigo sobre:",
+   "lei-11196-2005/art-65/par-4/inc-I: o valor-base de que trata o art. 58-L da Lei nº 10.833, de 29 de dezembro de 2003, no caso do inciso VI do § 1º deste artigo;"
+  ],
+  "phrase": "inciso VI do § 1º",
+  "target": "lei-11196-2005/art-65/par-1/inc-VI",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": null,
+  "target_article_words": "Nas vendas efetuadas por produtor, fabricante ou importador estabelecido fora da ZFM dos produtos relacionados nos incisos I a VII do § 1º do art. 2º da Lei nº 10.833, de 29 de dezembro de 2003, destinadas ao consumo ou industrialização na ZFM, aplica-se o disposto no art. 2º da Lei nº 10.996, de 15"
+ },
+ {
+  "id": 265,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-11196-2005/art-65/par-4/inc-II",
+  "citing_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "citing_words": [
+   "lei-11196-2005/art-65: Nas vendas efetuadas por produtor, fabricante ou importador estabelecido fora da ZFM dos produtos relacionados nos incisos I a VII do § 1º do art. 2º da Lei nº 10.833, de 29 de dezembro de 2003, destinadas ao consumo ou industrialização na ZFM, aplica-se o disposto no art. 2º da Lei nº 10.996, de 15 de dezembro de 2004.",
+   "lei-11196-2005/art-65/par-4: Para os efeitos do § 2º deste artigo, a Contribuição para o PIS/Pasep e a Cofins serão apuradas mediante a aplicação das alíquotas de que trata o § 1º deste artigo sobre:",
+   "lei-11196-2005/art-65/par-4/inc-II: a quantidade de unidades de produtos vendidos pelo produtor, fabricante ou importador, no caso dos incisos I e VII do § 1º deste artigo;"
+  ],
+  "phrase": "incisos I e VII do § 1º",
+  "target": "lei-11196-2005/art-65/par-1/inc-VII",
+  "target_act": "Lei do Bem: REPES, RECAP, inclusão digital e incentivos à inovação tecnológica (Lei nº 11.196, de 21 de novembro de 2005)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": null,
+  "target_article_words": "Nas vendas efetuadas por produtor, fabricante ou importador estabelecido fora da ZFM dos produtos relacionados nos incisos I a VII do § 1º do art. 2º da Lei nº 10.833, de 29 de dezembro de 2003, destinadas ao consumo ou industrialização na ZFM, aplica-se o disposto no art. 2º da Lei nº 10.996, de 15"
+ },
+ {
+  "id": 282,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/ali-l",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/ali-l: declaração em que se defina a parcela do preço de que trata o inciso II, do art. 39;"
+  ],
+  "phrase": "inciso II, do art. 39",
+  "target": "lei-4591-1964/art-39/inc-II",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Nas incorporações em que a aquisição do terreno se der com pagamento total ou parcial em unidades a serem construídas, deverão ser discriminadas em todos os documentos de ajuste:"
+ },
+ {
+  "id": 283,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-9",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-9: Oficial do Registro de Imóveis não responde pela exatidão dos documentos que lhe forem apresentados para arquivamento em obediência ao disposto nas alíneas e, g, h, l, e p dêste artigo, desde que assinados pelo profissional responsável pela obra."
+  ],
+  "phrase": "alíneas e, g, h, l, e",
+  "target": "lei-4591-1964/art-32/par-1/ali-e",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 284,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-9",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-9: Oficial do Registro de Imóveis não responde pela exatidão dos documentos que lhe forem apresentados para arquivamento em obediência ao disposto nas alíneas e, g, h, l, e p dêste artigo, desde que assinados pelo profissional responsável pela obra."
+  ],
+  "phrase": "alíneas e, g, h, l, e",
+  "target": "lei-4591-1964/art-32/par-1/ali-g",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 285,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-9",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-9: Oficial do Registro de Imóveis não responde pela exatidão dos documentos que lhe forem apresentados para arquivamento em obediência ao disposto nas alíneas e, g, h, l, e p dêste artigo, desde que assinados pelo profissional responsável pela obra."
+  ],
+  "phrase": "alíneas e, g, h, l, e",
+  "target": "lei-4591-1964/art-32/par-1/ali-h",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 286,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-9",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-9: Oficial do Registro de Imóveis não responde pela exatidão dos documentos que lhe forem apresentados para arquivamento em obediência ao disposto nas alíneas e, g, h, l, e p dêste artigo, desde que assinados pelo profissional responsável pela obra."
+  ],
+  "phrase": "alíneas e, g, h, l, e",
+  "target": "lei-4591-1964/art-32/par-1/ali-l",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 287,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-10",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-10: As plantas do projeto aprovado (alínea d dêste artigo) poderão ser apresentadas em cópia autenticada pelo profissional responsável pela obra, acompanhada de cópia da licença de construção."
+  ],
+  "phrase": "alínea d",
+  "target": "lei-4591-1964/art-32/par-1/ali-d",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 288,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-13",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-13: Na incorporação sobre imóvel objeto de imissão na posse registrada conforme item 36 do inciso I do art. 167 da Lei no 6.015, de 31 de dezembro de 1973, fica dispensada a apresentação, relativamente ao ente público, dos documentos mencionados nas alíneas a, b, c, f e o deste artigo, devendo o incorporador celebrar contrato de cessão de posse com os adquirentes das unidades autônomas, aplicando-se a"
+  ],
+  "phrase": "alíneas a, b, c, f e o",
+  "target": "lei-4591-1964/art-32/par-1/ali-a",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 289,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-13",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-13: Na incorporação sobre imóvel objeto de imissão na posse registrada conforme item 36 do inciso I do art. 167 da Lei no 6.015, de 31 de dezembro de 1973, fica dispensada a apresentação, relativamente ao ente público, dos documentos mencionados nas alíneas a, b, c, f e o deste artigo, devendo o incorporador celebrar contrato de cessão de posse com os adquirentes das unidades autônomas, aplicando-se a"
+  ],
+  "phrase": "alíneas a, b, c, f e o",
+  "target": "lei-4591-1964/art-32/par-1/ali-b",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 290,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-13",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-13: Na incorporação sobre imóvel objeto de imissão na posse registrada conforme item 36 do inciso I do art. 167 da Lei no 6.015, de 31 de dezembro de 1973, fica dispensada a apresentação, relativamente ao ente público, dos documentos mencionados nas alíneas a, b, c, f e o deste artigo, devendo o incorporador celebrar contrato de cessão de posse com os adquirentes das unidades autônomas, aplicando-se a"
+  ],
+  "phrase": "alíneas a, b, c, f e o",
+  "target": "lei-4591-1964/art-32/par-1/ali-c",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 291,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-13",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-13: Na incorporação sobre imóvel objeto de imissão na posse registrada conforme item 36 do inciso I do art. 167 da Lei no 6.015, de 31 de dezembro de 1973, fica dispensada a apresentação, relativamente ao ente público, dos documentos mencionados nas alíneas a, b, c, f e o deste artigo, devendo o incorporador celebrar contrato de cessão de posse com os adquirentes das unidades autônomas, aplicando-se a"
+  ],
+  "phrase": "alíneas a, b, c, f e o",
+  "target": "lei-4591-1964/art-32/par-1/ali-f",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 292,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-32/par-13",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-32: O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:",
+   "lei-4591-1964/art-32/par-13: Na incorporação sobre imóvel objeto de imissão na posse registrada conforme item 36 do inciso I do art. 167 da Lei no 6.015, de 31 de dezembro de 1973, fica dispensada a apresentação, relativamente ao ente público, dos documentos mencionados nas alíneas a, b, c, f e o deste artigo, devendo o incorporador celebrar contrato de cessão de posse com os adquirentes das unidades autônomas, aplicando-se a"
+  ],
+  "phrase": "alíneas a, b, c, f e o",
+  "target": "lei-4591-1964/art-32/par-1/ali-",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O incorporador somente poderá alienar ou onerar as frações ideais de terrenos e acessões que corresponderão às futuras unidades autônomas após o registro, no registro de imóveis competente, do memorial de incorporação composto pelos seguintes documentos:"
+ },
+ {
+  "id": 293,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-59",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-59: No regime de construção por administração, será obrigatório constar do respectivo contrato o montante do orçamento do custo da obra, elaborado com estrita observância dos critérios e normas referidos no inciso II, do art. 53 e a data em que se iniciará efetivamente a obra."
+  ],
+  "phrase": "inciso II, do art. 53",
+  "target": "lei-4591-1964/art-53/inc-II",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O Poder Executivo, através do Banco Nacional da Habitação, promoverá a celebração de contratos com a Associação Brasileira de Normas Técnicas (A.B.N.T.), no sentido de que esta, tendo em vista o disposto na Lei nº 4.150, de novembro de 1962, prepare, no prazo máximo de 120 dias, normas que estabeleç"
+ },
+ {
+  "id": 294,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-8212-1991/art-23/par-1",
+  "citing_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "citing_words": [
+   "lei-8212-1991/art-23: As contribuições a cargo da empresa provenientes do faturamento e do lucro, destinadas à Seguridade Social, além do disposto no art. 22, são calculadas mediante a aplicação das seguintes alíquotas:",
+   "lei-8212-1991/art-23/par-1: No caso das instituições citadas no § 1º do art. 22 desta Lei, a alíquota da contribuição prevista no inciso II é de 15% (quinze por cento)."
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 295,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-8212-1991/art-30/inc-I/ali-b",
+  "citing_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "citing_words": [
+   "lei-8212-1991/art-30: A arrecadação e o recolhimento das contribuições ou de outras importâncias devidas à Seguridade Social obedecem às seguintes normas:",
+   "lei-8212-1991/art-30/inc-I: a empresa é obrigada a:",
+   "lei-8212-1991/art-30/inc-I/ali-b: recolher os valores arrecadados na forma da alínea a deste inciso, a contribuição a que se refere o inciso IV do art. 22 desta Lei, assim como as contribuições a seu cargo incidentes sobre as remunerações pagas, devidas ou creditadas, a qualquer título, aos segurados empregados, trabalhadores avulsos e contribuintes individuais a seu serviço até o dia 20 (vinte) do mês subsequente ao da competênci"
+  ],
+  "phrase": "inciso IV do art. 22",
+  "target": "lei-8212-1991/art-22/inc-IV",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": "wrong-level",
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 297,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-8212-1991/art-88",
+  "citing_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "citing_words": [
+   "lei-8212-1991/art-88: Os prazos de prescrição de que goza a União aplicam-se à Seguridade Social, ressalvado o disposto no art. 46."
+  ],
+  "phrase": "art. 46",
+  "target": "lei-8212-1991/art-46",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 314,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4595-1964/art-4/inc-XXX",
+  "citing_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4595-1964/art-4: Compete ao Conselho Monetário Nacional, segundo diretrizes estabelecidas pelo Presidente da República: (Vetado)",
+   "lei-4595-1964/art-4/inc-XXX: Expedir normas e regulamentação para as designações e demais efeitos do art. 7º, desta lei."
+  ],
+  "phrase": "art. 7º",
+  "target": "lei-4595-1964/art-7",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "wrong-level",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 315,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4595-1964/art-11/par-1",
+  "citing_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4595-1964/art-11: Compete ainda ao Banco Central da República do Brasil;",
+   "lei-4595-1964/art-11/par-1: No exercício das atribuições a que se refere o inciso VIII do artigo 10 desta lei, o Banco Central do Brasil poderá examinar os livros e documentos das pessoas naturais ou jurídicas que detenham o controle acionário de instituição financeira, ficando essas pessoas sujeitas ao disposto no artigo 44, § 8º, desta lei."
+  ],
+  "phrase": "artigo 44, § 8º",
+  "target": "lei-4595-1964/art-44",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 316,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4595-1964/art-11/par-1",
+  "citing_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4595-1964/art-11: Compete ainda ao Banco Central da República do Brasil;",
+   "lei-4595-1964/art-11/par-1: No exercício das atribuições a que se refere o inciso VIII do artigo 10 desta lei, o Banco Central do Brasil poderá examinar os livros e documentos das pessoas naturais ou jurídicas que detenham o controle acionário de instituição financeira, ficando essas pessoas sujeitas ao disposto no artigo 44, § 8º, desta lei."
+  ],
+  "phrase": "artigo 44, § 8º",
+  "target": "lei-4595-1964/art-44/par-8",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 317,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4595-1964/art-19/inc-X",
+  "citing_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4595-1964/art-19: Ao Banco do Brasil S. A. competirá precipuamente, sob a supervisão do Conselho Monetário Nacional e como instrumento de execução da política creditícia e financeira do Governo Federal:",
+   "lei-4595-1964/art-19/inc-X: financiar as atividades industriais e rurais, estas com o favorecimento referido no art. 4º, inciso IX, e art. 53, desta lei;"
+  ],
+  "phrase": "art. 53",
+  "target": "lei-4595-1964/art-53",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 318,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-4595-1964/art-24/par-unico",
+  "citing_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4595-1964/art-24: As instituições financeiras públicas não federais ficam sujeitas às disposições relativas às instituições financeiras privadas, assegurada a forma de constituição das existentes na data da publicação desta lei.",
+   "lei-4595-1964/art-24/par-unico: As Caixas Econômicas Estaduais equiparam-se, no que couber, às Caixas Econômicas Federais, para os efeitos da legislação em vigor, estando isentas do recolhimento a que se refere o art. 4º, inciso XIV, e à taxa de fiscalização, mencionada no art. 16, desta lei."
+  ],
+  "phrase": "art. 4º, inciso XIV",
+  "target": "lei-4595-1964/art-4/inc-XIV",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Compete ao Conselho Monetário Nacional, segundo diretrizes estabelecidas pelo Presidente da República: (Vetado)"
+ },
+ {
+  "id": 319,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-4595-1964/art-63",
+  "citing_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4595-1964/art-63: Os mandatos dos primeiros membros do Conselho Monetário Nacional, a que alude o inciso IV, do artigo 6º desta lei serão respectivamente de 6 (seis), 5 (cinco), 4 (quatro), 3 (três), 2 (dois) e 1 (um) anos."
+  ],
+  "phrase": "inciso IV, do artigo 6º",
+  "target": "lei-4595-1964/art-6/inc-IV",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 337,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-12873-2013/art-63/inc-III/ali-a",
+  "citing_act": "",
+  "citing_words": [
+   "lei-12873-2013/art-63: Esta Lei entra em vigor:",
+   "lei-12873-2013/art-63/inc-III: na data de sua publicação quanto aos demais dispositivos, produzindo efeitos a partir de 1º de janeiro de 2014, em relação:",
+   "lei-12873-2013/art-63/inc-III/ali-a: ao inciso VII do § 9º do art. 12, à alínea d do inciso I do § 11 do art. 12, e aos §§ 14 e 15 do art. 12 da Lei nº 8.212, de 24 de julho de 1991;"
+  ],
+  "phrase": "§§ 14 e 15 do art. 12",
+  "target": "lei-8212-1991/art-12/par-15",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "São segurados obrigatórios da Previdência Social as seguintes pessoas físicas:"
+ },
+ {
+  "id": 344,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-8112-1990/art-172/par-unico",
+  "citing_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "citing_words": [
+   "lei-8112-1990/art-172: O servidor que responder a processo disciplinar só poderá ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo e o cumprimento da penalidade, acaso aplicada.",
+   "lei-8112-1990/art-172/par-unico: Ocorrida a exoneração de que trata o parágrafo único, inciso I do art. 34, o ato será convertido em demissão, se for o caso."
+  ],
+  "phrase": "inciso I do art. 34",
+  "target": "lei-8112-1990/art-34/inc-I",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "absent",
+  "kind": "wrong-level",
+  "broken_by": null,
+  "target_article_words": "A exoneração de cargo efetivo dar-se-á a pedido do servidor, ou de ofício."
+ },
+ {
+  "id": 366,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-14431-2022/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-14431-2022/art-5: Os percentuais máximos previstos no inciso VI do caput do art. 115 da Lei nº 8.213, de 24 de julho de 1991, no § 1º do art. 1º, nos §§ 5º e 7º do art. 6º e nos arts. 6º-A e 6º-B da Lei nº 10.820, de 17 de dezembro de 2003, no § 2º do art. 45 da Lei nº 8.112, de 11 de dezembro de 1990, e no art. 4º desta Lei não poderão, em hipótese alguma, sofrer limitação de uso por número de contratos."
+  ],
+  "phrase": "§ 2º do art. 45",
+  "target": "lei-8112-1990/art-45/par-2",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Salvo por imposição legal, ou mandado judicial, nenhum desconto incidirá sobre a remuneração ou provento."
+ },
+ {
+  "id": 398,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lc-87-1996/art-20/par-4",
+  "citing_act": "Lei Kandir - ICMS (Lei Complementar nº 87, de 13 de setembro de 1996)",
+  "citing_words": [
+   "lc-87-1996/art-20: Para a compensação a que se refere o artigo anterior, é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria, real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunica",
+   "lc-87-1996/art-20/par-4: Deliberação dos Estados, na forma do art. 28, poderá dispor que não se aplique, no todo ou em parte, a vedação prevista no parágrafo anterior."
+  ],
+  "phrase": "art. 28",
+  "target": "lc-87-1996/art-28",
+  "target_act": "Lei Kandir - ICMS (Lei Complementar nº 87, de 13 de setembro de 1996)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 432,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13103-2015/art-13/inc-IV",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13103-2015/art-13: O exame toxicológico com janela de detecção mínima de 90 (noventa) dias de que tratam o art. 148-A da Lei 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, os §§ 6º e 7º do art. 168 e o inciso VII do art. 235-B da Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, será exigido:",
+   "lei-13103-2015/art-13/inc-IV: em 2 (dois) anos e 6 (seis) meses a partir da entrada em vigor desta Lei, para o disposto no § 3º do art. 148-A da Lei nº 9.503, de 23 de setembro de 1997."
+  ],
+  "phrase": "§ 3º do art. 148-A",
+  "target": "lei-9503-1997/art-148-A/par-3",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os condutores das categorias C, D e E deverão comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da Carteira Nacional de Habilitação."
+ },
+ {
+  "id": 433,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13189-2015/art-9",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13189-2015/art-9: A compensação pecuniária integra as parcelas remuneratórias para efeito do disposto no inciso I do art. 22 e no § 8º do art. 28 da Lei nº 8.212, de 24 de julho de 1991, e do disposto no art. 15 da Lei nº 8.036, de 11 de maio de 1990."
+  ],
+  "phrase": "§ 8º do art. 28",
+  "target": "lei-8212-1991/art-28/par-8",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Entende-se por salário-de-contribuição:"
+ },
+ {
+  "id": 462,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7713-1988/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7713-1988/art-3: O imposto incidirá sobre o rendimento bruto, sem qualquer dedução, ressalvado o disposto nos arts. 9º a 14 desta Lei."
+  ],
+  "phrase": "arts. 9º a 14",
+  "target": "lei-7713-1988/art-14",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 463,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7713-1988/art-3/par-2",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7713-1988/art-3: O imposto incidirá sobre o rendimento bruto, sem qualquer dedução, ressalvado o disposto nos arts. 9º a 14 desta Lei.",
+   "lei-7713-1988/art-3/par-2: Integrará o rendimento bruto, como ganho de capital, o resultado da soma dos ganhos auferidos no mês, decorrentes de alienação de bens ou direitos de qualquer natureza, considerando-se como ganho a diferença positiva entre o valor de transmissão do bem ou direito e o respectivo custo de aquisição corrigido monetariamente, observado o disposto nos arts. 15 a 22 desta Lei."
+  ],
+  "phrase": "arts. 15 a 22",
+  "target": "lei-7713-1988/art-15",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 464,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7713-1988/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7713-1988/art-5: Salvo disposição em contrário, o imposto retido na fonte sobre rendimentos e ganhos de capital percebidos por pessoas físicas será considerado redução do apurado na forma dos arts. 23 e 24 desta Lei."
+  ],
+  "phrase": "arts. 23 e 24",
+  "target": "lei-7713-1988/art-23",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 465,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7713-1988/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7713-1988/art-5: Salvo disposição em contrário, o imposto retido na fonte sobre rendimentos e ganhos de capital percebidos por pessoas físicas será considerado redução do apurado na forma dos arts. 23 e 24 desta Lei."
+  ],
+  "phrase": "arts. 23 e 24",
+  "target": "lei-7713-1988/art-24",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 467,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-7713-1988/art-40",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7713-1988/art-40: Fica sujeita ao pagamento do imposto de renda à alíquota de dez por cento, a pessoa física que auferir ganhos líquidos nas operações realizadas nas bolsas de valores, de mercadorias, de futuros e assemelhadas, ressalvado o disposto no inciso II do art. 22 desta Lei."
+  ],
+  "phrase": "inciso II do art. 22",
+  "target": "lei-7713-1988/art-22/inc-II",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Na determinação do ganho de capital serão excluídos:"
+ },
+ {
+  "id": 468,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7713-1988/art-48",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7713-1988/art-48: A tributação de que tratam os arts. 7º, 8º e 23 não se aplica aos rendimentos e ganhos de capital tributados na forma dos arts. 41 e 47 desta Lei."
+  ],
+  "phrase": "arts. 7º, 8º e 23",
+  "target": "lei-7713-1988/art-23",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 478,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-5801-1972/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-5801-1972/art-1: O parágrafo único do artigo 131 da Consolidação das Leis do Trabalho, aprovada pelo Decreto-lei nº 5.452, de 1 de maio de 1943, passa a constituir o § 1º do referido artigo."
+  ],
+  "phrase": "parágrafo único do artigo 131",
+  "target": "dl-5452-1943/art-131/par-unico",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Não será considerada falta ao serviço, para os efeitos do artigo anterior, a ausência do empregado:"
+ },
+ {
+  "id": 499,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-6868-1980/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-6868-1980/art-4: Aplica-se à exigência da apresentação de atestado de bons antecedentes prevista no art. 380 da Consolidação das Leis do Trabalho, aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, o disposto no art. 1º desta Lei."
+  ],
+  "phrase": "art. 380",
+  "target": "dl-5452-1943/art-380",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 501,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-7766-1989/art-4/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7766-1989/art-4: O ouro destinado ao mercado financeiro sujeita-se, desde sua extração inclusive, exclusivamente à incidência do imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários.",
+   "lei-7766-1989/art-4/par-unico: A alíquota desse imposto será de 1% (um por cento), assegurada a transferência do montante arrecadado, nos termos do art. 153, § 5º, incisos I e II, da Constituição Federal."
+  ],
+  "phrase": "art. 153, § 5º, incisos I e II",
+  "target": "cf/art-153/par-5/inc-I",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete à União instituir impostos sobre:"
+ }
+]

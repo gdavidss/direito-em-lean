@@ -1,0 +1,1408 @@
+[
+ {
+  "id": 841,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-250",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-250: O responsável que pagar a indenização desonera-se em relação a quem a receber (artigos 253 e 281, parágrafo único)."
+  ],
+  "phrase": "artigos 253 e 281, parágrafo único",
+  "target": "lei-7565-1986/art-281/par-unico",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Todo explorador é obrigado a contratar o seguro para garantir eventual indenização de riscos futuros em relação:"
+ },
+ {
+  "id": 842,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-255",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-255: Esgotado o prazo a que se referem os artigos 253 e 254, se não houver o responsável ou a seguradora efetuado o pagamento, poderá o interessado promover, judicialmente, pelo procedimento sumaríssimo (artigo 275, II, letra e, do CPC), a reparação do dano."
+  ],
+  "phrase": "artigo 275, II",
+  "target": "lei-7565-1986/art-275/inc-II",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "No abalroamento em que haja culpa concorrente, a responsabilidade dos exploradores é solidária, mas proporcional à gravidade da falta."
+ },
+ {
+  "id": 844,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-267/par-2",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-267: Quando não houver contrato de transporte (artigos 222 a 245), a responsabilidade civil por danos ocorridos durante a execução dos serviços aéreos obedecerá ao seguinte:",
+   "lei-7565-1986/art-267/par-2: Em relação a passageiros transportados com infração do § 2º do artigo 178 e artigo 221, não prevalecem os limites deste Código."
+  ],
+  "phrase": "artigo 221",
+  "target": "lei-7565-1986/art-221",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 845,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-303/inc-IV",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-303: A aeronave poderá ser detida por autoridades aeronáuticas, fazendárias ou da Polícia Federal, nos seguintes casos:",
+   "lei-7565-1986/art-303/inc-IV: para verificação de sua carga no caso de restrição legal (artigo 21) ou de porte proibido de equipamento (parágrafo único do artigo 21);"
+  ],
+  "phrase": "parágrafo único do artigo 21",
+  "target": "lei-7565-1986/art-21/par-unico",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Salvo com autorização especial de órgão competente, nenhuma aeronave poderá transportar explosivos, munições, arma de fogo, material bélico, equipamento destinado a levantamento aerofotogramétrico ou de prospecção, ou ainda quaisquer outros objetos ou substâncias consideradas perigosas para a segura"
+ },
+ {
+  "id": 864,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-38/par-1",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-38: Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de representação, se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime, ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia.",
+   "dl-3689-1941/art-38/par-1: Verificar-se-á a decadência do direito de queixa ou representação, dentro do mesmo prazo, nos casos dos arts. 24, parágrafo único, e 31."
+  ],
+  "phrase": "arts. 24, parágrafo único, e 31",
+  "target": "dl-3689-1941/art-24/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": "renumbered",
+  "broken_by": null,
+  "target_article_words": "Nos crimes de ação pública, esta será promovida por denúncia do Ministério Público, mas dependerá, quando a lei o exigir, de requisição do Ministro da Justiça, ou de representação do ofendido ou de quem tiver qualidade para representá-lo."
+ },
+ {
+  "id": 869,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-282/par-4",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-282: As medidas cautelares previstas neste Título deverão ser aplicadas observando-se a:.",
+   "dl-3689-1941/art-282/par-4: No caso de descumprimento de qualquer das obrigações impostas, o juiz, mediante requerimento do Ministério Público, de seu assistente ou do querelante, poderá substituir a medida, impor outra em cumulação, ou, em último caso, decretar a prisão preventiva, nos termos do parágrafo único do art. 312 deste Código."
+  ],
+  "phrase": "parágrafo único do art. 312",
+  "target": "dl-3689-1941/art-312/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "A prisão preventiva poderá ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal, quando houver prova da existência do crime e indício suficiente de autoria e de perigo gerado pelo estado de liberdade do im"
+ },
+ {
+  "id": 873,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-394/par-4",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-394: O procedimento será comum ou especial.",
+   "dl-3689-1941/art-394/par-4: As disposições dos arts. 395 a 398 deste Código aplicam-se a todos os procedimentos penais de primeiro grau, ainda que não regulados neste Código."
+  ],
+  "phrase": "arts. 395 a 398",
+  "target": "dl-3689-1941/art-398",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 11.719, de 2008",
+  "target_article_words": ""
+ },
+ {
+  "id": 874,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-571/inc-II",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-571: As nulidades deverão ser argüidas:",
+   "dl-3689-1941/art-571/inc-II: as da instrução criminal dos processos de competência do juiz singular e dos processos especiais, salvo os dos Capítulos V e Vll do Título II do Livro II, nos prazos a que se refere o art. 500;"
+  ],
+  "phrase": "art. 500",
+  "target": "dl-3689-1941/art-500",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 11.719, de 2008",
+  "target_article_words": ""
+ },
+ {
+  "id": 875,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-571/inc-III",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-571: As nulidades deverão ser argüidas:",
+   "dl-3689-1941/art-571/inc-III: as do processo sumário, no prazo a que se refere o art. 537, ou, se verificadas depois desse prazo, logo depois de aberta a audiência e apregoadas as partes;"
+  ],
+  "phrase": "art. 537",
+  "target": "dl-3689-1941/art-537",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 11.719, de 2008",
+  "target_article_words": ""
+ },
+ {
+  "id": 876,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-571/inc-VI",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-571: As nulidades deverão ser argüidas:",
+   "dl-3689-1941/art-571/inc-VI: as de instrução criminal dos processos de competência do Supremo Tribunal Federal e dos Tribunais de Apelação, nos prazos a que se refere o art. 500;"
+  ],
+  "phrase": "art. 500",
+  "target": "dl-3689-1941/art-500",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 11.719, de 2008",
+  "target_article_words": ""
+ },
+ {
+  "id": 877,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-583/inc-II",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-583: Subirão nos próprios autos os recursos:",
+   "dl-3689-1941/art-583/inc-II: nos casos do art. 581, I, III, IV, VI, VIII e X;"
+  ],
+  "phrase": "art. 581, I, III, IV, VI, VIII e X",
+  "target": "dl-3689-1941/art-581/inc-VI",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 11.689, de 2008",
+  "target_article_words": "Caberá recurso, no sentido estrito, da decisão, despacho ou sentença:"
+ },
+ {
+  "id": 878,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-597",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-597: A apelação de sentença condenatória terá efeito suspensivo, salvo o disposto no art. 393, a aplicação provisória de interdições de direitos e de medidas de segurança (arts. 374 e 378), e o caso de suspensão condicional de pena."
+  ],
+  "phrase": "art. 393",
+  "target": "dl-3689-1941/art-393",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 12.403, de 2011",
+  "target_article_words": ""
+ },
+ {
+  "id": 879,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-3689-1941/art-625/par-3",
+  "citing_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "citing_words": [
+   "dl-3689-1941/art-625: O requerimento será distribuído a um relator e a um revisor, devendo funcionar como relator um desembargador que não tenha pronunciado decisão em qualquer fase do processo.",
+   "dl-3689-1941/art-625/par-3: Se o relator julgar insuficientemente instruído o pedido e inconveniente ao interesse da justiça que se apensem os autos originais, indeferi-lo-á in limine, dando recurso para as câmaras reunidas ou para o tribunal, conforme o caso (art. 624, parágrafo único)."
+  ],
+  "phrase": "art. 624, parágrafo único",
+  "target": "dl-3689-1941/art-624/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": "renumbered",
+  "broken_by": null,
+  "target_article_words": "As revisões criminais serão processadas e julgadas:"
+ },
+ {
+  "id": 887,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-20/inc-XI",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-20: Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais:",
+   "lei-9503-1997/art-20/inc-XI: fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga, de acordo com o estabelecido no art. 66, além de dar apoio, quando solicitado, às ações específicas dos órgãos ambientais."
+  ],
+  "phrase": "art. 66",
+  "target": "lei-9503-1997/art-66",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 888,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-21/inc-XIII",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-21: Compete aos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios, no âmbito de sua circunscrição:",
+   "lei-9503-1997/art-21/inc-XIII: fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga, de acordo com o estabelecido no art. 66, além de dar apoio às ações específicas dos órgãos ambientais locais, quando solicitado;"
+  ],
+  "phrase": "art. 66",
+  "target": "lei-9503-1997/art-66",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 889,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-22/inc-XV",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-22: Compete aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, no âmbito de sua circunscrição:",
+   "lei-9503-1997/art-22/inc-XV: fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga, de acordo com o estabelecido no art. 66, além de dar apoio, quando solicitado, às ações específicas dos órgãos ambientais locais;"
+  ],
+  "phrase": "art. 66",
+  "target": "lei-9503-1997/art-66",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 890,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-24/inc-XX",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-24: Compete aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição:",
+   "lei-9503-1997/art-24/inc-XX: fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga, de acordo com o estabelecido no art. 66, além de dar apoio às ações específicas de órgão ambiental local, quando solicitado;"
+  ],
+  "phrase": "art. 66",
+  "target": "lei-9503-1997/art-66",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 892,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-255",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-255: Conduzir bicicleta em passeios onde não seja permitida a circulação desta, ou de forma agressiva, em desacordo com o disposto no parágrafo único do art. 59:"
+  ],
+  "phrase": "parágrafo único do art. 59",
+  "target": "lei-9503-1997/art-59/par-unico",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Desde que autorizado e devidamente sinalizado pelo órgão ou entidade com circunscrição sobre a via, será permitida a circulação de bicicletas nos passeios."
+ },
+ {
+  "id": 894,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-259/par-4/inc-II",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-259: A cada infração cometida são computados os seguintes números de pontos:",
+   "lei-9503-1997/art-259/par-4: Ao condutor identificado será atribuída pontuação pelas infrações de sua responsabilidade, nos termos previstos no § 3º do art. 257 deste Código, exceto aquelas:",
+   "lei-9503-1997/art-259/par-4/inc-II: previstas no art. 221, nos incisos VII e XXI do art. 230 e nos arts. 232, 233, 233-A, 240 e 241 deste Código, sem prejuízo da aplicação das penalidades e medidas administrativas cabíveis;"
+  ],
+  "phrase": "arts. 232, 233, 233-A, 240 e 241",
+  "target": "lei-9503-1997/art-233-A",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)."
+ },
+ {
+  "id": 895,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-282/par-3",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-282: Caso a defesa prévia seja indeferida ou não seja apresentada no prazo estabelecido, será aplicada a penalidade e expedida notificação ao proprietário do veículo ou ao infrator, por remessa postal ou por qualquer outro meio tecnológico hábil que assegure a ciência da imposição da penalidade.",
+   "lei-9503-1997/art-282/par-3: Sempre que a penalidade de multa for imposta a condutor, à exceção daquela de que trata o § 1º do art. 259, a notificação será encaminhada ao proprietário do veículo, responsável pelo seu pagamento."
+  ],
+  "phrase": "§ 1º do art. 259",
+  "target": "lei-9503-1997/art-259/par-1",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "A cada infração cometida são computados os seguintes números de pontos:"
+ },
+ {
+  "id": 896,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-286/par-1",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-286: O recurso contra a imposição de multa poderá ser interposto no prazo legal, sem o recolhimento do seu valor.",
+   "lei-9503-1997/art-286/par-1: No caso de não provimento do recurso, aplicar-se-á o estabelecido no parágrafo único do art. 284."
+  ],
+  "phrase": "parágrafo único do art. 284",
+  "target": "lei-9503-1997/art-284/par-unico",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "absent",
+  "kind": "renumbered",
+  "broken_by": null,
+  "target_article_words": "O pagamento da multa poderá ser efetuado até a data do vencimento expressa na notificação, por oitenta por cento do seu valor."
+ },
+ {
+  "id": 898,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-328/par-12",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-328: O veículo apreendido ou removido a qualquer título e não reclamado por seu proprietário dentro do prazo de sessenta dias, contado da data de recolhimento, será avaliado e levado a leilão, a ser realizado preferencialmente por meio eletrônico.",
+   "lei-9503-1997/art-328/par-12: Quitados os débitos, o saldo remanescente será depositado em conta específica do órgão responsável pela realização do leilão e ficará à disposição do antigo proprietário, devendo ser expedida notificação a ele, no máximo em trinta dias após a realização do leilão, para o levantamento do valor no prazo de cinco anos, após os quais o valor será transferido, definitivamente, para o fundo a que se ref"
+  ],
+  "phrase": "parágrafo único do art. 320",
+  "target": "lei-9503-1997/art-320/par-unico",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "A receita arrecadada com a cobrança das multas de trânsito será aplicada, exclusivamente, em sinalização, em engenharia de tráfego, em engenharia de campo, em policiamento, em fiscalização, em renovação de frota circulante, em educação de trânsito e em custeio do processo de habilitação de condutore"
+ },
+ {
+  "id": 899,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9503-1997/art-333",
+  "citing_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "citing_words": [
+   "lei-9503-1997/art-333: O CONTRAN estabelecerá, em até cento e vinte dias após a nomeação de seus membros, as disposições previstas nos arts. 91 e 92, que terão de ser atendidas pelos órgãos e entidades executivos de trânsito e executivos rodoviários para exercerem suas competências."
+  ],
+  "phrase": "arts. 91 e 92",
+  "target": "lei-9503-1997/art-92",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "(VETADO)"
+ },
+ {
+  "id": 908,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-74/inc-III",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-74: O impôsto, de competência da União, sôbre operações relativas a combustíveis, lubrificantes, energia elétrica e minerais do País tem como fato gerador:",
+   "lei-5172-1966/art-74/inc-III: a circulação, como definida no art. 52;"
+  ],
+  "phrase": "art. 52",
+  "target": "lei-5172-1966/art-52",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 909,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-90",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-90: O fator representativo do inverso da renda per capita, a que se refere o inciso II do art. 88, será estabelecido da seguinte forma:"
+  ],
+  "phrase": "inciso II do art. 88",
+  "target": "lei-5172-1966/art-88/inc-II",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei Complementar nº 143, de 2013",
+  "target_article_words": ""
+ },
+ {
+  "id": 910,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-91",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-91: Do Fundo de Participação dos Municípios a que se refere o art. 86, serão atribuídos:"
+  ],
+  "phrase": "art. 86",
+  "target": "lei-5172-1966/art-86",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei Complementar nº 143, de 2013",
+  "target_article_words": ""
+ },
+ {
+  "id": 911,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-97/inc-II",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-97: Sòmente a lei pode estabelecer:",
+   "lei-5172-1966/art-97/inc-II: a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;"
+  ],
+  "phrase": "arts. 21, 26, 39, 57 e 65",
+  "target": "lei-5172-1966/art-39",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei Complementar nº 227, de 2026",
+  "target_article_words": ""
+ },
+ {
+  "id": 912,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-97/inc-II",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-97: Sòmente a lei pode estabelecer:",
+   "lei-5172-1966/art-97/inc-II: a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;"
+  ],
+  "phrase": "arts. 21, 26, 39, 57 e 65",
+  "target": "lei-5172-1966/art-57",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 913,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-97/inc-III",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-97: Sòmente a lei pode estabelecer:",
+   "lei-5172-1966/art-97/inc-III: a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;"
+  ],
+  "phrase": "inciso I do § 3º do art. 52",
+  "target": "lei-5172-1966/art-52/par-3/inc-I",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 914,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-97/inc-IV",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-97: Sòmente a lei pode estabelecer:",
+   "lei-5172-1966/art-97/inc-IV: a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;"
+  ],
+  "phrase": "arts. 21, 26, 39, 57 e 65",
+  "target": "lei-5172-1966/art-39",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei Complementar nº 227, de 2026",
+  "target_article_words": ""
+ },
+ {
+  "id": 915,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-97/inc-IV",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-97: Sòmente a lei pode estabelecer:",
+   "lei-5172-1966/art-97/inc-IV: a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;"
+  ],
+  "phrase": "arts. 21, 26, 39, 57 e 65",
+  "target": "lei-5172-1966/art-57",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 916,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-213",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-213: Os Estados pertencentes a uma mesma região geo-econômica celebrarão entre si convênios para o estabelecimento de alíquota uniforme para o imposto a que se refere o artigo 52."
+  ],
+  "phrase": "artigo 52",
+  "target": "lei-5172-1966/art-52",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 917,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-5172-1966/art-213/par-unico",
+  "citing_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "citing_words": [
+   "lei-5172-1966/art-213: Os Estados pertencentes a uma mesma região geo-econômica celebrarão entre si convênios para o estabelecimento de alíquota uniforme para o imposto a que se refere o artigo 52.",
+   "lei-5172-1966/art-213/par-unico: Os Municípios de um mesmo Estado procederão igualmente, no que se refere à fixação da alíquota de que trata o artigo 60."
+  ],
+  "phrase": "artigo 60",
+  "target": "lei-5172-1966/art-60",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 943,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11907-2009/art-126-B/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11907-2009/art-126-B: Além das parcelas remuneratórias de que trata o art. 126-A desta Lei, não são devidas aos ocupantes dos cargos que integram a carreira de Policial Penal Federal as seguintes espécies remuneratórias:",
+   "lei-11907-2009/art-126-B/inc-VI: vantagens incorporadas a proventos ou a pensões com fundamento nos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e nos arts. 190 e 192 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 190 e 192",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 969,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-15348-2026/art-4-A",
+  "citing_act": "",
+  "citing_words": [
+   "lei-15348-2026/art-4-A: A modalidade de que trata o inciso II do caput do art. 1º-A desta Lei consiste na disponibilização gratuita de botijão de 13 kg (treze quilogramas) de GLP diretamente na revenda varejista autorizada pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), ressalvado o disposto no § 6º do art. 4º-B desta Lei, limitada a 1 (um) vínculo por família, na forma estabelecida em regulamento"
+  ],
+  "phrase": "inciso II do caput do art. 1º-A",
+  "target": "lei-15348-2026/art-1-A/inc-II",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 970,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-15348-2026/art-4-E/par-unico/inc-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-15348-2026/art-4-E: A modalidade de gratuidade poderá ser custeada por meio de repasses diretos à Caixa Econômica Federal:",
+   "lei-15348-2026/art-4-E/par-unico: Na hipótese de que trata o inciso II do caput deste artigo:",
+   "lei-15348-2026/art-4-E/par-unico/inc-I: o comitê gestor de que trata o art. 7º-D desta Lei deverá prever a ampliação do número de benefícios destinados à respectiva unidade da Federação, proporcional aos recursos repassados pelos respectivos entes federativos; e"
+  ],
+  "phrase": "art. 7º-D",
+  "target": "lei-15348-2026/art-7-D",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 971,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lei-15348-2026/art-4-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-15348-2026/art-4-I: Poderão ser beneficiadas com a modalidade prevista no inciso III do art. 1º-A desta Lei, na forma do regulamento:"
+  ],
+  "phrase": "inciso III do art. 1º-A",
+  "target": "lei-15348-2026/art-1-A/inc-III",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 989,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-14131-2021/art-2",
+  "citing_act": "",
+  "citing_words": [
+   "lei-14131-2021/art-2: Após 31 de dezembro de 2021, na hipótese de as consignações contratadas nos termos e no prazo previstos no art. 1º desta Lei ultrapassarem, isoladamente ou combinadas com outras consignações anteriores, o limite de 35% (trinta e cinco por cento) previsto no inciso VI do caput do art. 115 da Lei nº 8.213, de 24 de julho de 1991, no § 1º do art. 1º e no § 5º do art. 6º da Lei nº 10.820, de 17 de dez"
+  ],
+  "phrase": "§ 2º do art. 45",
+  "target": "lei-8112-1990/art-45/par-2",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Salvo por imposição legal, ou mandado judicial, nenhum desconto incidirá sobre a remuneração ou provento."
+ },
+ {
+  "id": 1080,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13328-2016/art-107-B",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13328-2016/art-107-B: Ficam dispensados a devolução e o reembolso de que trata o art. 106 desta Lei, pela Defensoria Pública da União, até 1 (um) ano após o prazo a que se refere o art. 108 do Ato das Disposições Constitucionais Transitórias."
+  ],
+  "phrase": "art. 108",
+  "target": "adct/art-108",
+  "target_act": "ADCT",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1097,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13326-2016/art-14/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13326-2016/art-14: Além das parcelas remuneratórias de que trata o art. 13, não são devidas aos ocupantes dos cargos que integram as carreiras a que se refere os incisos I a XXIV do caput do art. 12 desta Lei, a partir de 1º de janeiro de 2017, as seguintes espécies remuneratórias:",
+   "lei-13326-2016/art-14/inc-VI: vantagens incorporadas a proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 190 e 192 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 190 e 192",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1098,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13326-2016/art-23/par-unico/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13326-2016/art-23: Os valores eventualmente devidos a servidores ativos ou aposentados ou a pensionistas abrangidos por esta Lei com base na legislação vigente até o dia anterior ao da implantação de cada tabela de subsídio constante dos Anexos XXVIII e XXIX desta Lei não são cumulativos com os valores decorrentes da aplicação desta Lei aos vencimentos, ao subsídio, aos proventos de aposentadoria ou à pensão.",
+   "lei-13326-2016/art-23/par-unico: Para fins do disposto neste artigo, os vencimentos compreendem a soma do vencimento básico com as vantagens permanentes relativas ao cargo, conforme disposto no inciso II do caput do art. 1º da Lei nº 8.852, de 4 de fevereiro de 1994, e, ainda, as seguintes parcelas:",
+   "lei-13326-2016/art-23/par-unico/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1099,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13326-2016/art-23/par-unico/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13326-2016/art-23: Os valores eventualmente devidos a servidores ativos ou aposentados ou a pensionistas abrangidos por esta Lei com base na legislação vigente até o dia anterior ao da implantação de cada tabela de subsídio constante dos Anexos XXVIII e XXIX desta Lei não são cumulativos com os valores decorrentes da aplicação desta Lei aos vencimentos, ao subsídio, aos proventos de aposentadoria ou à pensão.",
+   "lei-13326-2016/art-23/par-unico: Para fins do disposto neste artigo, os vencimentos compreendem a soma do vencimento básico com as vantagens permanentes relativas ao cargo, conforme disposto no inciso II do caput do art. 1º da Lei nº 8.852, de 4 de fevereiro de 1994, e, ainda, as seguintes parcelas:",
+   "lei-13326-2016/art-23/par-unico/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1139,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-7089-1983/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7089-1983/art-3: A inobservância do disposto nos artigos anteriores sujeitará os infratores à aplicação das penalidades previstas no art. 44 da Lei nº 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "art. 44",
+  "target": "lei-4595-1964/art-44",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1163,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-6729-1979/art-29",
+  "citing_act": "",
+  "citing_words": [
+   "lei-6729-1979/art-29: As disposições do art. 66 da Lei nº 4.728, de 14 de julho de 1965, com a"
+  ],
+  "phrase": "art. 66",
+  "target": "lei-4728-1965/art-66",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1185,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9477-1997/art-13",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9477-1997/art-13: As infrações do disposto nesta Lei sujeitam as instituições administradoras dos Fundos às penalidades previstas no art. 44 da Lei nº 4.595, de 31 de dezembro de 1964, e no art. 108 do Decreto-lei nº 73, de 21 de novembro de 1966, sem prejuízo de outras estabelecidas na legislação vigente."
+  ],
+  "phrase": "art. 44",
+  "target": "lei-4595-1964/art-44",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1186,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9476-1997/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9476-1997/art-3: São anistiados os agentes políticos e os dirigentes de órgãos públicos estaduais, do Distrito Federal e municipais, a quem foram impostas penalidades pecuniárias pessoais em decorrência do disposto no art. 41 da Lei nº 8.212, de 24 de julho de 1991, na redação anterior à dada por esta Lei."
+  ],
+  "phrase": "art. 41",
+  "target": "lei-8212-1991/art-41",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1187,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8134-1990/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8134-1990/art-3: O Imposto de Renda na Fonte, de que tratam os arts. 7° e 12 da Lei n° 7.713, de 22 de dezembro de 1988, incidirá sobre os valores efetivamente pagos no mês."
+  ],
+  "phrase": "arts. 7° e 12",
+  "target": "lei-7713-1988/art-12",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1189,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8134-1990/art-21",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8134-1990/art-21: Para efeito de redução do imposto (art. 11, II) na declaração de rendimentos relativa ao exercício financeiro de 1991, ano-base de 1990, os valores, correspondentes ao imposto, pagos pelo contribuinte nos termos dos arts. 8° e 23 da Lei n° 7.713, de 1988, serão considerados pelos seus valores originais, excluída a correção monetária."
+  ],
+  "phrase": "arts. 8° e 23",
+  "target": "lei-7713-1988/art-23",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1191,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8135-1990/art-6",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8135-1990/art-6: As relações jurídicas decorrentes das Medidas Provisórios n°s, 229, de 21 de setembro de 1990, e 252, de 24 de outubro de 1990, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 1192,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8113-1990/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8113-1990/art-3: As relações jurídicas decorrentes das Medidas Provisórias n°s 206, de 8 de agosto de 1990, 221 de 6 de setembro de 1990, e 242, de 10 de outubro de 1990, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 1193,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8116-1990/art-8",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8116-1990/art-8: As relações jurídicas decorrentes das Medidas Provisórias n°s 210, de 22 de agosto de 1990, 232, de 21 de setembro de 1990 e 255, de 24 de outubro de 1990, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 1210,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8117-1990/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8117-1990/art-3: As relações jurídicas decorrentes das Medidas Provisórias n°s 205, de 7 de agosto de 1990, 220, de 6 de setembro de 1990, e 243, de 11 de outubro de 1990, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição da República Federativa do Brasil."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 1219,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8012-1990/art-2",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8012-1990/art-2: Os valores do imposto de que tratam os arts. 8º, 23, 25, 40 e 45 da Lei nº 7.713/88, com as alterações posteriores, serão convertidos em número de BTN Fiscal pelo valor deste no primeiro dia do mês subseqüente ao da ocorrência do fato gerador."
+  ],
+  "phrase": "arts. 8º, 23, 25, 40 e 45",
+  "target": "lei-7713-1988/art-23",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1220,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8012-1990/art-2",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8012-1990/art-2: Os valores do imposto de que tratam os arts. 8º, 23, 25, 40 e 45 da Lei nº 7.713/88, com as alterações posteriores, serão convertidos em número de BTN Fiscal pelo valor deste no primeiro dia do mês subseqüente ao da ocorrência do fato gerador."
+  ],
+  "phrase": "arts. 8º, 23, 25, 40 e 45",
+  "target": "lei-7713-1988/art-45",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1221,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8012-1990/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8012-1990/art-4: O contribuinte, pessoa física, que houver exercido a opção a que se refere o art. 24 da Lei nº 7.713, de 1988, determinará o valor em cruzeiros das quotas ou do saldo do imposto a pagar relativo ao ano-base de 1989, mediante a multiplicação do valor, expresso em número de BTN, pelo valor:"
+  ],
+  "phrase": "art. 24",
+  "target": "lei-7713-1988/art-24",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1224,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8038-1990/art-19",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8038-1990/art-19: A requisição de intervenção federal prevista nos incisos II e IV do art. 36 da Constituição Federal será promovida:"
+  ],
+  "phrase": "incisos II e IV do art. 36",
+  "target": "cf/art-36/inc-IV",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A decretação da intervenção dependerá:"
+ },
+ {
+  "id": 1247,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8074-1990/art-17/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8074-1990/art-17: A despesa com transferência de recursos da União para Estado, Distrito Federal ou Município, mediante convênio, acordo, ajuste ou outros instrumentos congêneres, ressalvada e destinada a atender calamidade pública, só poderá ser concretizada se a unidade beneficiada comprovar que:",
+   "lei-8074-1990/art-17/par-1: Para efeito do disposto no inciso II, deste artigo, são ressalvados os impostos a que se referem o art. 155, inciso I, alínea a, e o art. 156, incisos II, III, e IV, da Constituição Federal, quando comprovada a ausência dos respectivos fatos geradores."
+  ],
+  "phrase": "art. 156, incisos II, III, e IV",
+  "target": "cf/art-156/inc-IV",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete aos Municípios instituir impostos sobre:"
+ },
+ {
+  "id": 1249,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8090-1990/art-6",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8090-1990/art-6: As relações jurídicas decorrentes da Medida Provisória n° 222, de 11 de setembro de 1990, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 1250,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8029-1990/art-8/par-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8029-1990/art-8: É o Poder Executivo autorizado a desvincular, da Administração Pública Federal, o Centro Brasileiro de Apoio à Pequena e Média Empresa - CEBRAE, mediante sua transformação em serviço social autônomo.",
+   "lei-8029-1990/art-8/par-5: Os recursos a serem destinados à ABDI, nos termos do § 4º, correrão exclusivamente à conta do acréscimo de receita líquida originado da redução da remuneração do Instituto Nacional do Seguro Social, determinada pelo § 2º do art. 94 da Lei nº 8.212, de 24 de julho de 1991, vedada a redução das participações destinadas ao Cebrae e à Apex-Brasil na distribuição da receita líquida dos recursos do adic"
+  ],
+  "phrase": "§ 2º do art. 94",
+  "target": "lei-8212-1991/art-94/par-2",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1252,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8114-1990/art-13",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8114-1990/art-13: As relações jurídicas decorrentes da Medida Provisória n° 225, de 18 de setembro de 1990, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 1254,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8021-1990/art-8",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8021-1990/art-8: Iniciado o procedimento fiscal, a autoridade fiscal poderá solicitar informações sobre operações realizadas pelo contribuinte em instituições financeiras, inclusive extratos de contas bancárias, não se aplicando, nesta hipótese, o disposto no art. 38 da Lei n° 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "art. 38",
+  "target": "lei-4595-1964/art-38",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1266,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-2537-1955/art-3/par-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-2537-1955/art-3: Os atuais primeiro e segundo ofícios do Tribunal do Júri funcionarão, respectivamente, com o Primeiro Tribunal do Júri e com o Segundo Tribunal do Júri.",
+   "lei-2537-1955/art-3/par-3: Essa lista geral poderá ser alterada de ofício antes da segunda publicação, podendo o recurso de qualquer do povo, a que se refere o parágrafo único do art. 439 do Código de Processo Penal, ser interposto dentro de vinte dias, sem efeito suspensivo, a contar da data da segunda publicação."
+  ],
+  "phrase": "parágrafo único do art. 439",
+  "target": "dl-3689-1941/art-439/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "O exercício efetivo da função de jurado constituirá serviço público relevante e estabelecerá presunção de idoneidade moral."
+ },
+ {
+  "id": 1284,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9639-1998/art-2",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9639-1998/art-2: As unidades federativas mencionadas no artigo anterior poderão assumir as dívidas para com o INSS de suas empresas públicas e sociedades de economia mista, facultando-se-lhes a sub-rogação no respectivo crédito para fins de parcelamento ou reparcelamento, seja na forma convencional estabelecida no art. 38 da Lei nº 8.212, de 24 de julho de 1991, sem a restrição do seu § 5º, seja na forma excepcion"
+  ],
+  "phrase": "art. 38",
+  "target": "lei-8212-1991/art-38",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1285,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9639-1998/art-5/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9639-1998/art-5: O acordo celebrado com base nos arts. 1º e 3º conterá cláusula em que o Estado, o Distrito Federal ou o Município autorize a retenção do FPE e do FPM e o repasse à autarquia previdenciária do valor correspondente às obrigações previdenciárias correntes do mês anterior ao do recebimento do respectivo Fundo de Participação.",
+   "lei-9639-1998/art-5/par-1: Às parcelas das obrigações previdenciárias correntes quitadas na forma do caput deste artigo, não se aplica o disposto nos arts. 30, inciso I, alínea \"b\", e 34 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "arts. 30, inciso I, alínea \"b\", e 34",
+  "target": "lei-8212-1991/art-34",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1290,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9639-1998/art-9",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9639-1998/art-9: Os arts. 38, 45, 48, 62 e 95 da Lei nº 8.212, de 1991, com a"
+  ],
+  "phrase": "arts. 38, 45, 48, 62 e 95",
+  "target": "lei-8212-1991/art-38",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1291,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9639-1998/art-9",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9639-1998/art-9: Os arts. 38, 45, 48, 62 e 95 da Lei nº 8.212, de 1991, com a"
+  ],
+  "phrase": "arts. 38, 45, 48, 62 e 95",
+  "target": "lei-8212-1991/art-45",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1292,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9639-1998/art-11",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9639-1998/art-11: São anistiados os agentes políticos que tenham sido responsabilizados, sem que fosse atribuição legal sua, pela prática dos crimes previstos na alínea \"d\" do art. 95 da Lei nº 8.212, de 1991, e no art. 86 da Lei nº3.807, de 26 de agosto de 1960."
+  ],
+  "phrase": "alínea \"d\" do art. 95",
+  "target": "lei-8212-1991/art-95/ali-d",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Caput. Revogado."
+ },
+ {
+  "id": 1293,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9732-1998/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9732-1998/art-5: O disposto no art. 55 da Lei nº 8.212, de 1991, na sua nova redação, e no art. 4º desta Lei terá aplicação a partir da competência abril de 1999."
+  ],
+  "phrase": "art. 55",
+  "target": "lei-8212-1991/art-55",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1294,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9732-1998/art-7",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9732-1998/art-7: Fica cancelada, a partir de 1º de abril de 1999, toda e qualquer isenção concedida, em caráter geral ou especial, de contribuição para a Seguridade Social em desconformidade com o art. 55 da Lei nº 8.212, de 1991, na sua nova redação, ou com o art. 4º desta Lei."
+  ],
+  "phrase": "art. 55",
+  "target": "lei-8212-1991/art-55",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1317,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9650-1998/art-9-C/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9650-1998/art-9-C: Além das parcelas e vantagens de que trata o art. 9º-B, não são devidas aos titulares dos cargos a que se refere o art. 9º-A desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-9650-1998/art-9-C/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1318,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9650-1998/art-9-C/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9650-1998/art-9-C: Além das parcelas e vantagens de que trata o art. 9º-B, não são devidas aos titulares dos cargos a que se refere o art. 9º-A desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-9650-1998/art-9-C/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1319,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9650-1998/art-23",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9650-1998/art-23: Os anuênios adquiridos pelos servidores do Banco Central do Brasil são transformados em Adicional por Tempo de Serviço, conforme disposto no art. 67 da Lei nº 8.112, de 1990."
+  ],
+  "phrase": "art. 67",
+  "target": "lei-8112-1990/art-67",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1320,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9650-1998/art-25/par-2/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9650-1998/art-25: Ressalvado o estabelecido no § 1º do art. 21, aplica-se aos proventos da inatividade e às pensões decorrentes do falecimento de servidor do Banco Central do Brasil regido pela Lei nº 8.112, de 1990, o disposto nesta Lei.",
+   "lei-9650-1998/art-25/par-2: É assegurado prazo de trinta dias, contados da data de publicação dos respectivos enquadramentos, para, sob pena de decadência:",
+   "lei-9650-1998/art-25/par-2/inc-II: os aposentados de que trata o parágrafo anterior requererem o retorno à atividade, nos casos de aposentadoria voluntária, hipótese em que lhes será aplicado o disposto nos arts. 26 e 27 da Lei nº 8.112, de 1990."
+  ],
+  "phrase": "arts. 26 e 27",
+  "target": "lei-8112-1990/art-26",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1321,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9676-1998/art-1/inc-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9676-1998/art-1: Poderá ser aumentada, de modo diferenciado, em conjunto ou separadamente, para até três meses, a periodicidade de recolhimento das contribuições previdenciárias arrecadadas pelo Instituto Nacional do Seguro Social - INSS, devidas por:",
+   "lei-9676-1998/art-1/inc-I: segurados empresário, trabalhador autônomo ou a este equiparado e facultativo enquadrados até a classe II da escala de salários-base de que trata o art. 29 da Lei nº 8.212, de 24 de julho de 1991, com a"
+  ],
+  "phrase": "art. 29",
+  "target": "lei-8212-1991/art-29",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1323,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9701-1998/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9701-1998/art-1: Para efeito de determinação da base de cálculo da Contribuição para o Programa de Integração Social - PIS, de que trata o inciso V do art. 72 do Ato das Disposições Constitucionais Transitórias, as pessoas jurídicas referidas no § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, poderão efetuar as seguintes exclusões ou deduções da receita bruta operacional auferida no mês:"
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 1324,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9701-1998/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9701-1998/art-3: As contribuições devidas pelas empresas públicas e sociedades de economia mista referidas no § 1º do art. 22 da Lei nº 8.212, de 1991, serão calculadas e pagas segundo o disposto nesta Lei."
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 1328,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9718-1998/art-3/par-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9718-1998/art-3: O faturamento a que se refere o art. 2º compreende a receita bruta de que trata o art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977.",
+   "lei-9718-1998/art-3/par-5: Na hipótese das pessoas jurídicas referidas no § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, serão admitidas, para os efeitos da COFINS, as mesmas exclusões e deduções facultadas para fins de determinação da base de cálculo da contribuição para o PIS/PASEP."
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 1329,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9718-1998/art-3/par-6",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9718-1998/art-3: O faturamento a que se refere o art. 2º compreende a receita bruta de que trata o art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977.",
+   "lei-9718-1998/art-3/par-6: Na determinação da base de cálculo das contribuições para o PIS/PASEP e COFINS, as pessoas jurídicas referidas no § 1º do art. 22 da Lei nº 8.212, de 1991, além das exclusões e deduções mencionadas no § 5º, poderão excluir ou deduzir:"
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 1333,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-9602-1998/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9602-1998/art-4: O Fundo Nacional de Segurança e Educação de Trânsito - FUNSET, a que se refere o parágrafo único do art. 320 da Lei nº 9.503, 23 de setembro de 1997, passa a custear as despesas do Departamento Nacional de Trânsito - DENATRAN relativas à operacionalização da segurança e educação de Trânsito."
+  ],
+  "phrase": "parágrafo único do art. 320",
+  "target": "lei-9503-1997/art-320/par-unico",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A receita arrecadada com a cobrança das multas de trânsito será aplicada, exclusivamente, em sinalização, em engenharia de tráfego, em engenharia de campo, em policiamento, em fiscalização, em renovação de frota circulante, em educação de trânsito e em custeio do processo de habilitação de condutore"
+ },
+ {
+  "id": 1334,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-9602-1998/art-6/inc-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9602-1998/art-6: Constituem recursos do FUNSET:",
+   "lei-9602-1998/art-6/inc-I: o percentual de cinco por cento do valor das multas de trânsito arrecadadas, a que se refere o parágrafo único do art. 320 da Lei nº 9.503, de 23 de setembro de 1997;"
+  ],
+  "phrase": "parágrafo único do art. 320",
+  "target": "lei-9503-1997/art-320/par-unico",
+  "target_act": "Código de Trânsito Brasileiro (Lei nº 9.503, de 23 de setembro de 1997)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A receita arrecadada com a cobrança das multas de trânsito será aplicada, exclusivamente, em sinalização, em engenharia de tráfego, em engenharia de campo, em policiamento, em fiscalização, em renovação de frota circulante, em educação de trânsito e em custeio do processo de habilitação de condutore"
+ }
+]

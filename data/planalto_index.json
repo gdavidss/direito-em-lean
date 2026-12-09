@@ -1,0 +1,131 @@
+{
+"adct": {
+"snapshot": "20261208235247",
+"url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+},
+"dl-1-1965": {
+"snapshot": "20260907053414",
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0001.htm"
+},
+"dl-107-1937": {
+"snapshot": null,
+"tried": 3,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del107.htm"
+},
+"dl-1085-1970": {
+"snapshot": null,
+"tried": 2,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1085.htm"
+},
+"dl-116-1967": {
+"snapshot": null,
+"tried": 2,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del116.htm"
+},
+"dl-1190-1971": {
+"snapshot": null,
+"tried": 2,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1190.htm"
+},
+"dl-1258-1973": {
+"snapshot": null,
+"tried": 2,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1258.htm"
+},
+"dl-1262-1973": {
+"snapshot": null,
+"tried": 2,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1262.htm"
+},
+"dl-1338-1974": {
+"snapshot": "20261012084049",
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1338-74.htm"
+},
+"dl-1877-1981": {
+"snapshot": null,
+"tried": 1,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del1877.htm"
+},
+"dl-2848-1940": {
+"error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+"url": null
+},
+"dl-3689-1941": {
+"snapshot": "20261208073842",
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+},
+"dl-4219-1942": {
+"snapshot": null,
+"tried": 3,
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del4219.htm"
+},
+"dl-5452-1943": {
+"snapshot": "20261206180816",
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+},
+"dl-8463-1945": {
+"snapshot": "20261124123934",
+"url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del8463.htm"
+},
+"lc-101-2000": {
+"snapshot": "20261203182223",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+},
+"lei-11196-2005": {
+"snapshot": "20261205012924",
+"url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11196.htm"
+},
+"lei-11907-2009": {
+"snapshot": null,
+"tried": 1,
+"url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2009/2009/lei/l11907.htm"
+},
+"lei-15348-2026": {
+"snapshot": "20261011013112",
+"url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15348.htm"
+},
+"lei-4502-1964": {
+"snapshot": "20261122041648",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l4502.htm"
+},
+"lei-4591-1964": {
+"snapshot": "20261208151001",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l4591.htm"
+},
+"lei-4595-1964": {
+"snapshot": "20261204233507",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm"
+},
+"lei-4728-1965": {
+"snapshot": "20261203104340",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l4728.htm"
+},
+"lei-7565-1986": {
+"snapshot": "20261128123949",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l7565.htm"
+},
+"lei-8112-1990": {
+"snapshot": "20261209000032",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm"
+},
+"lei-8212-1991": {
+"snapshot": "20261208143730",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+},
+"lei-8522-1992": {
+"error": "<urlopen error timed out>",
+"url": null
+},
+"lei-8745-1993": {
+"error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+"url": null
+},
+"lei-9503-1997": {
+"snapshot": "20261208075540",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm"
+},
+"lei-9651-1998": {
+"snapshot": "20261113201207",
+"url": "https://www.planalto.gov.br/ccivil_03/leis/l9651.htm"
+}
+}

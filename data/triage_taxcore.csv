@@ -1,0 +1,93 @@
+cls,citing,target,phrase,verdict,category,note,meant
+dangling-ref,cf/art-29/inc-XIV,cf/art-28/par-unico,"art. 28, parágrafo único",real,renumbered,"EC 19/1998 renumbered the parágrafo único of art. 28 as § 1º and added § 2º; art. 29, XIV was not conformed","art. 28, § 1º"
+dangling-ref,cf/art-96/inc-I/ali-e,cf/art-169/par-unico,"art. 169, parágrafo único",real,renumbered,"EC 19/1998 turned the parágrafo único of art. 169 into § 1º (and §§ 2º-7º); art. 96, I, e was not conformed","art. 169, § 1º"
+dangling-ref,adct/art-22,cf/art-134/par-unico,"art. 134, parágrafo único",intended,past-period,"transitional: the 1988 option of the defensores (art. 134, parágrafo único as it stood then)",
+dangling-ref,adct/art-34/par-6,cf/art-155/inc-I/ali-a,"arts. 155, I, ""a"" e ""b"", e 156, II e III",intended,past-period,"rule for a past period (until 31 Dec 1989), citing art. 155 as it stood in 1988",
+dangling-ref,adct/art-34/par-6,cf/art-155/inc-I/ali-b,"arts. 155, I, ""a"" e ""b"", e 156, II e III",intended,past-period,"rule for a past period (until 31 Dec 1989), citing art. 155 as it stood in 1988",
+ref-to-inactive,adct/art-34/par-11,cf/art-192/par-2,"arts. 159, I, ""c"", e 192, § 2º",real,revoked,"EC 40/2003 revoked art. 192, § 2º; the mandate to create the Banco de Desenvolvimento do Centro-Oeste still cites it","art. 159, I, c"
+dangling-ref,adct/art-71,adct/art-60/par-3,§ 3º do art. 60,intended,past-period,"rule for a past period (Fundo Social de Emergência, 1994-1999)",
+ref-to-inactive,adct/art-107-A/par-6,adct/art-107,art. 107,real,revoked,"EC 126/2022 revoked ADCT art. 107 (spending cap); art. 107-A, in force until the end of 2026, still excludes items 'dos limites estabelecidos no art. 107'",the limits of art. 107-A
+ref-to-inactive,adct/art-120/par-unico/inc-I/ali-b,adct/art-107/inc-I,inciso I do caput do art. 107,intended,past-period,"rule for a past period (state of emergency, 2022)",
+ref-to-inactive,adct/art-121/par-unico,cf/art-107/par-6-B,§ 6º-B do art. 107,real,revoked,EC 126/2022 revoked ADCT art. 107 including § 6º-B; art. 121 still funds 'despesas de investimento de que trata o § 6º-B do art. 107',LC 200/2023
+dangling-ref,ctn/art-1,cf/art-5/inc-XV/ali-b,"art. 5º, inciso XV, alínea b",intended,past-period,"cites the 1946 Constitution (EC 18/1965), under which the CTN was enacted",
+ref-to-inactive,ctn/art-74/inc-III,ctn/art-52,art. 52,real,revoked,"arts. 52-58 of the CTN (state ICM) were revoked by Decreto-lei 406/1968; art. 74, III still defines 'circulação' by reference to art. 52",the ICMS definition in LC 87/1996
+ref-to-inactive,ctn/art-90,ctn/art-88/inc-II,inciso II do art. 88,real,revoked,LC 143/2013 revoked arts. 86-89 (FPE/FPM criteria); art. 90 still refers to 'inciso II do art. 88',LC 62/1989 criteria
+ref-to-inactive,ctn/art-91,ctn/art-86,art. 86,real,revoked,LC 143/2013 revoked art. 86; art. 91 still distributes 'o Fundo de Participação dos Municípios a que se refere o art. 86',"CF art. 159, I, b"
+ref-to-inactive,ctn/art-97/inc-II,ctn/art-39,"arts. 21, 26, 39, 57 e 65",real,revoked,"LC 227/2026 revoked art. 39 (ITBI rate cap); art. 97, II still lists 39 among the exceptions to legality",drop 39
+ref-to-inactive,ctn/art-97/inc-II,ctn/art-57,"arts. 21, 26, 39, 57 e 65",real,revoked,"art. 57 revoked by Decreto-lei 406/1968; still listed in art. 97, II",drop 57
+ref-to-inactive,ctn/art-97/inc-III,ctn/art-52/par-3/inc-I,inciso I do § 3º do art. 52,real,revoked,"art. 52 revoked by Decreto-lei 406/1968; art. 97, III still excepts 'inciso I do § 3º do art. 52'",drop the exception
+ref-to-inactive,ctn/art-97/inc-IV,ctn/art-39,"arts. 21, 26, 39, 57 e 65",real,revoked,"LC 227/2026 revoked art. 39; art. 97, IV still lists it",drop 39
+ref-to-inactive,ctn/art-97/inc-IV,ctn/art-57,"arts. 21, 26, 39, 57 e 65",real,revoked,"art. 57 revoked by Decreto-lei 406/1968; still listed in art. 97, IV",drop 57
+ref-to-inactive,ctn/art-213,ctn/art-52,artigo 52,real,revoked,art. 52 revoked by Decreto-lei 406/1968; art. 213 still orders convênios for 'o imposto a que se refere o artigo 52',"ICMS (CF art. 155, § 2º, XII, g)"
+ref-to-inactive,ctn/art-213/par-unico,ctn/art-60,artigo 60,real,revoked,arts. 59-62 revoked by Ato Complementar 31/1966; the parágrafo único still refers to art. 60,drop
+ref-to-inactive,ctn/art-215,ctn/art-52,artigo 52,intended,past-period,rule for a past period (exercício de 1967),
+ref-not-in-repo,lc214/art-26/inc-VII,lc214/art-169,art. 169,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-110/inc-II,lc214/art-169,art. 169,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-138/par-2/inc-I/ali-b,lc214/art-168,art. 168,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-138/par-2/inc-II/ali-b,lc214/art-168,art. 168,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-138/par-3,lc214/art-168,art. 168,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-138/par-9/inc-I,lc214/art-168,art. 168,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-to-inactive,lc214/art-149/par-2/inc-II,lc214/art-149/par-3,§ 3º,real,revoked,"LC 227/2026 gave § 2º, II its current wording, still citing 'a adaptação a que se refere o § 3º deste artigo', and in the same act revoked § 3º","the adaptations described in the revoked § 3º, or drop the clause"
+ref-to-inactive,lc214/art-252/par-7,lc214/art-57/par-4,§ 4º do art. 57,real,revoked,"LC 227/2026 revoked art. 57, § 4º; art. 252, § 7º still applies 'o disposto no § 4º do art. 57'","the rule formerly in art. 57, § 4º"
+dangling-ref,lc214/art-341-F/par-2/inc-IV,lc214/art-341-F/par-2/inc-III,incisos I a III,false,check,"range 'incisos I a III': III was vetoed (Planalto: III - (VETADO)), I and II in force; the repository drops vetoed lines",
+ref-not-in-repo,lc214/art-452,lc214/art-444,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-452,lc214/art-447,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-452,lc214/art-449,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-452,lc214/art-450,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-453,lc214/art-446,"arts. 443, 445, 446 e 448",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-454/par-1,lc214/art-450/par-2/inc-I,inciso I do § 2º do art. 450,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-455/inc-I,lc214/art-450,art. 450,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-456,lc214/art-444,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-456,lc214/art-447,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-456,lc214/art-449,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-456,lc214/art-450,"arts. 444, 447, 449 e 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-463/par-1,lc214/art-461/par-1,§ 1º do art. 461,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-468,lc214/art-462,"arts. 462, 465 e 467",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-468,lc214/art-465,"arts. 462, 465 e 467",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-468,lc214/art-467,"arts. 462, 465 e 467",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-470,lc214/art-462,"arts. 462, 465 e 467",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-470,lc214/art-465,"arts. 462, 465 e 467",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-470,lc214/art-467,"arts. 462, 465 e 467",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-III,lc214/art-168,"arts. 168 a 171, 309 a 315, 444, 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-III,lc214/art-171,"arts. 168 a 171, 309 a 315, 444, 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-III,lc214/art-309,"arts. 168 a 171, 309 a 315, 444, 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-III,lc214/art-315,"arts. 168 a 171, 309 a 315, 444, 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-III,lc214/art-444,"arts. 168 a 171, 309 a 315, 444, 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-III,lc214/art-450,"arts. 168 a 171, 309 a 315, 444, 450",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-IV,lc214/art-446,"arts. 446, 447, 449, 450, §§ 1º e 5º, 464, 465 e 474",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-IV,lc214/art-447,"arts. 446, 447, 449, 450, §§ 1º e 5º, 464, 465 e 474",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-IV,lc214/art-449,"arts. 446, 447, 449, 450, §§ 1º e 5º, 464, 465 e 474",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-IV,lc214/art-450,"arts. 446, 447, 449, 450, §§ 1º e 5º, 464, 465 e 474",intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-V,lc214/art-518,arts. 518 e 543,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,lc214/art-544/inc-V,lc214/art-543,arts. 518 e 543,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-to-inactive,lc87/art-20/par-4,lc87/art-28,art. 28,real,vetoed,art. 28 of LC 87/1996 was vetoed (VETADO) on enactment; § 4º of art. 20 still says 'na forma do art. 28',the deliberation of the States under LC 24/1975
+dangling-ref,lc87/art-31/par-1/inc-II,cf/art-158/par-unico,parágrafo único do art. 158,intended,past-period,rule for a past period (transfers until 2002),
+dangling-ref,lc123/art-3/par-11,lc123/art-19/inc-I,incisos I e II do caput do art. 19,real,revoked,LC 155/2016 rewrote art. 19 without incisos (incisos I-III revoked); § 11 of art. 3 still cites 'incisos I e II do caput do art. 19',"the sublimit of art. 19, caput"
+dangling-ref,lc123/art-3/par-11,lc123/art-19/inc-II,incisos I e II do caput do art. 19,real,revoked,LC 155/2016 rewrote art. 19 without incisos (incisos I-III revoked); § 11 of art. 3 still cites 'incisos I e II do caput do art. 19',"the sublimit of art. 19, caput"
+dangling-ref,lc123/art-31/par-3,lc123/art-19/inc-I,incisos I ou II do art. 19,real,revoked,"same: art. 19, I and II revoked by LC 155/2016","the sublimit of art. 19, caput"
+dangling-ref,lc123/art-31/par-3,lc123/art-19/inc-II,incisos I ou II do art. 19,real,revoked,"same: art. 19, I and II revoked by LC 155/2016","the sublimit of art. 19, caput"
+dangling-ref,lc123/art-32/par-3,lc123/art-19/inc-I,incisos I e II do caput do art. 19,real,revoked,"same: art. 19, I and II revoked by LC 155/2016","the sublimit of art. 19, caput"
+dangling-ref,lc123/art-32/par-3,lc123/art-19/inc-II,incisos I e II do caput do art. 19,real,revoked,"same: art. 19, I and II revoked by LC 155/2016","the sublimit of art. 19, caput"
+ref-to-inactive,l7713/art-3,l7713/art-14,arts. 9º a 14,false,check,"range 'arts. 9º a 14' / '15 a 22': an endpoint is revoked, the articles between are in force",
+ref-to-inactive,l7713/art-3/par-2,l7713/art-15,arts. 15 a 22,false,check,"range 'arts. 9º a 14' / '15 a 22': an endpoint is revoked, the articles between are in force",
+ref-to-inactive,l7713/art-5,l7713/art-23,arts. 23 e 24,real,revoked,arts. 23 and 24 of Lei 7.713/1988 were revoked by Lei 8.134/1990; art. 5º still reduces 'o apurado na forma dos arts. 23 e 24',the annual adjustment of Lei 9.250/1995
+ref-to-inactive,l7713/art-5,l7713/art-24,arts. 23 e 24,real,revoked,arts. 23 and 24 of Lei 7.713/1988 were revoked by Lei 8.134/1990; art. 5º still reduces 'o apurado na forma dos arts. 23 e 24',the annual adjustment of Lei 9.250/1995
+dangling-ref,l7713/art-40,l7713/art-22/inc-II,inciso II do art. 22,real,revoked,"art. 22, II revoked by Lei 8.014/1990; art. 40 still excepts 'o disposto no inciso II do art. 22'",drop the exception
+ref-to-inactive,l7713/art-48,l7713/art-23,"arts. 7º, 8º e 23",real,revoked,art. 23 revoked by Lei 8.134/1990; art. 48 still lists it,arts. 7º and 8º
+dangling-ref,l9249/art-9/par-3/inc-II,l9249/art-9/par-4,§ 4º,real,revoked,"§ 4º of art. 9º revoked by Lei 9.430/1996; § 3º, II still excepts 'o disposto no § 4º'",drop the exception
+ref-to-inactive,l9250/art-3,l7713/art-12,"arts. 7°, 8° e 12",real,revoked,"art. 12 of Lei 7.713/1988 revoked by Lei 13.149/2015; art. 3º of Lei 9.250 still cites 'arts. 7°, 8° e 12'",arts. 7º and 8º
+ref-to-inactive,l9250/art-12/par-3/inc-III/ali-b,l9250/art-11,art. 11,intended,past-period,"rule for a past period (the domestic-employee deduction, until exercício 2019)",
+ref-to-inactive,l10637/art-8,l10637/art-6,arts. 1º a 6º,false,check,"range 'arts. 1º a 6º': art. 6º revoked, arts. 1º-5º in force",
+ref-to-inactive,l10637/art-11/par-7,l10833/art-51,art. 51,intended,past-period,"rule for a past period (opening-stock credit, 2002-2004)",
+ref-to-inactive,l10637/art-47/par-6/inc-I,l10637/art-6,arts. 1º a 6º,false,check,"range 'arts. 1º a 6º': art. 6º revoked, arts. 1º-5º in force",
+ref-to-inactive,l10637/art-68/inc-II,l10637/art-6,arts. 1º a 6º e 8º a 11,intended,past-period,vigência clause of 2002,
+ref-to-inactive,l10637/art-68/inc-III,l10637/art-37,"arts. 34, 37 a 44, 46 e 48",intended,past-period,vigência clause of 2002,
+ref-to-inactive,l10637/art-68/inc-III,l10637/art-44,"arts. 34, 37 a 44, 46 e 48",intended,past-period,vigência clause of 2002,
+ref-to-inactive,l10637/art-68/inc-III,l10637/art-48,"arts. 34, 37 a 44, 46 e 48",intended,past-period,vigência clause of 2002,
+ref-to-inactive,l10833/art-12/par-10,l10833/art-51,art. 51,intended,past-period,"rule for a past period (opening-stock credit, 2004)",
+ref-not-in-repo,l10833/art-93/inc-IV,l10833/art-49,arts. 49 a 51 e 53 a 58,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-to-inactive,l10833/art-93/inc-IV,l10833/art-51,arts. 49 a 51 e 53 a 58,intended,past-period,vigência clause of 2003,
+ref-to-inactive,l10833/art-93/inc-IV,l10833/art-53,arts. 49 a 51 e 53 a 58,intended,past-period,vigência clause of 2003,
+ref-not-in-repo,l10833/art-93/inc-IV,l10833/art-58,arts. 49 a 51 e 53 a 58,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+ref-not-in-repo,l10833/art-93/inc-V,l10833/art-52,art. 52,intended,future,"the cited article is enacted with effects from 2027, 2029 or 2033 (LC 214/2025, art. 544) or is a vigência list",
+unbalanced-parentheses,cf/art-165/par-9/inc-III,cf/art-165/par-9/inc-III,"depth -1, lowest -1",false,check,"repository artifact: a stray ')' left where the Planalto note '(Incluído pela Emenda Constitucional nº 86, de 2015)' was removed",

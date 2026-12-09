@@ -1,0 +1,13 @@
+{
+ "reviewed": 317,
+ "verdicts": {
+  "real": 106,
+  "misread": 80,
+  "intended": 131
+ },
+ "dropped": {
+  "dropped: found in force on Planalto": 6,
+  "dropped by hand": 4
+ },
+ "final": 96
+}

@@ -1,0 +1,1042 @@
+[
+ {
+  "key": [
+   "ref-to-inactive",
+   "lc-70-1991/art-12/par-1",
+   "lei-4595-1964/art-38/par-7"
+  ],
+  "reason": "Lei 4.595 art. 38 was revoked by LC 105/2001, yet LC 70 art. 12 §1 still applies its §7 to information received.",
+  "tier": "B",
+  "phrase": "§ 7º do art. 38"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-12618-2012/art-17/par-2/inc-IV",
+   "cf/art-40/par-1/inc-III/ali-a"
+  ],
+  "reason": "EC 103/2019 rewrote CF art. 40 §1 III without alíneas, so the operative Funpresp rule cites a nonexistent alínea a.",
+  "tier": "B",
+  "phrase": "alínea \"a\" do inciso III do § 1º do art. 40"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-141-2012/art-25",
+   "cf/art-160/par-unico/inc-II"
+  ],
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único.",
+  "tier": "B",
+  "phrase": "inciso II do parágrafo único do art. 160"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-141-2012/art-26",
+   "cf/art-160/par-unico/inc-II"
+  ],
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único.",
+  "tier": "B",
+  "phrase": "inciso II do parágrafo único do art. 160"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-141-2012/art-26/par-1",
+   "cf/art-160/par-unico/inc-II"
+  ],
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único.",
+  "tier": "B",
+  "phrase": "inciso II do parágrafo único do art. 160"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-141-2012/art-39/par-1/inc-VI",
+   "cf/art-160/par-unico/inc-II"
+  ],
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único.",
+  "tier": "B",
+  "phrase": "inciso II do parágrafo único do art. 160"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-14113-2020/art-14/par-1/inc-IV",
+   "cf/art-158/par-unico/inc-II"
+  ],
+  "reason": "EC 132/2023 turned CF art. 158 parágrafo único into §§1º-2º; the Fundeb condition still cites the parágrafo único.",
+  "tier": "B",
+  "phrase": "inciso II do parágrafo único do art. 158"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-4728-1965/art-29/inc-V",
+   "lei-4728-1965/art-50"
+  ],
+  "reason": "Lei 4728 art. 50 is no longer in the law, but art. 29, V still refers to the funds of art. 50.",
+  "tier": "A",
+  "phrase": "art. 50"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-4728-1965/art-70/par-1",
+   "lei-4502-1964/art-54"
+  ],
+  "reason": "Lei 4.502 art. 54 is absent from the current law while Lei 4728 art. 70 §1 still requires the guia under it.",
+  "tier": "A",
+  "phrase": "art. 54"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-123-2006/art-3/par-11",
+   "lc-123-2006/art-19/inc-I"
+  ],
+  "reason": "LC 155/2016 removed incisos I and II of LC 123 art. 19, yet art. 3 §11 still cites them.",
+  "tier": "A",
+  "phrase": "incisos I e II do caput do art. 19"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-123-2006/art-3/par-11",
+   "lc-123-2006/art-19/inc-II"
+  ],
+  "reason": "LC 155/2016 revoked LC 123 art. 19 incisos I and II, yet art. 3 §11 still cites them.",
+  "tier": "A",
+  "phrase": "incisos I e II do caput do art. 19"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-123-2006/art-32/par-3",
+   "lc-123-2006/art-19/inc-I"
+  ],
+  "reason": "LC 155/2016 removed LC 123 art. 19 incisos I and II, yet art. 32 §3 still cites them.",
+  "tier": "A",
+  "phrase": "incisos I e II do caput do art. 19"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-123-2006/art-32/par-3",
+   "lc-123-2006/art-19/inc-II"
+  ],
+  "reason": "LC 155/2016 revoked LC 123 art. 19 incisos I and II, yet art. 32 §3 still cites them.",
+  "tier": "A",
+  "phrase": "incisos I e II do caput do art. 19"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-11101-2005/art-199",
+   "lei-7565-1986/art-187"
+  ],
+  "reason": "CBA art. 187 no longer exists, but Lei 11.101 art. 199 still defines its exception by reference to it.",
+  "tier": "B",
+  "phrase": "art. 187"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-101-2000/art-4/inc-I/ali-b",
+   "lc-101-2000/art-4/inc-II/ali-b"
+  ],
+  "reason": "LRF art. 4 inciso II was vetoed, yet art. 4, I, b still cites its alínea b (known LRF drafting fault).",
+  "tier": "A",
+  "phrase": "alínea b do inciso II"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-101-2000/art-55/inc-III/ali-b/item-2",
+   "lc-101-2000/art-41/inc-II"
+  ],
+  "reason": "LRF art. 41 was vetoed, yet art. 55, III, b, 2 still relies on its inciso II.",
+  "tier": "A",
+  "phrase": "inciso II do art. 41"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-10048-2000/art-6/inc-III",
+   "lei-4595-1964/art-44"
+  ],
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under it.",
+  "tier": "B",
+  "phrase": "art. 44, incisos I, II e III"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-10048-2000/art-6/inc-III",
+   "lei-4595-1964/art-44/inc-I"
+  ],
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under its incisos.",
+  "tier": "B",
+  "phrase": "art. 44, incisos I, II e III"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-10048-2000/art-6/inc-III",
+   "lei-4595-1964/art-44/inc-II"
+  ],
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under its incisos.",
+  "tier": "B",
+  "phrase": "art. 44, incisos I, II e III"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-10048-2000/art-6/inc-III",
+   "lei-4595-1964/art-44/inc-III"
+  ],
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under its incisos.",
+  "tier": "B",
+  "phrase": "art. 44, incisos I, II e III"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-11196-2005/art-26",
+   "lei-11196-2005/art-27"
+  ],
+  "reason": "Lei 11.196 art. 26 still says 'observado o art. 27' though art. 27 was vetoed.",
+  "tier": "A",
+  "phrase": "art. 27"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-11196-2005/art-65/par-4/inc-I",
+   "lei-10833-2003/art-58-L"
+  ],
+  "reason": "Lei 10.833 art. 58-L was revoked, yet Lei 11.196 art. 65 §4, I still uses its valor-base.",
+  "tier": "A",
+  "phrase": "art. 58-L"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-11196-2005/art-65/par-4/inc-I",
+   "lei-11196-2005/art-65/par-1/inc-VI"
+  ],
+  "reason": "Art. 65 §1, VI was revoked but §4, I, which depends on it, was left in place.",
+  "tier": "A",
+  "phrase": "inciso VI do § 1º"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-11196-2005/art-65/par-4/inc-II",
+   "lei-11196-2005/art-65/par-1/inc-VII"
+  ],
+  "reason": "Art. 65 §1, VII was revoked but §4, II still refers to it.",
+  "tier": "A",
+  "phrase": "incisos I e VII do § 1º"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-8212-1991/art-88",
+   "lei-8212-1991/art-46"
+  ],
+  "reason": "Lei 8.212 art. 46 was revoked by LC 128/2008, yet art. 88 still carves it out.",
+  "tier": "A",
+  "phrase": "art. 46"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-4595-1964/art-4/inc-XXX",
+   "lei-4595-1964/art-7"
+  ],
+  "reason": "Lei 4.595 art. 7 no longer exists, yet art. 4, XXX still empowers CMN to regulate its designations.",
+  "tier": "A",
+  "phrase": "art. 7º"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-4595-1964/art-11/par-1",
+   "lei-4595-1964/art-44"
+  ],
+  "reason": "Lei 4.595 art. 44 was revoked, yet art. 11 §1 still subjects controllers to its §8.",
+  "tier": "A",
+  "phrase": "artigo 44, § 8º"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-4595-1964/art-11/par-1",
+   "lei-4595-1964/art-44/par-8"
+  ],
+  "reason": "Lei 4.595 art. 44 was revoked, yet art. 11 §1 still subjects controllers to its §8.",
+  "tier": "A",
+  "phrase": "artigo 44, § 8º"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-4595-1964/art-19/inc-X",
+   "lei-4595-1964/art-53"
+  ],
+  "reason": "Lei 4.595 art. 53 no longer exists, yet art. 19, X still refers to the favoring it grants.",
+  "tier": "A",
+  "phrase": "art. 53"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lc-87-1996/art-20/par-4",
+   "lc-87-1996/art-28"
+  ],
+  "reason": "LC 87 art. 28 was vetoed, yet art. 20 §4 still requires deliberation 'na forma do art. 28'.",
+  "tier": "A",
+  "phrase": "art. 28"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7713-1988/art-5",
+   "lei-7713-1988/art-23"
+  ],
+  "reason": "Lei 7.713 arts. 23 and 24 were revoked, yet art. 5 still computes the tax 'na forma dos arts. 23 e 24'.",
+  "tier": "A",
+  "phrase": "arts. 23 e 24"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7713-1988/art-5",
+   "lei-7713-1988/art-24"
+  ],
+  "reason": "Lei 7.713 arts. 23 and 24 were revoked, yet art. 5 still computes the tax 'na forma dos arts. 23 e 24'.",
+  "tier": "A",
+  "phrase": "arts. 23 e 24"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7713-1988/art-48",
+   "lei-7713-1988/art-23"
+  ],
+  "reason": "Lei 7.713 art. 23 was revoked but art. 48 still lists it.",
+  "tier": "A",
+  "phrase": "arts. 7º, 8º e 23"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-6868-1980/art-4",
+   "dl-5452-1943/art-380"
+  ],
+  "reason": "CLT art. 380 was revoked, yet Lei 6.868 art. 4 still applies to its requirement.",
+  "tier": "B",
+  "phrase": "art. 380"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-8870-1994/art-25/par-3",
+   "lei-8212-1991/art-25/par-9"
+  ],
+  "reason": "Lei 8.870 art. 25-A § 3 (still operative) cites Lei 8.212 art. 25 § 9, which is vetoed.",
+  "tier": "B",
+  "phrase": "§ 9º do art. 25"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-8870-1994/art-25/par-3",
+   "lei-8212-1991/art-25/par-9"
+  ],
+  "reason": "Lei 8.870 art. 25-A § 3 (still operative) cites Lei 8.212 art. 25 § 9, which is vetoed.",
+  "tier": "B",
+  "phrase": "§ 9º do art. 25"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9131-1995/art-7-C",
+   "lei-8212-1991/art-55"
+  ],
+  "reason": "Lei 9.131 art. 7-C is still operative and requires compliance with Lei 8.212 art. 55, which was revoked.",
+  "tier": "B",
+  "phrase": "art. 55"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-11798-2008/art-1",
+   "cf/art-105/par-unico/inc-II"
+  ],
+  "reason": "Lei 11.798 art. 1 is operative and cites CF art. 105 parágrafo único II, which EC 125/2022 renumbered as § 1º.",
+  "tier": "B",
+  "phrase": "inciso II do parágrafo único do art. 105"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-10260-2001/art-19",
+   "lei-8212-1991/art-55"
+  ],
+  "reason": "Lei 10.260 art. 19 is operative and still defines eligible institutions by Lei 8.212 art. 55, which was revoked.",
+  "tier": "B",
+  "phrase": "art. 55"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "cf/art-29/inc-XIV",
+   "cf/art-28/par-unico"
+  ],
+  "reason": "CF art. 29 XIV still cites art. 28 parágrafo único, which EC 19/1998 renumbered as § 1º.",
+  "tier": "A",
+  "phrase": "art. 28, parágrafo único"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "cf/art-96/inc-I/ali-e",
+   "cf/art-169/par-unico"
+  ],
+  "reason": "CF art. 96 I e still cites art. 169 parágrafo único, which EC 19/1998 renumbered as § 1º.",
+  "tier": "A",
+  "phrase": "art. 169, parágrafo único"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "adct/art-107-A/par-6",
+   "adct/art-107"
+  ],
+  "reason": "ADCT art. 107-A § 6 is in force until the end of 2026 and still refers to the limits of ADCT art. 107, which was revoked.",
+  "tier": "A",
+  "phrase": "art. 107"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-5452-1943/art-413/par-unico",
+   "dl-5452-1943/art-375"
+  ],
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked.",
+  "tier": "A",
+  "phrase": "art. 375"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-5452-1943/art-413/par-unico",
+   "dl-5452-1943/art-376/par-unico"
+  ],
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked.",
+  "tier": "A",
+  "phrase": "parágrafo único do art. 376"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-5452-1943/art-413/par-unico",
+   "dl-5452-1943/art-378"
+  ],
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked.",
+  "tier": "A",
+  "phrase": "art. 378"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-5452-1943/art-413/par-unico",
+   "dl-5452-1943/art-384"
+  ],
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked.",
+  "tier": "A",
+  "phrase": "art. 384"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-5452-1943/art-555/ali-b",
+   "dl-5452-1943/art-536"
+  ],
+  "reason": "CLT art. 555 b, still in the text, cites art. 536, which DL 229/1967 revoked.",
+  "tier": "A",
+  "phrase": "art. 536"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-112/inc-I",
+   "lei-7565-1986/art-75"
+  ],
+  "reason": "CBA art. 112 I is operative and cites art. 75, which no longer exists.",
+  "tier": "A",
+  "phrase": "artigo 75"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-115/inc-V",
+   "lei-7565-1986/art-190"
+  ],
+  "reason": "CBA art. 115 V is operative and cites art. 190, which no longer exists.",
+  "tier": "A",
+  "phrase": "artigos 145 e 190"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-121/par-unico",
+   "lei-7565-1986/art-73"
+  ],
+  "reason": "The operative CBA provision cites art. 73 III, which no longer exists.",
+  "tier": "A",
+  "phrase": "artigo 73"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-142/par-2",
+   "lei-7565-1986/art-73"
+  ],
+  "reason": "The operative CBA provision cites art. 73 III, which no longer exists.",
+  "tier": "A",
+  "phrase": "artigo 73"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-145/inc-II",
+   "lei-7565-1986/art-189"
+  ],
+  "reason": "CBA art. 145 II is operative and cites art. 189 I and II, which no longer exist.",
+  "tier": "A",
+  "phrase": "artigo 189, I e II"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-145/inc-II",
+   "lei-7565-1986/art-189/inc-I"
+  ],
+  "reason": "CBA art. 145 II is operative and cites art. 189 I and II, which no longer exist.",
+  "tier": "A",
+  "phrase": "artigo 189, I e II"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-145/inc-II",
+   "lei-7565-1986/art-189/inc-II"
+  ],
+  "reason": "CBA art. 145 II is operative and cites art. 189 I and II, which no longer exist.",
+  "tier": "A",
+  "phrase": "artigo 189, I e II"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7565-1986/art-267/par-2",
+   "lei-7565-1986/art-221"
+  ],
+  "reason": "Operative liability rule still cites CBA art. 221, which is inactive.",
+  "tier": "A",
+  "phrase": "artigo 221"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-38/par-1",
+   "dl-3689-1941/art-24/par-unico"
+  ],
+  "reason": "CPP art. 24's parágrafo único was renumbered § 1º by Lei 8.699/1993, but art. 38 still cites the old designation.",
+  "tier": "A",
+  "phrase": "arts. 24, parágrafo único, e 31"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-282/par-4",
+   "dl-3689-1941/art-312/par-unico"
+  ],
+  "reason": "CPP art. 312's parágrafo único became § 1º under Lei 13.964/2019, but art. 282 § 4º was never updated.",
+  "tier": "A",
+  "phrase": "parágrafo único do art. 312"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-571/inc-II",
+   "dl-3689-1941/art-500"
+  ],
+  "reason": "Art. 571, II still sets nullity deadlines by reference to revoked art. 500.",
+  "tier": "A",
+  "phrase": "art. 500"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-571/inc-III",
+   "dl-3689-1941/art-537"
+  ],
+  "reason": "Art. 571, III still sets the deadline by reference to revoked art. 537.",
+  "tier": "A",
+  "phrase": "art. 537"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-571/inc-VI",
+   "dl-3689-1941/art-500"
+  ],
+  "reason": "Art. 571, VI still sets nullity deadlines by reference to revoked art. 500.",
+  "tier": "A",
+  "phrase": "art. 500"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-583/inc-II",
+   "dl-3689-1941/art-581/inc-VI"
+  ],
+  "reason": "Art. 583, II still lists art. 581, VI, which Lei 11.689/2008 revoked.",
+  "tier": "A",
+  "phrase": "art. 581, I, III, IV, VI, VIII e X"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-597",
+   "dl-3689-1941/art-393"
+  ],
+  "reason": "Art. 597 still excepts the effects of art. 393, which Lei 12.403/2011 revoked.",
+  "tier": "A",
+  "phrase": "art. 393"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "dl-3689-1941/art-625/par-3",
+   "dl-3689-1941/art-624/par-unico"
+  ],
+  "reason": "Art. 624's parágrafo único was replaced by §§, but art. 625 § 3º still cites the old designation.",
+  "tier": "A",
+  "phrase": "art. 624, parágrafo único"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9503-1997/art-20/inc-XI",
+   "lei-9503-1997/art-66"
+  ],
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed.",
+  "tier": "A",
+  "phrase": "art. 66"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9503-1997/art-21/inc-XIII",
+   "lei-9503-1997/art-66"
+  ],
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed.",
+  "tier": "A",
+  "phrase": "art. 66"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9503-1997/art-22/inc-XV",
+   "lei-9503-1997/art-66"
+  ],
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed.",
+  "tier": "A",
+  "phrase": "art. 66"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9503-1997/art-24/inc-XX",
+   "lei-9503-1997/art-66"
+  ],
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed.",
+  "tier": "A",
+  "phrase": "art. 66"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-9503-1997/art-255",
+   "lei-9503-1997/art-59/par-unico"
+  ],
+  "reason": "Infraction in CTB art. 255 cites a parágrafo único of art. 59 that does not exist.",
+  "tier": "A",
+  "phrase": "parágrafo único do art. 59"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9503-1997/art-259/par-4/inc-II",
+   "lei-9503-1997/art-233-A"
+  ],
+  "reason": "Operative points exception lists art. 233-A, which was vetoed.",
+  "tier": "A",
+  "phrase": "arts. 232, 233, 233-A, 240 e 241"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9503-1997/art-282/par-3",
+   "lei-9503-1997/art-259/par-1"
+  ],
+  "reason": "Art. 282 § 3º still cites § 1º of art. 259, which was vetoed.",
+  "tier": "A",
+  "phrase": "§ 1º do art. 259"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-9503-1997/art-286/par-1",
+   "lei-9503-1997/art-284/par-unico"
+  ],
+  "reason": "Art. 284's parágrafo único was replaced by numbered §§, but art. 286 § 1º still cites it.",
+  "tier": "A",
+  "phrase": "parágrafo único do art. 284"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-9503-1997/art-328/par-12",
+   "lei-9503-1997/art-320/par-unico"
+  ],
+  "reason": "Art. 320's parágrafo único was renumbered, but the auction-proceeds rule still cites it.",
+  "tier": "A",
+  "phrase": "parágrafo único do art. 320"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-74/inc-III",
+   "lei-5172-1966/art-52"
+  ],
+  "reason": "CTN art. 74, III, never amended, still defines circulation by reference to revoked art. 52.",
+  "tier": "A",
+  "phrase": "art. 52"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-90",
+   "lei-5172-1966/art-88/inc-II"
+  ],
+  "reason": "CTN art. 90 remains in the text, but the art. 88, II it relies on was revoked by LC 143/2013.",
+  "tier": "A",
+  "phrase": "inciso II do art. 88"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-91",
+   "lei-5172-1966/art-86"
+  ],
+  "reason": "CTN art. 91 is still in force, but the art. 86 it relies on was revoked by LC 143/2013.",
+  "tier": "A",
+  "phrase": "art. 86"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-97/inc-II",
+   "lei-5172-1966/art-39"
+  ],
+  "reason": "CTN art. 97, II still lists revoked art. 39 among its exceptions.",
+  "tier": "A",
+  "phrase": "arts. 21, 26, 39, 57 e 65"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-97/inc-II",
+   "lei-5172-1966/art-57"
+  ],
+  "reason": "CTN art. 97, II still lists revoked art. 57 among its exceptions.",
+  "tier": "A",
+  "phrase": "arts. 21, 26, 39, 57 e 65"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-97/inc-III",
+   "lei-5172-1966/art-52/par-3/inc-I"
+  ],
+  "reason": "CTN art. 97, III still excepts a provision of revoked art. 52.",
+  "tier": "A",
+  "phrase": "inciso I do § 3º do art. 52"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-97/inc-IV",
+   "lei-5172-1966/art-39"
+  ],
+  "reason": "CTN art. 97, IV still lists revoked art. 39 among its exceptions.",
+  "tier": "A",
+  "phrase": "arts. 21, 26, 39, 57 e 65"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-97/inc-IV",
+   "lei-5172-1966/art-57"
+  ],
+  "reason": "CTN art. 97, IV still lists revoked art. 57 among its exceptions.",
+  "tier": "A",
+  "phrase": "arts. 21, 26, 39, 57 e 65"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-7089-1983/art-3",
+   "lei-4595-1964/art-44"
+  ],
+  "reason": "An operative penalty clause still points to art. 44 of Lei 4.595, which Lei 13.506/2017 revoked.",
+  "tier": "B",
+  "phrase": "art. 44"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9477-1997/art-13",
+   "lei-4595-1964/art-44"
+  ],
+  "reason": "An operative penalty clause still points to art. 44 of Lei 4.595, which Lei 13.506/2017 revoked.",
+  "tier": "B",
+  "phrase": "art. 44"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-8134-1990/art-3",
+   "lei-7713-1988/art-12"
+  ],
+  "reason": "An operative withholding rule still cites art. 12 of Lei 7.713, which is no longer in force.",
+  "tier": "B",
+  "phrase": "arts. 7° e 12"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-8038-1990/art-19",
+   "cf/art-36/inc-IV"
+  ],
+  "reason": "Lei 8.038 art. 19 still cites CF art. 36, IV, which EC 45/2004 revoked and moved to inciso III.",
+  "tier": "B",
+  "phrase": "incisos II e IV do art. 36"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-8029-1990/art-8/par-5",
+   "lei-8212-1991/art-94/par-2"
+  ],
+  "reason": "The operative ABDI funding rule still cites art. 94 § 2º of Lei 8.212, which was revoked.",
+  "tier": "B",
+  "phrase": "§ 2º do art. 94"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-8021-1990/art-8",
+   "lei-4595-1964/art-38"
+  ],
+  "reason": "The operative tax-audit rule still excepts art. 38 of Lei 4.595, which LC 105/2001 revoked.",
+  "tier": "B",
+  "phrase": "art. 38"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-9602-1998/art-4",
+   "lei-9503-1997/art-320/par-unico"
+  ],
+  "reason": "FUNSET law still cites CTB art. 320's parágrafo único, which Lei 13.281/2016 renumbered.",
+  "tier": "B",
+  "phrase": "parágrafo único do art. 320"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-9602-1998/art-6/inc-I",
+   "lei-9503-1997/art-320/par-unico"
+  ],
+  "reason": "The FUNSET revenue rule still cites CTB art. 320's parágrafo único, which was renumbered.",
+  "tier": "B",
+  "phrase": "parágrafo único do art. 320"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9322-1996/art-4",
+   "dl-5452-1943/art-589/inc-IV"
+  ],
+  "reason": "Operative rule on the FAT share of the union contribution still cites CLT art. 589 IV, restructured by Lei 11.648/2008.",
+  "tier": "B",
+  "phrase": "inciso IV do art. 589"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-8177-1991/art-1/par-2",
+   "lei-4595-1964/art-44"
+  ],
+  "reason": "TR reference-bank reporting duty is still operative but its penalty cross-reference points to Lei 4.595 art. 44, revoked by Lei 13.506/2017.",
+  "tier": "B",
+  "phrase": "art. 44"
+ },
+ {
+  "key": [
+   "ref-not-in-repo",
+   "lei-8177-1991/art-31",
+   "cf/art-171/inc-II"
+  ],
+  "reason": "Operative TDE rule still defines eligible firms by CF art. 171 II, revoked by EC 6/1995.",
+  "tier": "B",
+  "phrase": "inciso II do art. 171"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-10865-2004/art-8/par-12/inc-XIII",
+   "lei-10833-2003/art-58-A"
+  ],
+  "reason": "Operative zero-rate rule still cites Lei 10.833 art. 58-A, revoked by Lei 13.097/2015.",
+  "tier": "B",
+  "phrase": "art. 58-A"
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-63-1990/art-3/par-1/inc-II",
+   "cf/art-146/par-unico"
+  ],
+  "reason": "Operative ICMS value-added rule still cites CF art. 146 sole paragraph, renumbered as § 1º by EC 132/2023.",
+  "tier": "B",
+  "phrase": "parágrafo único do art. 146"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lc-214-2025/art-149/par-2/inc-II",
+   "lc-214-2025/art-149/par-3"
+  ],
+  "reason": "Operative PcD vehicle price cap still excludes adaptation costs 'a que se refere o § 3º', which was revoked.",
+  "tier": "A",
+  "phrase": "§ 3º"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lc-214-2025/art-252/par-7",
+   "lc-214-2025/art-57/par-4"
+  ],
+  "reason": "Operative rule on individuals' real-estate operations still applies art. 57 § 4º, which was revoked.",
+  "tier": "A",
+  "phrase": "§ 4º do art. 57"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "dl-1001-1969/art-408",
+   "dl-1001-1969/art-233"
+  ],
+  "reason": "Operative wartime crime still cites CPM art. 233, revoked when Lei 14.688/2023 merged it into art. 232.",
+  "tier": "A",
+  "phrase": "arts. 232 e 233"
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "adct/art-34/par-11",
+   "cf/art-192/par-2"
+  ],
+  "tier": "hand",
+  "phrase": "arts. 159, I, \"c\", e 192, § 2º",
+  "reason": "EC 40/2003 revoked art. 192, § 2º; the mandate to create the Banco de Desenvolvimento do Centro-Oeste still cites it. Checked by hand against the Planalto page."
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-213",
+   "lei-5172-1966/art-52"
+  ],
+  "tier": "hand",
+  "phrase": "artigo 52",
+  "reason": "art. 52 revoked by Decreto-lei 406/1968; art. 213 still orders convênios for 'o imposto a que se refere o artigo 52'. Checked by hand against the Planalto page."
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-5172-1966/art-213/par-unico",
+   "lei-5172-1966/art-60"
+  ],
+  "tier": "hand",
+  "phrase": "artigo 60",
+  "reason": "arts. 59-62 revoked by Ato Complementar 31/1966; the parágrafo único still refers to art. 60. Checked by hand against the Planalto page."
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-123-2006/art-31/par-3",
+   "lc-123-2006/art-19/inc-I"
+  ],
+  "tier": "hand",
+  "phrase": "incisos I ou II do art. 19",
+  "reason": "same: art. 19, I and II revoked by LC 155/2016. Checked by hand against the Planalto page."
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lc-123-2006/art-31/par-3",
+   "lc-123-2006/art-19/inc-II"
+  ],
+  "tier": "hand",
+  "phrase": "incisos I ou II do art. 19",
+  "reason": "same: art. 19, I and II revoked by LC 155/2016. Checked by hand against the Planalto page."
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-7713-1988/art-40",
+   "lei-7713-1988/art-22/inc-II"
+  ],
+  "tier": "hand",
+  "phrase": "inciso II do art. 22",
+  "reason": "art. 22, II revoked by Lei 8.014/1990; art. 40 still excepts 'o disposto no inciso II do art. 22'. Checked by hand against the Planalto page."
+ },
+ {
+  "key": [
+   "dangling-ref",
+   "lei-9249-1995/art-9/par-3/inc-II",
+   "lei-9249-1995/art-9/par-4"
+  ],
+  "tier": "hand",
+  "phrase": "§ 4º",
+  "reason": "§ 4º of art. 9º revoked by Lei 9.430/1996; § 3º, II still excepts 'o disposto no § 4º'. Checked by hand against the Planalto page."
+ },
+ {
+  "key": [
+   "ref-to-inactive",
+   "lei-9250-1995/art-3",
+   "lei-7713-1988/art-12"
+  ],
+  "tier": "hand",
+  "phrase": "arts. 7°, 8° e 12",
+  "reason": "art. 12 of Lei 7.713/1988 revoked by Lei 13.149/2015; art. 3º of Lei 9.250 still cites 'arts. 7°, 8° e 12'. Checked by hand against the Planalto page."
+ }
+]

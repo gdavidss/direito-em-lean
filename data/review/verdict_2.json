@@ -1,0 +1,402 @@
+[
+ {
+  "id": 841,
+  "verdict": "misread",
+  "reason": "Art. 281 of the CBA appears to have a parágrafo único; the absence looks like a parsing gap, not a dead reference."
+ },
+ {
+  "id": 842,
+  "verdict": "misread",
+  "reason": "'artigo 275, II, letra e, do CPC' cites the Code of Civil Procedure, not the CBA."
+ },
+ {
+  "id": 844,
+  "verdict": "real",
+  "reason": "Operative liability rule still cites CBA art. 221, which is inactive."
+ },
+ {
+  "id": 845,
+  "verdict": "misread",
+  "reason": "CBA art. 21 carries a parágrafo único on prohibited equipment, so the absence is likely a parser gap."
+ },
+ {
+  "id": 864,
+  "verdict": "real",
+  "reason": "CPP art. 24's parágrafo único was renumbered § 1º by Lei 8.699/1993, but art. 38 still cites the old designation."
+ },
+ {
+  "id": 869,
+  "verdict": "real",
+  "reason": "CPP art. 312's parágrafo único became § 1º under Lei 13.964/2019, but art. 282 § 4º was never updated."
+ },
+ {
+  "id": 873,
+  "verdict": "misread",
+  "reason": "'arts. 395 a 398' is a range where only the endpoint art. 398 was revoked."
+ },
+ {
+  "id": 874,
+  "verdict": "real",
+  "reason": "Art. 571, II still sets nullity deadlines by reference to revoked art. 500."
+ },
+ {
+  "id": 875,
+  "verdict": "real",
+  "reason": "Art. 571, III still sets the deadline by reference to revoked art. 537."
+ },
+ {
+  "id": 876,
+  "verdict": "real",
+  "reason": "Art. 571, VI still sets nullity deadlines by reference to revoked art. 500."
+ },
+ {
+  "id": 877,
+  "verdict": "real",
+  "reason": "Art. 583, II still lists art. 581, VI, which Lei 11.689/2008 revoked."
+ },
+ {
+  "id": 878,
+  "verdict": "real",
+  "reason": "Art. 597 still excepts the effects of art. 393, which Lei 12.403/2011 revoked."
+ },
+ {
+  "id": 879,
+  "verdict": "real",
+  "reason": "Art. 624's parágrafo único was replaced by §§, but art. 625 § 3º still cites the old designation."
+ },
+ {
+  "id": 887,
+  "verdict": "real",
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed."
+ },
+ {
+  "id": 888,
+  "verdict": "real",
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed."
+ },
+ {
+  "id": 889,
+  "verdict": "real",
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed."
+ },
+ {
+  "id": 890,
+  "verdict": "real",
+  "reason": "Operative competence clause cites CTB art. 66, which was vetoed."
+ },
+ {
+  "id": 892,
+  "verdict": "real",
+  "reason": "Infraction in CTB art. 255 cites a parágrafo único of art. 59 that does not exist."
+ },
+ {
+  "id": 894,
+  "verdict": "real",
+  "reason": "Operative points exception lists art. 233-A, which was vetoed."
+ },
+ {
+  "id": 895,
+  "verdict": "real",
+  "reason": "Art. 282 § 3º still cites § 1º of art. 259, which was vetoed."
+ },
+ {
+  "id": 896,
+  "verdict": "real",
+  "reason": "Art. 284's parágrafo único was replaced by numbered §§, but art. 286 § 1º still cites it."
+ },
+ {
+  "id": 898,
+  "verdict": "real",
+  "reason": "Art. 320's parágrafo único was renumbered, but the auction-proceeds rule still cites it."
+ },
+ {
+  "id": 899,
+  "verdict": "intended",
+  "reason": "Art. 333 is a spent one-off deadline of 120 days after the CONTRAN appointments."
+ },
+ {
+  "id": 908,
+  "verdict": "real",
+  "reason": "CTN art. 74, III, never amended, still defines circulation by reference to revoked art. 52."
+ },
+ {
+  "id": 909,
+  "verdict": "real",
+  "reason": "CTN art. 90 remains in the text, but the art. 88, II it relies on was revoked by LC 143/2013."
+ },
+ {
+  "id": 910,
+  "verdict": "real",
+  "reason": "CTN art. 91 is still in force, but the art. 86 it relies on was revoked by LC 143/2013."
+ },
+ {
+  "id": 911,
+  "verdict": "real",
+  "reason": "CTN art. 97, II still lists revoked art. 39 among its exceptions."
+ },
+ {
+  "id": 912,
+  "verdict": "real",
+  "reason": "CTN art. 97, II still lists revoked art. 57 among its exceptions."
+ },
+ {
+  "id": 913,
+  "verdict": "real",
+  "reason": "CTN art. 97, III still excepts a provision of revoked art. 52."
+ },
+ {
+  "id": 914,
+  "verdict": "real",
+  "reason": "CTN art. 97, IV still lists revoked art. 39 among its exceptions."
+ },
+ {
+  "id": 915,
+  "verdict": "real",
+  "reason": "CTN art. 97, IV still lists revoked art. 57 among its exceptions."
+ },
+ {
+  "id": 916,
+  "verdict": "intended",
+  "reason": "Art. 213 is a spent transitional provision on the old ICM aliquot conventions."
+ },
+ {
+  "id": 917,
+  "verdict": "intended",
+  "reason": "Art. 213's parágrafo único is a spent transitional provision on old municipal aliquot conventions."
+ },
+ {
+  "id": 943,
+  "verdict": "intended",
+  "reason": "The provision deliberately names legacy advantages incorporated under the revoked arts. 190/192 of Lei 8.112."
+ },
+ {
+  "id": 969,
+  "verdict": "misread",
+  "reason": "These starred articles look like quoted amending text inserted into another law, so 'desta Lei' was misattributed."
+ },
+ {
+  "id": 970,
+  "verdict": "misread",
+  "reason": "These starred articles look like quoted amending text inserted into another law, so 'desta Lei' was misattributed."
+ },
+ {
+  "id": 971,
+  "verdict": "misread",
+  "reason": "These starred articles look like quoted amending text inserted into another law, so 'desta Lei' was misattributed."
+ },
+ {
+  "id": 989,
+  "verdict": "intended",
+  "reason": "Transitional pandemic consignment rule tied to loans contracted under the 2020-2021 window."
+ },
+ {
+  "id": 1080,
+  "verdict": "intended",
+  "reason": "Time-limited dispensation tied to a transitional ADCT deadline that has passed."
+ },
+ {
+  "id": 1097,
+  "verdict": "intended",
+  "reason": "The provision deliberately names legacy advantages incorporated under the revoked art. 192 of Lei 8.112."
+ },
+ {
+  "id": 1098,
+  "verdict": "intended",
+  "reason": "The provision deliberately names legacy advantages incorporated under the revoked art. 192 of Lei 8.112."
+ },
+ {
+  "id": 1099,
+  "verdict": "intended",
+  "reason": "The provision deliberately names legacy advantages incorporated under the revoked art. 193 of Lei 8.112."
+ },
+ {
+  "id": 1139,
+  "verdict": "real",
+  "reason": "An operative penalty clause still points to art. 44 of Lei 4.595, which Lei 13.506/2017 revoked."
+ },
+ {
+  "id": 1163,
+  "verdict": "real",
+  "reason": "An operative clause still refers to art. 66 of Lei 4.728, which Lei 10.931/2004 revoked."
+ },
+ {
+  "id": 1185,
+  "verdict": "real",
+  "reason": "An operative penalty clause still points to art. 44 of Lei 4.595, which Lei 13.506/2017 revoked."
+ },
+ {
+  "id": 1186,
+  "verdict": "intended",
+  "reason": "Amnesty expressly concerns art. 41 of Lei 8.212 in its earlier wording."
+ },
+ {
+  "id": 1187,
+  "verdict": "real",
+  "reason": "An operative withholding rule still cites art. 12 of Lei 7.713, which is no longer in force."
+ },
+ {
+  "id": 1189,
+  "verdict": "intended",
+  "reason": "The rule applies only to the 1991 tax year, base year 1990."
+ },
+ {
+  "id": 1191,
+  "verdict": "intended",
+  "reason": "One-off 1990 rule on lapsed MPs cites art. 62 as worded before EC 32/2001."
+ },
+ {
+  "id": 1192,
+  "verdict": "intended",
+  "reason": "One-off 1990 rule on lapsed MPs cites art. 62 as worded before EC 32/2001."
+ },
+ {
+  "id": 1193,
+  "verdict": "intended",
+  "reason": "One-off 1990 rule on lapsed MPs cites art. 62 as worded before EC 32/2001."
+ },
+ {
+  "id": 1210,
+  "verdict": "intended",
+  "reason": "One-off 1990 rule on lapsed MPs cites art. 62 as worded before EC 32/2001."
+ },
+ {
+  "id": 1219,
+  "verdict": "intended",
+  "reason": "Spent 1990 rule converting tax amounts into the extinct BTN Fiscal."
+ },
+ {
+  "id": 1220,
+  "verdict": "intended",
+  "reason": "Spent 1990 rule converting tax amounts into the extinct BTN Fiscal."
+ },
+ {
+  "id": 1221,
+  "verdict": "intended",
+  "reason": "The rule applies only to the 1989 base year."
+ },
+ {
+  "id": 1224,
+  "verdict": "real",
+  "reason": "Lei 8.038 art. 19 still cites CF art. 36, IV, which EC 45/2004 revoked and moved to inciso III."
+ },
+ {
+  "id": 1247,
+  "verdict": "intended",
+  "reason": "The LDO 1991 provision is spent; it cited CF art. 156, IV before EC 3/1993."
+ },
+ {
+  "id": 1249,
+  "verdict": "intended",
+  "reason": "One-off 1990 rule on a lapsed MP cites art. 62 as worded before EC 32/2001."
+ },
+ {
+  "id": 1250,
+  "verdict": "real",
+  "reason": "The operative ABDI funding rule still cites art. 94 § 2º of Lei 8.212, which was revoked."
+ },
+ {
+  "id": 1252,
+  "verdict": "intended",
+  "reason": "One-off 1990 rule on a lapsed MP cites art. 62 as worded before EC 32/2001."
+ },
+ {
+  "id": 1254,
+  "verdict": "real",
+  "reason": "The operative tax-audit rule still excepts art. 38 of Lei 4.595, which LC 105/2001 revoked."
+ },
+ {
+  "id": 1266,
+  "verdict": "intended",
+  "reason": "This 1955 law on the old Federal District jury cites the CPP jury chapter that Lei 11.689/2008 replaced."
+ },
+ {
+  "id": 1284,
+  "verdict": "intended",
+  "reason": "A one-off 1998 debt-assumption program refers to the installment regime then in force."
+ },
+ {
+  "id": 1285,
+  "verdict": "intended",
+  "reason": "Clause of a one-off 1998 debt agreement program referring to the regime then in force."
+ },
+ {
+  "id": 1290,
+  "verdict": "misread",
+  "reason": "The citing article is an amending clause that rewrites arts. 38, 45 etc. of Lei 8.212."
+ },
+ {
+  "id": 1291,
+  "verdict": "misread",
+  "reason": "The citing article is an amending clause that rewrites arts. 38, 45 etc. of Lei 8.212."
+ },
+ {
+  "id": 1292,
+  "verdict": "intended",
+  "reason": "The amnesty covers past conduct under the since-revoked art. 95, d."
+ },
+ {
+  "id": 1293,
+  "verdict": "intended",
+  "reason": "Vigência clause setting the start date of art. 55's new wording in April 1999."
+ },
+ {
+  "id": 1294,
+  "verdict": "intended",
+  "reason": "One-off cancellation of exemptions as of April 1999 under then-current art. 55."
+ },
+ {
+  "id": 1317,
+  "verdict": "intended",
+  "reason": "The provision deliberately names legacy advantages incorporated under the revoked art. 192 of Lei 8.112."
+ },
+ {
+  "id": 1318,
+  "verdict": "intended",
+  "reason": "The provision deliberately names legacy advantages incorporated under the revoked art. 193 of Lei 8.112."
+ },
+ {
+  "id": 1319,
+  "verdict": "intended",
+  "reason": "One-off 1998 transformation of anuênios under art. 67 as then in force."
+ },
+ {
+  "id": 1320,
+  "verdict": "intended",
+  "reason": "The 30-day option window after the 1998 enquadramentos is long spent."
+ },
+ {
+  "id": 1321,
+  "verdict": "real",
+  "reason": "The operative periodicity rule still cites the salary-base scale of art. 29 of Lei 8.212, which was revoked."
+ },
+ {
+  "id": 1323,
+  "verdict": "misread",
+  "reason": "The target text is art. 22-A, so the parser conflated it with art. 22, whose § 1º (banks) is in force."
+ },
+ {
+  "id": 1324,
+  "verdict": "misread",
+  "reason": "The target text is art. 22-A, so the parser conflated it with art. 22, whose § 1º (banks) is in force."
+ },
+ {
+  "id": 1328,
+  "verdict": "misread",
+  "reason": "The target text is art. 22-A, so the parser conflated it with art. 22, whose § 1º (banks) is in force."
+ },
+ {
+  "id": 1329,
+  "verdict": "misread",
+  "reason": "The target text is art. 22-A, so the parser conflated it with art. 22, whose § 1º (banks) is in force."
+ },
+ {
+  "id": 1333,
+  "verdict": "real",
+  "reason": "FUNSET law still cites CTB art. 320's parágrafo único, which Lei 13.281/2016 renumbered."
+ },
+ {
+  "id": 1334,
+  "verdict": "real",
+  "reason": "The FUNSET revenue rule still cites CTB art. 320's parágrafo único, which was renumbered."
+ }
+]

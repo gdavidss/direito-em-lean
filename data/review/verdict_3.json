@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1348,
+  "verdict": "intended",
+  "reason": "Cites a 1965 income-tax incentive regime for voluntary public-debt subscriptions that has long been superseded."
+ },
+ {
+  "id": 1363,
+  "verdict": "intended",
+  "reason": "Rule on nominating classist judges is spent since EC 24/1999 abolished them; cites original 1988 text of CF art. 115."
+ },
+ {
+  "id": 1364,
+  "verdict": "intended",
+  "reason": "One-off transition option for former Territory court staff via transferência, an institute later abolished."
+ },
+ {
+  "id": 1365,
+  "verdict": "intended",
+  "reason": "Rule on nominating classist judges is spent since EC 24/1999 abolished them; cites original 1988 text of CF art. 115."
+ },
+ {
+  "id": 1367,
+  "verdict": "intended",
+  "reason": "The adicional por tempo de serviço of Lei 8.112 art. 67 was abolished, so the 1991 calculation rule is spent."
+ },
+ {
+  "id": 1369,
+  "verdict": "intended",
+  "reason": "Rule on nominating classist judges is spent since EC 24/1999 abolished them; cites original 1988 text of CF art. 115."
+ },
+ {
+  "id": 1373,
+  "verdict": "intended",
+  "reason": "One-off rule about 1990 provisional measures under the original CF art. 62 sole paragraph."
+ },
+ {
+  "id": 1385,
+  "verdict": "real",
+  "reason": "Operative rule on the FAT share of the union contribution still cites CLT art. 589 IV, restructured by Lei 11.648/2008."
+ },
+ {
+  "id": 1388,
+  "verdict": "intended",
+  "reason": "CPMF zero-rate rule is spent since the CPMF expired at the end of 2007."
+ },
+ {
+  "id": 1389,
+  "verdict": "intended",
+  "reason": "CPMF zero-rate rule is spent since the CPMF expired at the end of 2007."
+ },
+ {
+  "id": 1393,
+  "verdict": "intended",
+  "reason": "Rule on nominating classist judges is spent since EC 24/1999 abolished them; cites original 1988 text of CF art. 115."
+ },
+ {
+  "id": 1398,
+  "verdict": "intended",
+  "reason": "Citing act is the 1992 budget guidelines law (LDO), spent, citing CF text as it stood in 1991."
+ },
+ {
+  "id": 1401,
+  "verdict": "intended",
+  "reason": "Citing act is the 1992 budget guidelines law (LDO), spent."
+ },
+ {
+  "id": 1405,
+  "verdict": "real",
+  "reason": "TR reference-bank reporting duty is still operative but its penalty cross-reference points to Lei 4.595 art. 44, revoked by Lei 13.506/2017."
+ },
+ {
+  "id": 1407,
+  "verdict": "real",
+  "reason": "Operative TDE rule still defines eligible firms by CF art. 171 II, revoked by EC 6/1995."
+ },
+ {
+  "id": 1428,
+  "verdict": "intended",
+  "reason": "One-off extinction of credits for a past period, judged by the rule in force at the time."
+ },
+ {
+  "id": 1433,
+  "verdict": "real",
+  "reason": "Operative rule extends transfer-pricing arts. 18 to 22 of Lei 9.430, which were all revoked by the 2023 transfer-pricing reform."
+ },
+ {
+  "id": 1434,
+  "verdict": "real",
+  "reason": "Operative rule extends transfer-pricing arts. 18 to 22 of Lei 9.430, which were all revoked by the 2023 transfer-pricing reform."
+ },
+ {
+  "id": 1465,
+  "verdict": "misread",
+  "reason": "The alíneas sit in inciso III of art. 36's parágrafo único; the parser attached the inciso to the article caput."
+ },
+ {
+  "id": 1466,
+  "verdict": "misread",
+  "reason": "The alíneas sit in inciso III of art. 36's parágrafo único; the parser attached the inciso to the article caput."
+ },
+ {
+  "id": 1467,
+  "verdict": "misread",
+  "reason": "The alíneas sit in inciso III of art. 36's parágrafo único; the parser attached the inciso to the article caput."
+ },
+ {
+  "id": 1489,
+  "verdict": "intended",
+  "reason": "Abono de permanência for servants who met the pre-EC 103/2019 retirement requirements deliberately cites the old CF art. 40 text."
+ },
+ {
+  "id": 1493,
+  "verdict": "real",
+  "reason": "Operative zero-rate rule still cites Lei 10.833 art. 58-A, revoked by Lei 13.097/2015."
+ },
+ {
+  "id": 1497,
+  "verdict": "intended",
+  "reason": "Effective-date clause of Lei 10.865/2004."
+ },
+ {
+  "id": 1498,
+  "verdict": "intended",
+  "reason": "Effective-date clause of Lei 10.865/2004."
+ },
+ {
+  "id": 1499,
+  "verdict": "intended",
+  "reason": "Effective-date clause of Lei 10.865/2004."
+ },
+ {
+  "id": 1518,
+  "verdict": "real",
+  "reason": "LC 61/1989 still governs the IPI-export transfer but cites ICMS as CF art. 155 I b, renumbered to art. 155 II by EC 3/1993."
+ },
+ {
+  "id": 1525,
+  "verdict": "intended",
+  "reason": "LC 176/2020 settles the ADCT art. 91 compensation, so it deliberately refers to that since-revoked transitional rule."
+ },
+ {
+  "id": 1526,
+  "verdict": "intended",
+  "reason": "LC 176/2020 settles the ADCT art. 91 compensation, so it deliberately refers to that since-revoked transitional rule."
+ },
+ {
+  "id": 1527,
+  "verdict": "intended",
+  "reason": "LC 176/2020 settles the ADCT art. 91 compensation, so it deliberately refers to that since-revoked transitional rule."
+ },
+ {
+  "id": 1528,
+  "verdict": "intended",
+  "reason": "1944 rule on minimum-wage commissions, an institution long abolished; spent."
+ },
+ {
+  "id": 1535,
+  "verdict": "intended",
+  "reason": "Effective-date clause of Lei 10.833/2003."
+ },
+ {
+  "id": 1536,
+  "verdict": "intended",
+  "reason": "Effective-date clause of Lei 10.833/2003."
+ },
+ {
+  "id": 1553,
+  "verdict": "real",
+  "reason": "Operative ICMS value-added rule still cites CF art. 146 sole paragraph, renumbered as § 1º by EC 132/2023."
+ },
+ {
+  "id": 1586,
+  "verdict": "misread",
+  "reason": "The phrase does not appear in the citing provision's text."
+ },
+ {
+  "id": 1587,
+  "verdict": "misread",
+  "reason": "The phrase does not appear in the citing provision's text."
+ },
+ {
+  "id": 1590,
+  "verdict": "misread",
+  "reason": "The phrase does not appear in the citing provision's text."
+ },
+ {
+  "id": 1591,
+  "verdict": "misread",
+  "reason": "The phrase does not appear in the citing provision's text."
+ },
+ {
+  "id": 1607,
+  "verdict": "intended",
+  "reason": "1981 gratification for CLT social-security staff who later moved to the statutory regime; spent."
+ },
+ {
+  "id": 1611,
+  "verdict": "intended",
+  "reason": "1980s income-tax exemption for debt-conversion funds, superseded by later fund taxation law; spent."
+ },
+ {
+  "id": 1612,
+  "verdict": "intended",
+  "reason": "1980s income-tax exemption for investment companies and funds, superseded by later fund taxation law; spent."
+ },
+ {
+  "id": 1613,
+  "verdict": "intended",
+  "reason": "Pre-1988 FPE reserve distribution under CTN arts. 88 to 90, superseded by the 1988 Constitution and LC 62/1989."
+ },
+ {
+  "id": 1627,
+  "verdict": "intended",
+  "reason": "1980s income-tax regime for foreign-held funds, superseded by later fund taxation law; spent."
+ },
+ {
+  "id": 1637,
+  "verdict": "misread",
+  "reason": "Range 'alíneas a a n' of art. 2º; flagged endpoint looks like a parsing-level artifact of a long-dead 1974 incentive."
+ },
+ {
+  "id": 1638,
+  "verdict": "misread",
+  "reason": "Range 'alíneas a a n' of art. 2º; flagged endpoint looks like a parsing-level artifact of a long-dead 1974 incentive."
+ },
+ {
+  "id": 1664,
+  "verdict": "misread",
+  "reason": "Citing provision is amending text inserted into DL 2.035/1940, not an operative reference of its own."
+ },
+ {
+  "id": 1665,
+  "verdict": "misread",
+  "reason": "Citing provision is amending text inserted into DL 2.035/1940, not an operative reference of its own."
+ },
+ {
+  "id": 1694,
+  "verdict": "real",
+  "reason": "LC 214 art. 19 cites § 2º of art. 14, which does not exist in the repo or on Planalto."
+ },
+ {
+  "id": 1701,
+  "verdict": "real",
+  "reason": "Operative PcD vehicle price cap still excludes adaptation costs 'a que se refere o § 3º', which was revoked."
+ },
+ {
+  "id": 1702,
+  "verdict": "real",
+  "reason": "Operative rule on individuals' real-estate operations still applies art. 57 § 4º, which was revoked."
+ },
+ {
+  "id": 1703,
+  "verdict": "misread",
+  "reason": "Range 'incisos I a III' where only the endpoint inciso III is vetoed."
+ },
+ {
+  "id": 1709,
+  "verdict": "real",
+  "reason": "LC 214 art. 454 § 1º cites inciso I of § 2º of art. 450, absent from the repo and Planalto."
+ },
+ {
+  "id": 1790,
+  "verdict": "misread",
+  "reason": "Lei 4.595 art. 4º plainly has incisos; 'absent' looks like an artifact of parsing the vetoed caput, and the 1967 rule is long superseded."
+ },
+ {
+  "id": 1824,
+  "verdict": "intended",
+  "reason": "1982 income-tax exemption for foreign-held investment companies, superseded by later fund taxation law; spent."
+ },
+ {
+  "id": 1829,
+  "verdict": "intended",
+  "reason": "1976 exclusion from a 1974 income-tax incentive that no longer exists; spent."
+ },
+ {
+  "id": 1830,
+  "verdict": "intended",
+  "reason": "1976 exclusion from a 1974 income-tax incentive that no longer exists; spent."
+ },
+ {
+  "id": 1833,
+  "verdict": "misread",
+  "reason": "CPM art. 240 has §§ 4º and 5º; 'absent' on both sides looks like a parsing artifact."
+ },
+ {
+  "id": 1834,
+  "verdict": "real",
+  "reason": "Operative wartime crime still cites CPM art. 233, revoked when Lei 14.688/2023 merged it into art. 232."
+ },
+ {
+  "id": 1862,
+  "verdict": "intended",
+  "reason": "1983 withholding rule for funds under Lei 4.728 art. 50, superseded by later fund taxation law; spent."
+ },
+ {
+  "id": 1867,
+  "verdict": "misread",
+  "reason": "Parser confused Lei 8.212 art. 22 with art. 22-A (target text is 22-A); art. 22 § 1º on banks is in force."
+ },
+ {
+  "id": 1874,
+  "verdict": "misread",
+  "reason": "'alínea a' refers to art. 78 caput alíneas; parser attached it to § 1º."
+ },
+ {
+  "id": 1875,
+  "verdict": "misread",
+  "reason": "Malformed target from 'alínea a , o' (empty alínea id)."
+ },
+ {
+  "id": 1876,
+  "verdict": "misread",
+  "reason": "'alíneas c e d' refer to art. 109 caput alíneas; parser resolved to a wrong paragraph with empty id."
+ },
+ {
+  "id": 1877,
+  "verdict": "misread",
+  "reason": "Alíneas refer to art. 277 nº V; parser invented a parágrafo único path."
+ },
+ {
+  "id": 1878,
+  "verdict": "misread",
+  "reason": "Alíneas refer to art. 277 nº V; parser invented a parágrafo único path."
+ },
+ {
+  "id": 1879,
+  "verdict": "misread",
+  "reason": "Alínea refers to art. 277 nº V; parser invented a parágrafo único path."
+ },
+ {
+  "id": 1880,
+  "verdict": "misread",
+  "reason": "Alínea refers to art. 277 nº V; parser invented a parágrafo único path."
+ },
+ {
+  "id": 1881,
+  "verdict": "misread",
+  "reason": "Alínea refers to art. 277 nº V; parser invented a parágrafo único path."
+ },
+ {
+  "id": 1882,
+  "verdict": "misread",
+  "reason": "'alínea a, deste artigo' means art. 287 alínea a, not an alínea of the parágrafo único."
+ },
+ {
+  "id": 1888,
+  "verdict": "misread",
+  "reason": "Citing provision is an amending act rewriting Lei 4.595 art. 4º XIV, and that article's incisos were not parsed."
+ },
+ {
+  "id": 1937,
+  "verdict": "intended",
+  "reason": "Refers to the fines in the historic wording given by DL 34/1966; a superseded 1979 reduction rule."
+ },
+ {
+  "id": 1951,
+  "verdict": "intended",
+  "reason": "1941 transition rule for pending criminal cases under the new CPP; spent."
+ },
+ {
+  "id": 1975,
+  "verdict": "intended",
+  "reason": "Twelve-month authorization from 1965; spent."
+ },
+ {
+  "id": 1993,
+  "verdict": "misread",
+  "reason": "Duplicate comes from art. 22-A being merged into art. 22 in the source file."
+ },
+ {
+  "id": 1994,
+  "verdict": "misread",
+  "reason": "Duplicate comes from art. 22-A being merged into art. 22 in the source file."
+ },
+ {
+  "id": 2000,
+  "verdict": "misread",
+  "reason": "Duplicate comes from art. 22-A being merged into art. 22 in the source file."
+ },
+ {
+  "id": 2004,
+  "verdict": "misread",
+  "reason": "Duplicate comes from art. 25-A being merged into art. 25 in the source file."
+ },
+ {
+  "id": 2648,
+  "verdict": "misread",
+  "reason": "Unbalanced parenthesis comes from the editorial (VETADO) markers, not the enacted text."
+ },
+ {
+  "id": 2649,
+  "verdict": "misread",
+  "reason": "Extra parenthesis comes from the editorial (Vetado) marker, not the enacted text."
+ },
+ {
+  "id": 2708,
+  "verdict": "misread",
+  "reason": "Stray closing parenthesis looks like a compilation artifact, not enacted text."
+ }
+]

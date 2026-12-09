@@ -1,0 +1,1424 @@
+[
+ {
+  "id": 502,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-7766-1989/art-4/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7766-1989/art-4: O ouro destinado ao mercado financeiro sujeita-se, desde sua extração inclusive, exclusivamente à incidência do imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários.",
+   "lei-7766-1989/art-4/par-unico: A alíquota desse imposto será de 1% (um por cento), assegurada a transferência do montante arrecadado, nos termos do art. 153, § 5º, incisos I e II, da Constituição Federal."
+  ],
+  "phrase": "art. 153, § 5º, incisos I e II",
+  "target": "cf/art-153/par-5/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete à União instituir impostos sobre:"
+ },
+ {
+  "id": 503,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-7782-1989/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7782-1989/art-5: Para efeito do disposto no art. 23 da Lei nº 7.713, de 22 de dezembro de 1988, o rendimento bruto de que tratam o art. 1º e o art. 2º, I, a, será considerado como percebido de fonte pagadora única, no mês em que tiver ocorrido a retenção ou provisão do imposto."
+  ],
+  "phrase": "art. 23",
+  "target": "lei-7713-1988/art-23",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 505,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-7842-1989/art-2/inc-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7842-1989/art-2: Para atender à composição a que se refere o artigo anterior ficam criados os seguintes cargos e funções de Juiz:",
+   "lei-7842-1989/art-2/inc-I: 3 (três) cargos de Juiz Togado, vitalícios, a serem providos em consonância com o inciso I do parágrafo único do art. 115 da Constituição Federal;"
+  ],
+  "phrase": "inciso I do parágrafo único do art. 115",
+  "target": "cf/art-115/par-unico/inc-I",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+ },
+ {
+  "id": 509,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-7738-1989/art-24",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7738-1989/art-24: A diferença de imposto de que trata o art. 24 da Lei nº 7.713, de 22 de dezembro de 1988, apurada mensalmente, será atualizada monetariamente com base no coeficiente obtido com a divisão do índice do mês de dezembro do ano-base pelo índice do mês a que se referir a diferença."
+  ],
+  "phrase": "art. 24",
+  "target": "lei-7713-1988/art-24",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 511,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-7751-1989/art-1/par-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7751-1989/art-1: O rendimento bruto produzido por quaisquer aplicações financeiras de renda fixa, auferido por beneficiário identificado, fica sujeito à incidência do imposto de renda na fonte às seguintes alíquotas:",
+   "lei-7751-1989/art-1/par-4: Para efeito do disposto no art. 23 da Lei nº 7.713, de 22 de dezembro de 1988, o rendimento bruto de que trata este artigo será considerado como percebido de fonte pagadora única, no mês em que tiver ocorrido a retenção ou provisão do imposto."
+  ],
+  "phrase": "art. 23",
+  "target": "lei-7713-1988/art-23",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 518,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-7730-1989/art-31",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7730-1989/art-31: O limite de isenção previsto no § 1º, do art. 45 da Lei nº 7.713, de 22 de dezembro de 1988, é aplicável, exclusivamente, aos rendimentos auferidos por pessoas físicas."
+  ],
+  "phrase": "§ 1º, do art. 45",
+  "target": "lei-7713-1988/art-45/par-1",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 519,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-7730-1989/art-32",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7730-1989/art-32: Os rendimentos e ganhos de capital auferidos, a partir de 1º fevereiro de 1989, pelos fundos em condomínio referidos no art. 50 da Lei nº 4.728, de 14 de julho de 1965 ou clubes de investimento constituídos na forma da legislação pertinente, exceto os Fundos de Aplicações de Curto Prazo, ficam sujeitos à incidência de imposto de renda na fonte, de acordo com a legislação aplicável a estes rendimen"
+  ],
+  "phrase": "art. 50",
+  "target": "lei-4728-1965/art-50",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 525,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-7800-1989/art-11",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7800-1989/art-11: Para efeito do disposto no art. 169, parágrafo único, da Constituição Federal, fica estabelecido que:"
+  ],
+  "phrase": "art. 169, parágrafo único",
+  "target": "cf/art-169/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos Municípios não pode exceder os limites estabelecidos em lei complementar."
+ },
+ {
+  "id": 526,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-7800-1989/art-17/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-7800-1989/art-17: A despesa com transferência de recursos da União para Estado, Distrito Federal ou Município, mediante convênio, acordo, ajuste ou outros instrumentos congêneres, ressalvada a destinada a atender calamidade pública, só poderá ser concretizada se a unidade beneficiada comprovar, que:",
+   "lei-7800-1989/art-17/par-1: Para efeito do disposto no inciso II, deste artigo, são ressalvados os impostos a que se refere o art. 155, inciso I, alínea a, e o art. 156, incisos II, III e IV, da Constituição Federal, quando comprovada a ausência dos respectivos fatos geradores."
+  ],
+  "phrase": "art. 156, incisos II, III e IV",
+  "target": "cf/art-156/inc-IV",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete aos Municípios instituir impostos sobre:"
+ },
+ {
+  "id": 532,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8689-1993/art-5/par-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8689-1993/art-5: Os servidores do Inamps, ocupantes de cargos efetivos, passam a integrar o Quadro de Pessoal Permanente do Ministério da Saúde, respeitados os seus direitos, deveres e vantagens, sendo-lhes garantido o direito de opção por redistribuição para o Ministério da Previdência Social ou outro órgão ou entidade federal, observado o interesse geral da Administração Pública e o específico do Sistema Único d",
+   "lei-8689-1993/art-5/par-5: Serão computados para fins do art. 2º da Lei nº 6.732, de 4 de dezembro de 1979, e do art. 193 da Lei nº 8.112, de 12 de dezembro de 1990, os períodos de função gratificada ou cargo em comissão exercidos por servidores do Ministério da Saúde ou de entidades vinculadas, nos órgãos e entidades do Sistema Único de Saúde nos estados, no Distrito Federal e nos municípios."
+  ],
+  "phrase": "art. 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 533,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8620-1993/art-9/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8620-1993/art-9: Excepcionalmente, nos meses de fevereiro a julho de 1993, os débitos junto à Seguridade Social, relativos a competências anteriores a 1º de dezembro de 1992, incluídos ou não em notificação, poderão ser objeto de acordo para pagamento parcelado nas seguintes condições:",
+   "lei-8620-1993/art-9/par-unico: As empresas adimplentes com a Seguridade Social que possuem acordo de parcelamento em sessenta meses poderão optar pelas condições de parcelamento previstas neste artigo, não prevalecendo, neste caso, o disposto no § 5º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§ 5º do art. 38",
+  "target": "lei-8212-1991/art-38/par-5",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 534,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8620-1993/art-11",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8620-1993/art-11: Aplicam-se aos parcelamentos concedidos nos termos dos arts. 9º e 10 desta lei as condições estabelecidas nos §§ 3º e 4º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§§ 3º e 4º do art. 38",
+  "target": "lei-8212-1991/art-38/par-3",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 535,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8620-1993/art-11",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8620-1993/art-11: Aplicam-se aos parcelamentos concedidos nos termos dos arts. 9º e 10 desta lei as condições estabelecidas nos §§ 3º e 4º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§§ 3º e 4º do art. 38",
+  "target": "lei-8212-1991/art-38/par-4",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 564,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-3754-1960/art-10/inc-II/ali-d",
+  "citing_act": "",
+  "citing_words": [
+   "lei-3754-1960/art-10: Ao Tribunal compete:",
+   "lei-3754-1960/art-10/inc-II: Julgar:",
+   "lei-3754-1960/art-10/inc-II/ali-d: os recursos nos casos a que se refere o art. 557, parágrafo único, do Código de Processo Penal;"
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 565,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-3754-1960/art-10/inc-II/ali-d",
+  "citing_act": "",
+  "citing_words": [
+   "lei-3754-1960/art-10: Ao Tribunal compete:",
+   "lei-3754-1960/art-10/inc-II: Julgar:",
+   "lei-3754-1960/art-10/inc-II/ali-d: os recursos nos casos a que se refere o art. 557, parágrafo único, do Código de Processo Penal;"
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 579,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8911-1994/art-9",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8911-1994/art-9: É incompatível a percepção cumulativa das vantagens incorporadas de acordo com o art. 2º da Lei nº 6.732, de 4 de dezembro de 1979, e a prevista no § 2º do art. 62 da Lei nº 8.112, de 11 de dezembro de 1990."
+  ],
+  "phrase": "§ 2º do art. 62",
+  "target": "lei-8112-1990/art-62/par-2",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Ao servidor ocupante de cargo efetivo investido em função de direção, chefia ou assessoramento, cargo de provimento em comissão ou de Natureza Especial é devida retribuição pelo seu exercício."
+ },
+ {
+  "id": 587,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8870-1994/art-17",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8870-1994/art-17: Aplica-se aos parcelamentos previstos nos arts. 15 e 16 desta lei o disposto nos parágrafos 3º e 5º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "art. 38",
+  "target": "lei-8212-1991/art-38",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 588,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8870-1994/art-25/par-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8870-1994/art-25: A. As contribuições de que tratam os incisos I e II do art. 22 da Lei no 8.212, de 24 de julho de 1991, serão devidas pelos cooperados, na forma do art. 25 desta Lei, se pessoa jurídica, e do art. 25 da Lei nº 8.212, de 24 de julho de 1991, se pessoa física, quando a cooperativa de produção rural contratar pessoal, exclusivamente, para colheita de produção de seus cooperados.",
+   "lei-8870-1994/art-25/par-3: Não se aplica o disposto no § 9º do art. 25 da Lei nº 8.212, de 24 de julho de 1991, à contratação realizada na forma deste artigo."
+  ],
+  "phrase": "§ 9º do art. 25",
+  "target": "lei-8212-1991/art-25/par-9",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. Equipara-se ao empregador rural pessoa física o consórcio simplificado de produtores rurais, formado pela união de produtores rurais pessoas físicas, que outorgar a um deles poderes para contratar, gerir e demitir trabalhadores para prestação de serviços, exclusivamente, aos seus integrantes, med"
+ },
+ {
+  "id": 589,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8870-1994/art-25/par-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8870-1994/art-25: A. As contribuições de que tratam os incisos I e II do art. 22 da Lei no 8.212, de 24 de julho de 1991, serão devidas pelos cooperados, na forma do art. 25 desta Lei, se pessoa jurídica, e do art. 25 da Lei nº 8.212, de 24 de julho de 1991, se pessoa física, quando a cooperativa de produção rural contratar pessoal, exclusivamente, para colheita de produção de seus cooperados.",
+   "lei-8870-1994/art-25/par-3: Não se aplica o disposto no § 9º do art. 25 da Lei nº 8.212, de 24 de julho de 1991, à contratação realizada na forma deste artigo."
+  ],
+  "phrase": "§ 9º do art. 25",
+  "target": "lei-8212-1991/art-25/par-9",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. Equipara-se ao empregador rural pessoa física o consórcio simplificado de produtores rurais, formado pela união de produtores rurais pessoas físicas, que outorgar a um deles poderes para contratar, gerir e demitir trabalhadores para prestação de serviços, exclusivamente, aos seus integrantes, med"
+ },
+ {
+  "id": 632,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-5381-1968/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-5381-1968/art-1: Ficam acrescentados ao art. 86 da Consolidação das Leis do Trabalho, aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, os parágrafos 2º e 3º, seguintes, transformando-se em parágrafo 1º o Parágrafo único:"
+  ],
+  "phrase": "art. 86",
+  "target": "dl-5452-1943/art-86",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 649,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9249-1995/art-19/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9249-1995/art-19: A partir de 1º de janeiro de 1996, a alíquota da contribuição social sobre o lucro líquido, de que trata a Lei nº 7.689, de 15 de dezembro de 1988, passa a ser de oito por cento.",
+   "lei-9249-1995/art-19/par-unico: O disposto neste artigo não se aplica às instituições a que se refere o § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, para as quais a alíquota da contribuição social será de dezoito por cento."
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 651,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9129-1995/art-1/par-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9129-1995/art-1: Excepcionalmente, nos cento e oitenta dias subseqüentes à publicação desta Lei, os débitos pendentes junto ao Instituto Nacional do Seguro Social - INSS, referentes a contribuições do empregador, incluídos ou não em notificação, relativos a competências anteriores a 1º de agosto de 1995, poderão ser objeto de acordo para pagamento parcelado em até noventa e seis meses.",
+   "lei-9129-1995/art-1/par-4: As empresas que possuam acordo de parcelamento com o INSS poderão reparcelar seus débitos nas condições previstas neste artigo, não se aplicando, neste caso, o disposto no § 5º do art. 38 da Lei nº 8.212, de 24 de julho de 1991, acrescentado pela Lei nº 8.620, de 5 de janeiro de 1993."
+  ],
+  "phrase": "§ 5º do art. 38",
+  "target": "lei-8212-1991/art-38/par-5",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 652,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9129-1995/art-1/par-6",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9129-1995/art-1: Excepcionalmente, nos cento e oitenta dias subseqüentes à publicação desta Lei, os débitos pendentes junto ao Instituto Nacional do Seguro Social - INSS, referentes a contribuições do empregador, incluídos ou não em notificação, relativos a competências anteriores a 1º de agosto de 1995, poderão ser objeto de acordo para pagamento parcelado em até noventa e seis meses.",
+   "lei-9129-1995/art-1/par-6: Aplica-se, no que couber, o disposto no parágrafo anterior às entidades beneficentes de assistência social que atendam os requisitos estabelecidos nos incisos III e V do art. 55 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "incisos III e V do art. 55",
+  "target": "lei-8212-1991/art-55/inc-III",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 653,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9129-1995/art-1/par-6",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9129-1995/art-1: Excepcionalmente, nos cento e oitenta dias subseqüentes à publicação desta Lei, os débitos pendentes junto ao Instituto Nacional do Seguro Social - INSS, referentes a contribuições do empregador, incluídos ou não em notificação, relativos a competências anteriores a 1º de agosto de 1995, poderão ser objeto de acordo para pagamento parcelado em até noventa e seis meses.",
+   "lei-9129-1995/art-1/par-6: Aplica-se, no que couber, o disposto no parágrafo anterior às entidades beneficentes de assistência social que atendam os requisitos estabelecidos nos incisos III e V do art. 55 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "incisos III e V do art. 55",
+  "target": "lei-8212-1991/art-55/inc-V",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 654,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9129-1995/art-1/par-7",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9129-1995/art-1: Excepcionalmente, nos cento e oitenta dias subseqüentes à publicação desta Lei, os débitos pendentes junto ao Instituto Nacional do Seguro Social - INSS, referentes a contribuições do empregador, incluídos ou não em notificação, relativos a competências anteriores a 1º de agosto de 1995, poderão ser objeto de acordo para pagamento parcelado em até noventa e seis meses.",
+   "lei-9129-1995/art-1/par-7: Aplicam-se aos parcelamentos concedidos nos termos deste artigo as condições estabelecidas nos §§ 1º, 2º, 3º e 4º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§§ 1º, 2º, 3º e 4º do art. 38",
+  "target": "lei-8212-1991/art-38/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 655,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9129-1995/art-1/par-7",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9129-1995/art-1: Excepcionalmente, nos cento e oitenta dias subseqüentes à publicação desta Lei, os débitos pendentes junto ao Instituto Nacional do Seguro Social - INSS, referentes a contribuições do empregador, incluídos ou não em notificação, relativos a competências anteriores a 1º de agosto de 1995, poderão ser objeto de acordo para pagamento parcelado em até noventa e seis meses.",
+   "lei-9129-1995/art-1/par-7: Aplicam-se aos parcelamentos concedidos nos termos deste artigo as condições estabelecidas nos §§ 1º, 2º, 3º e 4º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§§ 1º, 2º, 3º e 4º do art. 38",
+  "target": "lei-8212-1991/art-38/par-2",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 656,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9129-1995/art-1/par-7",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9129-1995/art-1: Excepcionalmente, nos cento e oitenta dias subseqüentes à publicação desta Lei, os débitos pendentes junto ao Instituto Nacional do Seguro Social - INSS, referentes a contribuições do empregador, incluídos ou não em notificação, relativos a competências anteriores a 1º de agosto de 1995, poderão ser objeto de acordo para pagamento parcelado em até noventa e seis meses.",
+   "lei-9129-1995/art-1/par-7: Aplicam-se aos parcelamentos concedidos nos termos deste artigo as condições estabelecidas nos §§ 1º, 2º, 3º e 4º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§§ 1º, 2º, 3º e 4º do art. 38",
+  "target": "lei-8212-1991/art-38/par-3",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 657,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9129-1995/art-1/par-7",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9129-1995/art-1: Excepcionalmente, nos cento e oitenta dias subseqüentes à publicação desta Lei, os débitos pendentes junto ao Instituto Nacional do Seguro Social - INSS, referentes a contribuições do empregador, incluídos ou não em notificação, relativos a competências anteriores a 1º de agosto de 1995, poderão ser objeto de acordo para pagamento parcelado em até noventa e seis meses.",
+   "lei-9129-1995/art-1/par-7: Aplicam-se aos parcelamentos concedidos nos termos deste artigo as condições estabelecidas nos §§ 1º, 2º, 3º e 4º do art. 38 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§§ 1º, 2º, 3º e 4º do art. 38",
+  "target": "lei-8212-1991/art-38/par-4",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 659,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9131-1995/art-7-C",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9131-1995/art-7-C: As entidades mantenedoras de instituições privadas de ensino superior comunitárias, confessionais e filantrópicas ou constituídas como fundações não poderão ter finalidade lucrativa e deverão adotar os preceitos do art. 14 do Código Tributário Nacional e do art. 55 da Lei nº 8.212, de 24 de julho de 1991, além de atender ao disposto no art. 7º-B."
+  ],
+  "phrase": "art. 55",
+  "target": "lei-8212-1991/art-55",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 672,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-9250-1995/art-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9250-1995/art-3: O imposto de renda incidente sobre os rendimentos de que tratam os arts. 7°, 8° e 12, da Lei n° 7.713, de 22 de dezembro de 1988, será calculado de acordo com a seguinte tabela progressiva em Reais:"
+  ],
+  "phrase": "arts. 7°, 8° e 12",
+  "target": "lei-7713-1988/art-12",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 684,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-5143-1966/art-11",
+  "citing_act": "",
+  "citing_words": [
+   "lei-5143-1966/art-11: Do produto da arrecadação do imposto será destacada uma parcela, não superior a 2%, destinada às despesas de custeio do Banco Central da República do Brasil na substituição da taxa de fiscalização referida no § 1º do artigo 16 da Lei nº 4.595, de 31 de dezembro de 1964, que fica extinta."
+  ],
+  "phrase": "§ 1º do artigo 16",
+  "target": "lei-4595-1964/art-16/par-1",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Constituem receita do Banco Central do Brasil as rendas:"
+ },
+ {
+  "id": 691,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8522-1992/art-1/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8522-1992/art-1: Ficam extintos:",
+   "lei-8522-1992/art-1/inc-II: os emolumentos da Consolidação das Leis do Trabalho, criados pelos arts. 21, § 1º, 2° e 28, parágrafo único, da CLT, alterada pelo Decreto-Lei nº 229, de 28 de fevereiro de 1967;"
+  ],
+  "phrase": "arts. 21, § 1º, 2° e 28, parágrafo único",
+  "target": "dl-5452-1943/art-21",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 692,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8522-1992/art-1/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8522-1992/art-1: Ficam extintos:",
+   "lei-8522-1992/art-1/inc-II: os emolumentos da Consolidação das Leis do Trabalho, criados pelos arts. 21, § 1º, 2° e 28, parágrafo único, da CLT, alterada pelo Decreto-Lei nº 229, de 28 de fevereiro de 1967;"
+  ],
+  "phrase": "arts. 21, § 1º, 2° e 28, parágrafo único",
+  "target": "dl-5452-1943/art-21/par-1",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 693,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8522-1992/art-1/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8522-1992/art-1: Ficam extintos:",
+   "lei-8522-1992/art-1/inc-II: os emolumentos da Consolidação das Leis do Trabalho, criados pelos arts. 21, § 1º, 2° e 28, parágrafo único, da CLT, alterada pelo Decreto-Lei nº 229, de 28 de fevereiro de 1967;"
+  ],
+  "phrase": "arts. 21, § 1º, 2° e 28, parágrafo único",
+  "target": "dl-5452-1943/art-28",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 694,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8522-1992/art-1/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8522-1992/art-1: Ficam extintos:",
+   "lei-8522-1992/art-1/inc-II: os emolumentos da Consolidação das Leis do Trabalho, criados pelos arts. 21, § 1º, 2° e 28, parágrafo único, da CLT, alterada pelo Decreto-Lei nº 229, de 28 de fevereiro de 1967;"
+  ],
+  "phrase": "arts. 21, § 1º, 2° e 28, parágrafo único",
+  "target": "dl-5452-1943/art-28/par-unico",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 705,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8447-1992/art-24/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8447-1992/art-24: As transferências de recursos da União para Estados, Distrito Federal ou Municípios, mediante convênio, acordo, ajuste ou outros instrumentos congêneres, ressalvadas as destinadas a atender estado de calamidade pública legalmente reconhecido por ato ministerial, e as classificadas como subvenções sociais, só poderão ser efetuadas se a unidade beneficiada comprovar que:",
+   "lei-8447-1992/art-24/par-1: Para efeito do disposto no inciso I deste artigo, são ressalvados os impostos a que se refere o art. 156, III e IV, da Constituição, quando comprovada a ausência dos respectivos fatos geradores."
+  ],
+  "phrase": "art. 156, III e IV",
+  "target": "cf/art-156/inc-IV",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete aos Municípios instituir impostos sobre:"
+ },
+ {
+  "id": 706,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8447-1992/art-37/inc-III",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8447-1992/art-37: O orçamento da seguridade social compreenderá as dotações destinadas a atender às ações de saúde, previdência e assistência social e obedecerá ao definido nos arts. 194, 195, 196, 200, 201, 203 e 212, § 4º, da Constituição, e contará, dentre outros, com recursos provenientes:",
+   "lei-8447-1992/art-37/inc-III: da contribuição dos servidores públicos de que tratam o art. 231 da Lei n° 8.112, de 11 de dezembro de 1990, e os arts. 9° e 10 da Lei n° 8.162, de 8 de janeiro de 1991, que será utilizada, prioritariamente, para atender despesas no âmbito dos encargos previdenciários da União;"
+  ],
+  "phrase": "art. 231",
+  "target": "lei-8112-1990/art-231",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 718,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8494-1992/art-6",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8494-1992/art-6: As relações jurídicas decorrentes da Medida Provisória n° 304, de 28 de agosto de 1992, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 722,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8431-1992/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8431-1992/art-4: Os Juízes Classistas serão nomeados pelo Presidente da República, na forma prevista no art. 684 da Consolidação das Leis do Trabalho e inciso III do parágrafo único do art. 115 da Constituição Federal, dentre nomes constantes de listas tríplices organizadas pelas diretorias das federações e dos sindicatos inorganizados em federações, com base territorial no Estado de Mato Grosso do Sul."
+  ],
+  "phrase": "inciso III do parágrafo único do art. 115",
+  "target": "cf/art-115/par-unico/inc-III",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+ },
+ {
+  "id": 723,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8430-1992/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8430-1992/art-4: Os Juízes Classistas serão nomeados pelo Presidente da República, na forma prevista no art. 684 da Consolidação das Leis do Trabalho e inciso III do parágrafo único do art. 115 da Constituição Federal, dentre nomes constantes de listas tríplices organizadas pelas diretorias das federações e dos sindicatos inorganizados em federações, com base territorial no Estado de Mato Grosso."
+  ],
+  "phrase": "inciso III do parágrafo único do art. 115",
+  "target": "cf/art-115/par-unico/inc-III",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+ },
+ {
+  "id": 729,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-11798-2008/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11798-2008/art-1: Esta Lei dispõe sobre o Conselho da Justiça Federal, que funcionará no Superior Tribunal de Justiça, com atuação em todo o território nacional, a quem cabe a supervisão orçamentária e administrativa da Justiça Federal de primeiro e segundo graus, como órgão central do sistema, conforme estabelecido no inciso II do parágrafo único do art. 105 da Constituição Federal."
+  ],
+  "phrase": "inciso II do parágrafo único do art. 105",
+  "target": "cf/art-105/par-unico/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete ao Superior Tribunal de Justiça:"
+ },
+ {
+  "id": 731,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-12/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-12: Além das parcelas e vantagens de que trata o art. 11 desta Lei, não são devidas aos titulares dos cargos a que se refere o art. 10 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-11890-2008/art-12/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 732,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-12/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-12: Além das parcelas e vantagens de que trata o art. 11 desta Lei, não são devidas aos titulares dos cargos a que se refere o art. 10 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-11890-2008/art-12/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 733,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-27/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-27: Além das parcelas e vantagens de que trata o art. 26 desta Lei, não são devidas aos titulares dos cargos a que se refere o art. 25 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-11890-2008/art-27/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 734,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-27/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-27: Além das parcelas e vantagens de que trata o art. 26 desta Lei, não são devidas aos titulares dos cargos a que se refere o art. 25 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-11890-2008/art-27/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 735,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-48/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-48: Além das parcelas e vantagens de que trata o art. 47 desta Lei, não são devidas aos titulares dos cargos a que se refere o inciso I do caput do art. 34 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-11890-2008/art-48/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 736,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-48/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-48: Além das parcelas e vantagens de que trata o art. 47 desta Lei, não são devidas aos titulares dos cargos a que se refere o inciso I do caput do art. 34 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas:",
+   "lei-11890-2008/art-48/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 737,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-83/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-83: Além das parcelas e vantagens de que trata o art. 82, não são devidas aos titulares do cargo de que trata o art. 67-A as seguintes parcelas: (“Caput” do artigo com redação dada pela Lei nº 15.141, de 2/6/2025)",
+   "lei-11890-2008/art-83/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 738,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-83/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-83: Além das parcelas e vantagens de que trata o art. 82, não são devidas aos titulares do cargo de que trata o art. 67-A as seguintes parcelas: (“Caput” do artigo com redação dada pela Lei nº 15.141, de 2/6/2025)",
+   "lei-11890-2008/art-83/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 740,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-116/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-116: Além das parcelas e vantagens de que trata o art. 115 desta Lei, não são devidas aos titulares dos cargos a que se refere o inciso I do caput do art. 102 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas: (“Caput” do artigo com redação dada pela Medida Provisória nº 479, de 30/12/2009, convertida na Lei nº 12.269, de 21/6/2010)",
+   "lei-11890-2008/art-116/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 741,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11890-2008/art-116/inc-VI",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11890-2008/art-116: Além das parcelas e vantagens de que trata o art. 115 desta Lei, não são devidas aos titulares dos cargos a que se refere o inciso I do caput do art. 102 desta Lei, a partir de 1º de julho de 2008, as seguintes parcelas: (“Caput” do artigo com redação dada pela Medida Provisória nº 479, de 30/12/2009, convertida na Lei nº 12.269, de 21/6/2010)",
+   "lei-11890-2008/art-116/inc-VI: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 192 e 193 da Lei nº 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 192 e 193",
+  "target": "lei-8112-1990/art-193",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 760,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10260-2001/art-19",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10260-2001/art-19: A partir do primeiro semestre de 2001, sem prejuízo do cumprimento das demais condições estabelecidas nesta Lei, as instituições de ensino enquadradas no art. 55 da Lei nº 8.212, de 24 de julho de 1991, ficam obrigadas a aplicar o equivalente à contribuição calculada nos termos do art. 22 da referida Lei na concessão de bolsas de estudo, no percentual igual ou superior a 50% dos encargos educacion"
+  ],
+  "phrase": "art. 55",
+  "target": "lei-8212-1991/art-55",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 768,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11361-2006/art-2/inc-XIV",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11361-2006/art-2: Estão compreendidas no subsídio de que trata o art. 1º desta Lei e não são devidas as seguintes parcelas remuneratórias:",
+   "lei-11361-2006/art-2/inc-XIV: vantagens incorporadas aos proventos ou pensões por força dos arts. 180 e 184 da Lei nº 1.711, de 28 de outubro de 1952, e dos arts. 190 e 192 da Lei no 8.112, de 11 de dezembro de 1990;"
+  ],
+  "phrase": "arts. 190 e 192",
+  "target": "lei-8112-1990/art-192",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 777,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11524-2007/art-2/par-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11524-2007/art-2: Na hipótese em que os financiamentos de que trata o art. 1º desta Lei forem concedidos com recursos da exigibilidade da poupança rural ou reclassificados para esta fonte, a União deverá conceder subvenção, sob a forma de equalização, sempre que o custo de captação dos recursos, acrescida do custo decorrente do esforço de captação pela instituição financeira, for superior à TJLP.",
+   "lei-11524-2007/art-2/par-3: A aplicação irregular ou desvio dos recursos provenientes das subvenções sujeitará o infrator à devolução, em dobro, da equalização recebida, atualizada monetariamente, sem prejuízo das penalidades previstas no art. 44 da Lei nº 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "art. 44",
+  "target": "lei-4595-1964/art-44",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 778,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-11524-2007/art-10",
+  "citing_act": "",
+  "citing_words": [
+   "lei-11524-2007/art-10: As sociedades cooperativas de crédito passarão a contribuir para o Serviço Nacional de Aprendizagem do Cooperativismo, na forma do disposto no inciso I do caput do art. 10 da Medida Provisória nº 2.168-40, de 24 de agosto de 2001, em substituição à contribuição adicional prevista no § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 786,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-13485-2017/art-11/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13485-2017/art-11: O Poder Executivo federal fará a revisão da dívida previdenciária dos Municípios, com a implementação do efetivo encontro de contas entre débitos e créditos previdenciários dos Municípios e do Regime Geral de Previdência Social decorrentes, entre outros, de:",
+   "lei-13485-2017/art-11/inc-II: valores pagos indevidamente a título de contribuição previdenciária dos agentes eletivos federais, estaduais ou municipais prevista na alínea h do inciso I do art. 12 da Lei nº 8.212, de 24 de julho de 1991, declarada inconstitucional pelo Supremo Tribunal Federal;"
+  ],
+  "phrase": "alínea h do inciso I do art. 12",
+  "target": "lei-8212-1991/art-12/inc-I/ali-h",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "São segurados obrigatórios da Previdência Social as seguintes pessoas físicas:"
+ },
+ {
+  "id": 787,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13485-2017/art-11/inc-III",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13485-2017/art-11: O Poder Executivo federal fará a revisão da dívida previdenciária dos Municípios, com a implementação do efetivo encontro de contas entre débitos e créditos previdenciários dos Municípios e do Regime Geral de Previdência Social decorrentes, entre outros, de:",
+   "lei-13485-2017/art-11/inc-III: valores prescritos, assim considerados em razão da Súmula Vinculante nº 8 do Supremo Tribunal Federal, que declara inconstitucionais os arts. 45 e 46 da Lei nº 8.212, de 24 de julho de 1991;"
+  ],
+  "phrase": "arts. 45 e 46",
+  "target": "lei-8212-1991/art-45",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 788,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-13485-2017/art-11/inc-III",
+  "citing_act": "",
+  "citing_words": [
+   "lei-13485-2017/art-11: O Poder Executivo federal fará a revisão da dívida previdenciária dos Municípios, com a implementação do efetivo encontro de contas entre débitos e créditos previdenciários dos Municípios e do Regime Geral de Previdência Social decorrentes, entre outros, de:",
+   "lei-13485-2017/art-11/inc-III: valores prescritos, assim considerados em razão da Súmula Vinculante nº 8 do Supremo Tribunal Federal, que declara inconstitucionais os arts. 45 e 46 da Lei nº 8.212, de 24 de julho de 1991;"
+  ],
+  "phrase": "arts. 45 e 46",
+  "target": "lei-8212-1991/art-46",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 792,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "cf/art-29/inc-XIV",
+  "citing_act": "Constituição Federal",
+  "citing_words": [
+   "cf/art-29: O Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos:",
+   "cf/art-29/inc-XIV: perda do mandato do Prefeito, nos termos do art. 28, parágrafo único."
+  ],
+  "phrase": "art. 28, parágrafo único",
+  "target": "cf/art-28/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": "renumbered",
+  "broken_by": null,
+  "target_article_words": "A eleição do Governador e do Vice-Governador de Estado, para mandato de 4 (quatro) anos, realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em "
+ },
+ {
+  "id": 793,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "cf/art-96/inc-I/ali-e",
+  "citing_act": "Constituição Federal",
+  "citing_words": [
+   "cf/art-96: Compete privativamente:",
+   "cf/art-96/inc-I: aos tribunais:",
+   "cf/art-96/inc-I/ali-e: prover, por concurso público de provas, ou de provas e títulos, obedecido o disposto no art. 169, parágrafo único, os cargos necessários à administração da Justiça, exceto os de confiança assim definidos em lei;"
+  ],
+  "phrase": "art. 169, parágrafo único",
+  "target": "cf/art-169/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos Municípios não pode exceder os limites estabelecidos em lei complementar."
+ },
+ {
+  "id": 794,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "adct/art-22",
+  "citing_act": "ADCT",
+  "citing_words": [
+   "adct/art-22: É assegurado aos defensores públicos investidos na função até a data de instalação da Assembléia Nacional Constituinte o direito de opção pela carreira, com a observância das garantias e vedações previstas no art. 134, parágrafo único, da Constituição."
+  ],
+  "phrase": "art. 134, parágrafo único",
+  "target": "cf/art-134/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": "renumbered",
+  "broken_by": null,
+  "target_article_words": "A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direito"
+ },
+ {
+  "id": 795,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "adct/art-34/par-11",
+  "citing_act": "ADCT",
+  "citing_words": [
+   "adct/art-34: O sistema tributário nacional entrará em vigor a partir do primeiro dia do quinto mês seguinte ao da promulgação da Constituição, mantido, até então, o da Constituição de 1967, com a redação dada pela Emenda nº 1, de 1969, e pelas posteriores.",
+   "adct/art-34/par-11: Fica criado, nos termos da lei, o Banco de Desenvolvimento do Centro-Oeste, para dar cumprimento, na referida região, ao que determinam os arts. 159, I, \"c\", e 192, § 2º, da Constituição."
+  ],
+  "phrase": "arts. 159, I, \"c\", e 192, § 2º",
+  "target": "cf/art-192/par-2",
+  "target_act": "Constituição Federal",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": null,
+  "target_article_words": "O sistema financeiro nacional, estruturado de forma a promover o desenvolvimento equilibrado do País e a servir aos interesses da coletividade, em todas as partes que o compõem, abrangendo as cooperativas de crédito, será regulado por leis complementares que disporão, inclusive, sobre a participação"
+ },
+ {
+  "id": 798,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "adct/art-107-A/par-6",
+  "citing_act": "ADCT",
+  "citing_words": [
+   "adct/art-107-A: Até o fim de 2026, fica estabelecido, para cada exercício financeiro, limite para alocação na proposta orçamentária das despesas com pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal, equivalente ao valor da despesa paga no exercício de 2016, incluídos os restos a pagar pagos, corrigido, para o exercício de 2017, em 7,2% (sete inteiros e dois décimos por ",
+   "adct/art-107-A/par-6: Não se incluem nos limites estabelecidos no art. 107 deste Ato das Disposições Constitucionais Transitórias o previsto nos §§ 11, 20 e 21 do art. 100 da Constituição Federal e no § 3º deste artigo."
+  ],
+  "phrase": "art. 107",
+  "target": "adct/art-107",
+  "target_act": "ADCT",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 808,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-413/par-unico",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-413: É vedado prorrogar a duração normal diária do trabalho do menor, salvo:",
+   "dl-5452-1943/art-413/par-unico: Aplica-se à prorrogação do trabalho do menor o disposto no art. 375, no parágrafo único do art. 376, no art. 378 e no art. 384 desta Consolidação."
+  ],
+  "phrase": "art. 375",
+  "target": "dl-5452-1943/art-375",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 7.855, de 24.10.1989",
+  "target_article_words": ""
+ },
+ {
+  "id": 809,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-413/par-unico",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-413: É vedado prorrogar a duração normal diária do trabalho do menor, salvo:",
+   "dl-5452-1943/art-413/par-unico: Aplica-se à prorrogação do trabalho do menor o disposto no art. 375, no parágrafo único do art. 376, no art. 378 e no art. 384 desta Consolidação."
+  ],
+  "phrase": "parágrafo único do art. 376",
+  "target": "dl-5452-1943/art-376/par-unico",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 10.244, de 2001",
+  "target_article_words": ""
+ },
+ {
+  "id": 810,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-413/par-unico",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-413: É vedado prorrogar a duração normal diária do trabalho do menor, salvo:",
+   "dl-5452-1943/art-413/par-unico: Aplica-se à prorrogação do trabalho do menor o disposto no art. 375, no parágrafo único do art. 376, no art. 378 e no art. 384 desta Consolidação."
+  ],
+  "phrase": "art. 378",
+  "target": "dl-5452-1943/art-378",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 7.855, de 24.10.1989",
+  "target_article_words": ""
+ },
+ {
+  "id": 811,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-413/par-unico",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-413: É vedado prorrogar a duração normal diária do trabalho do menor, salvo:",
+   "dl-5452-1943/art-413/par-unico: Aplica-se à prorrogação do trabalho do menor o disposto no art. 375, no parágrafo único do art. 376, no art. 378 e no art. 384 desta Consolidação."
+  ],
+  "phrase": "art. 384",
+  "target": "dl-5452-1943/art-384",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Lei nº 13.467, de 2017",
+  "target_article_words": ""
+ },
+ {
+  "id": 813,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-515/par-unico",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-515: As associações profissionais deverão satisfazer os seguintes requisitos para serem reconhecidas como sindicatos:",
+   "dl-5452-1943/art-515/par-unico: O ministro do Trabalho, Indústria, e Comércio poderá, excepcionalmente, reconhecer como sindicato a associação cujo número de associados seja inferior ao terço a que se refere a alínea a."
+  ],
+  "phrase": "alínea a",
+  "target": "dl-5452-1943/art-515/par-unico/ali-a",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "As associações profissionais deverão satisfazer os seguintes requisitos para serem reconhecidas como sindicatos:"
+ },
+ {
+  "id": 814,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-555/ali-b",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-555: A pena de cassação da carta de reconhecimento será imposta à entidade sindical:",
+   "dl-5452-1943/art-555/ali-b: que se recusar ao cumprimento de ato do Presidente da República, no uso da faculdade conferida pelo art. 536;"
+  ],
+  "phrase": "art. 536",
+  "target": "dl-5452-1943/art-536",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": "Decreto-Lei nº 229, de 28.2.1967",
+  "target_article_words": ""
+ },
+ {
+  "id": 817,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-625-A",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-625-A: As empresas e os sindicatos podem instituir Comissões de Conciliação Prévia, de composição paritária, com representante dos empregados e dos empregadores, com a atribuição de tentar conciliar os conflitos individuais do trabalho. Parágrafo único. As Comissões referidas no caput deste artigo poderão ser constituídas por grupos de empresas ou ter caráter intersindical."
+  ],
+  "phrase": "Parágrafo único",
+  "target": "dl-5452-1943/art-625-A/par-unico",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "As empresas e os sindicatos podem instituir Comissões de Conciliação Prévia, de composição paritária, com representante dos empregados e dos empregadores, com a atribuição de tentar conciliar os conflitos individuais do trabalho. Parágrafo único. As Comissões referidas no caput deste artigo poderão "
+ },
+ {
+  "id": 830,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-1/par-1",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-1: O Direito Aeronáutico é regulado pelos Tratados, Convenções e Atos Internacionais de que o Brasil seja parte, por este Código e pela legislação complementar.",
+   "lei-7565-1986/art-1/par-1: Os Tratados, Convenções e Atos Internacionais, celebrados por delegação do Poder Executivo e aprovados pelo Congresso Nacional, vigoram a partir da data neles prevista para esse efeito, após o depósito ou troca das respectivas ratificações, podendo, mediante cláusula expressa, autorizar a aplicação provisória de suas disposições pelas autoridades aeronáuticas, nos limites de suas atribuições, a pa"
+  ],
+  "phrase": "artigos 14, 204 a 214",
+  "target": "lei-7565-1986/art-204",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": null,
+  "target_article_words": "(Revogado)."
+ },
+ {
+  "id": 831,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-1/par-1",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-1: O Direito Aeronáutico é regulado pelos Tratados, Convenções e Atos Internacionais de que o Brasil seja parte, por este Código e pela legislação complementar.",
+   "lei-7565-1986/art-1/par-1: Os Tratados, Convenções e Atos Internacionais, celebrados por delegação do Poder Executivo e aprovados pelo Congresso Nacional, vigoram a partir da data neles prevista para esse efeito, após o depósito ou troca das respectivas ratificações, podendo, mediante cláusula expressa, autorizar a aplicação provisória de suas disposições pelas autoridades aeronáuticas, nos limites de suas atribuições, a pa"
+  ],
+  "phrase": "artigos 14, 204 a 214",
+  "target": "lei-7565-1986/art-214",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": null,
+  "target_article_words": "(Revogado)."
+ },
+ {
+  "id": 832,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-25/inc-IV",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-25: Constitui infra-estrutura aeronáutica o conjunto de órgãos, instalações ou estruturas terrestres de apoio à navegação aérea, para promover-lhe a segurança, regularidade e eficiência, compreendendo:",
+   "lei-7565-1986/art-25/inc-IV: o sistema de Registro Aeronáutico Brasileiro (artigos 72 a 85);"
+  ],
+  "phrase": "artigos 72 a 85",
+  "target": "lei-7565-1986/art-85",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 834,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-112/inc-I",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-112: As marcas de nacionalidade e matrícula serão canceladas:",
+   "lei-7565-1986/art-112/inc-I: a pedido do proprietário ou explorador quando deva inscrevê-la em outro Estado, desde que não exista proibição legal (artigo 75 e Parágrafo único);"
+  ],
+  "phrase": "artigo 75",
+  "target": "lei-7565-1986/art-75",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 835,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-115/inc-V",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-115: Adquire-se a propriedade da aeronave:",
+   "lei-7565-1986/art-115/inc-V: por transferência legal (artigos 145 e 190)."
+  ],
+  "phrase": "artigos 145 e 190",
+  "target": "lei-7565-1986/art-190",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 836,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-121/par-unico",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-121: O contrato que objetive a transferência da propriedade de aeronave ou a constituição sobre ela de direito real poderá ser elaborado por instrumento público ou particular.",
+   "lei-7565-1986/art-121/par-unico: No caso de contrato realizado no exterior aplica-se o disposto no artigo 73, item III."
+  ],
+  "phrase": "artigo 73",
+  "target": "lei-7565-1986/art-73",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 837,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-142/par-2",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-142: Do contrato de hipoteca deverão constar:",
+   "lei-7565-1986/art-142/par-2: No caso de contrato de hipoteca realizado no exterior, devem ser observadas as indicações previstas no artigo 73, item III."
+  ],
+  "phrase": "artigo 73",
+  "target": "lei-7565-1986/art-73",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 838,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-145/inc-II",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-145: Os bens mencionados no artigo anterior serão adjudicados à União, se esta o requerer no Juízo Federal, comprovando:",
+   "lei-7565-1986/art-145/inc-II: a ocorrência dos fatos previstos no artigo 189, I e II deste Código."
+  ],
+  "phrase": "artigo 189, I e II",
+  "target": "lei-7565-1986/art-189",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 839,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-145/inc-II",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-145: Os bens mencionados no artigo anterior serão adjudicados à União, se esta o requerer no Juízo Federal, comprovando:",
+   "lei-7565-1986/art-145/inc-II: a ocorrência dos fatos previstos no artigo 189, I e II deste Código."
+  ],
+  "phrase": "artigo 189, I e II",
+  "target": "lei-7565-1986/art-189/inc-I",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 840,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-7565-1986/art-145/inc-II",
+  "citing_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "citing_words": [
+   "lei-7565-1986/art-145: Os bens mencionados no artigo anterior serão adjudicados à União, se esta o requerer no Juízo Federal, comprovando:",
+   "lei-7565-1986/art-145/inc-II: a ocorrência dos fatos previstos no artigo 189, I e II deste Código."
+  ],
+  "phrase": "artigo 189, I e II",
+  "target": "lei-7565-1986/art-189/inc-II",
+  "target_act": "Código Brasileiro de Aeronáutica (Lei nº 7.565, de 19 de dezembro de 1986)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ }
+]

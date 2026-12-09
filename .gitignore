@@ -1,0 +1,3 @@
+.lake/
+data/corpus.tsv
+__pycache__/

@@ -1,0 +1,402 @@
+[
+ {
+  "id": 29,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 38 was revoked by LC 105/2001, yet LC 70 art. 12 §1 still applies its §7 to information received."
+ },
+ {
+  "id": 66,
+  "verdict": "real",
+  "reason": "EC 103/2019 rewrote CF art. 40 §1 III without alíneas, so the operative Funpresp rule cites a nonexistent alínea a."
+ },
+ {
+  "id": 107,
+  "verdict": "real",
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único."
+ },
+ {
+  "id": 108,
+  "verdict": "real",
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único."
+ },
+ {
+  "id": 109,
+  "verdict": "real",
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único."
+ },
+ {
+  "id": 110,
+  "verdict": "real",
+  "reason": "EC 113/2021 renumbered CF art. 160 parágrafo único as §1º; LC 141 still cites the parágrafo único."
+ },
+ {
+  "id": 111,
+  "verdict": "real",
+  "reason": "EC 132/2023 turned CF art. 158 parágrafo único into §§1º-2º; the Fundeb condition still cites the parágrafo único."
+ },
+ {
+  "id": 140,
+  "verdict": "real",
+  "reason": "Lei 4728 art. 9 is gone (replaced by art. 9-A) while art. 3, II still cites arts. 8 and 9."
+ },
+ {
+  "id": 141,
+  "verdict": "real",
+  "reason": "Lei 4728 art. 50 is no longer in the law, but art. 29, V still refers to the funds of art. 50."
+ },
+ {
+  "id": 142,
+  "verdict": "misread",
+  "reason": "The text says 'alínea a, e o montante'; the parser read the conjunction 'e' as alínea e."
+ },
+ {
+  "id": 144,
+  "verdict": "real",
+  "reason": "Lei 4.502 art. 54 is absent from the current law while Lei 4728 art. 70 §1 still requires the guia under it."
+ },
+ {
+  "id": 145,
+  "verdict": "misread",
+  "reason": "Lei 4.502 art. 26 inciso II's status is unclear from the data; possibly a corpus gap at inciso level."
+ },
+ {
+  "id": 146,
+  "verdict": "misread",
+  "reason": "'Parágrafo único' is quoted text added to DL 2.627 art. 21, not a paragraph of Lei 4728 art. 79."
+ },
+ {
+  "id": 179,
+  "verdict": "real",
+  "reason": "LC 155/2016 removed incisos I and II of LC 123 art. 19, yet art. 3 §11 still cites them."
+ },
+ {
+  "id": 180,
+  "verdict": "real",
+  "reason": "LC 155/2016 revoked LC 123 art. 19 incisos I and II, yet art. 3 §11 still cites them."
+ },
+ {
+  "id": 184,
+  "verdict": "real",
+  "reason": "LC 155/2016 removed LC 123 art. 19 incisos I and II, yet art. 32 §3 still cites them."
+ },
+ {
+  "id": 185,
+  "verdict": "real",
+  "reason": "LC 155/2016 revoked LC 123 art. 19 incisos I and II, yet art. 32 §3 still cites them."
+ },
+ {
+  "id": 230,
+  "verdict": "misread",
+  "reason": "Range 'arts. 531 a 540' of the CPP; only the endpoint art. 540 is revoked."
+ },
+ {
+  "id": 231,
+  "verdict": "real",
+  "reason": "CBA art. 187 no longer exists, but Lei 11.101 art. 199 still defines its exception by reference to it."
+ },
+ {
+  "id": 236,
+  "verdict": "real",
+  "reason": "LRF art. 4 inciso II was vetoed, yet art. 4, I, b still cites its alínea b (known LRF drafting fault)."
+ },
+ {
+  "id": 238,
+  "verdict": "real",
+  "reason": "LC 156/2016 renumbered LRF art. 48 parágrafo único as §1º; art. 48-A still cites the parágrafo único."
+ },
+ {
+  "id": 241,
+  "verdict": "real",
+  "reason": "LRF art. 41 was vetoed, yet art. 55, III, b, 2 still relies on its inciso II."
+ },
+ {
+  "id": 243,
+  "verdict": "intended",
+  "reason": "Art. 73-B only set one-time compliance deadlines that expired years before the 2016 renumbering."
+ },
+ {
+  "id": 244,
+  "verdict": "intended",
+  "reason": "Art. 73-B only set one-time compliance deadlines that expired years before the 2016 renumbering."
+ },
+ {
+  "id": 245,
+  "verdict": "real",
+  "reason": "LC 156/2016 renumbered LRF art. 48 parágrafo único as §1º; the operative sanction in art. 73-C still cites it."
+ },
+ {
+  "id": 246,
+  "verdict": "real",
+  "reason": "LC 156/2016 renumbered LRF art. 48 parágrafo único as §1º; the operative sanction in art. 73-C still cites it."
+ },
+ {
+  "id": 247,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under it."
+ },
+ {
+  "id": 248,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under its incisos."
+ },
+ {
+  "id": 249,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under its incisos."
+ },
+ {
+  "id": 250,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 44 was revoked (Lei 13.506/2017) but Lei 10.048 still sanctions banks under its incisos."
+ },
+ {
+  "id": 252,
+  "verdict": "intended",
+  "reason": "Effective-date clause referring to a provision that was vetoed in the same act."
+ },
+ {
+  "id": 253,
+  "verdict": "intended",
+  "reason": "Effective-date clause listing an article vetoed in the same act."
+ },
+ {
+  "id": 254,
+  "verdict": "intended",
+  "reason": "Effective-date clause; the whole range arts. 106 to 108 was vetoed in the same act."
+ },
+ {
+  "id": 255,
+  "verdict": "intended",
+  "reason": "Effective-date clause; the whole range arts. 106 to 108 was vetoed in the same act."
+ },
+ {
+  "id": 256,
+  "verdict": "misread",
+  "reason": "Range 'arts. 17 a 27' in an effective-date clause; only the endpoint art. 27 is vetoed."
+ },
+ {
+  "id": 257,
+  "verdict": "misread",
+  "reason": "Range 'arts. 60 a 62' in an effective-date clause; only the endpoint art. 60 is gone."
+ },
+ {
+  "id": 258,
+  "verdict": "misread",
+  "reason": "Lei 11.196 art. 17 inciso V's status is unclear from the data; possibly a corpus gap."
+ },
+ {
+  "id": 259,
+  "verdict": "real",
+  "reason": "Lei 11.196 art. 26 still says 'observado o art. 27' though art. 27 was vetoed."
+ },
+ {
+  "id": 260,
+  "verdict": "intended",
+  "reason": "Fixed-term transfer-pricing authorization tied to the old Lei 9.430 regime, replaced by Lei 14.596/2023."
+ },
+ {
+  "id": 261,
+  "verdict": "intended",
+  "reason": "Fixed-term transfer-pricing authorization tied to the old regime that was later replaced."
+ },
+ {
+  "id": 262,
+  "verdict": "misread",
+  "reason": "Range 'incisos I a VII'; only the endpoint inciso VII is gone."
+ },
+ {
+  "id": 263,
+  "verdict": "real",
+  "reason": "Lei 10.833 art. 58-L was revoked, yet Lei 11.196 art. 65 §4, I still uses its valor-base."
+ },
+ {
+  "id": 264,
+  "verdict": "real",
+  "reason": "Art. 65 §1, VI was revoked but §4, I, which depends on it, was left in place."
+ },
+ {
+  "id": 265,
+  "verdict": "real",
+  "reason": "Art. 65 §1, VII was revoked but §4, II still refers to it."
+ },
+ {
+  "id": 282,
+  "verdict": "misread",
+  "reason": "Lei 4.591 art. 39 inciso II (quota-parte do terreno) exists; target missing from the corpus."
+ },
+ {
+  "id": 283,
+  "verdict": "misread",
+  "reason": "The alíneas belong to art. 32 caput, not to a §1; the parser also misread 'e p' as alínea e."
+ },
+ {
+  "id": 284,
+  "verdict": "misread",
+  "reason": "Alíneas of art. 32 caput were resolved under a nonexistent §1."
+ },
+ {
+  "id": 285,
+  "verdict": "misread",
+  "reason": "Alíneas of art. 32 caput were resolved under a nonexistent §1."
+ },
+ {
+  "id": 286,
+  "verdict": "misread",
+  "reason": "Alíneas of art. 32 caput were resolved under a nonexistent §1."
+ },
+ {
+  "id": 287,
+  "verdict": "misread",
+  "reason": "Alínea d of art. 32 caput was resolved under a nonexistent §1."
+ },
+ {
+  "id": 288,
+  "verdict": "misread",
+  "reason": "Alíneas of art. 32 caput were resolved under a nonexistent §1."
+ },
+ {
+  "id": 289,
+  "verdict": "misread",
+  "reason": "Alíneas of art. 32 caput were resolved under a nonexistent §1."
+ },
+ {
+  "id": 290,
+  "verdict": "misread",
+  "reason": "Alíneas of art. 32 caput were resolved under a nonexistent §1."
+ },
+ {
+  "id": 291,
+  "verdict": "misread",
+  "reason": "Alíneas of art. 32 caput were resolved under a nonexistent §1."
+ },
+ {
+  "id": 292,
+  "verdict": "misread",
+  "reason": "Malformed target (empty alínea) under a nonexistent §1 of art. 32."
+ },
+ {
+  "id": 293,
+  "verdict": "misread",
+  "reason": "Lei 4.591 art. 53 inciso II (construction cost criteria) exists; target missing from the corpus."
+ },
+ {
+  "id": 294,
+  "verdict": "misread",
+  "reason": "Art. 22 §1 (bancos) of Lei 8.212 is in force; the parser picked the vetoed §1 of art. 22-A."
+ },
+ {
+  "id": 295,
+  "verdict": "misread",
+  "reason": "Resolved against art. 22-A text (wrong-level); art. 22, IV is a different provision."
+ },
+ {
+  "id": 297,
+  "verdict": "real",
+  "reason": "Lei 8.212 art. 46 was revoked by LC 128/2008, yet art. 88 still carves it out."
+ },
+ {
+  "id": 314,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 7 no longer exists, yet art. 4, XXX still empowers CMN to regulate its designations."
+ },
+ {
+  "id": 315,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 44 was revoked, yet art. 11 §1 still subjects controllers to its §8."
+ },
+ {
+  "id": 316,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 44 was revoked, yet art. 11 §1 still subjects controllers to its §8."
+ },
+ {
+  "id": 317,
+  "verdict": "real",
+  "reason": "Lei 4.595 art. 53 no longer exists, yet art. 19, X still refers to the favoring it grants."
+ },
+ {
+  "id": 318,
+  "verdict": "misread",
+  "reason": "Lei 4.595 art. 4 inciso XIV's status is unclear; likely an inciso-level corpus gap."
+ },
+ {
+  "id": 319,
+  "verdict": "intended",
+  "reason": "Transitional rule on the mandates of the first CMN members, long spent."
+ },
+ {
+  "id": 337,
+  "verdict": "intended",
+  "reason": "Effective-date clause of Lei 12.873/2013."
+ },
+ {
+  "id": 344,
+  "verdict": "misread",
+  "reason": "The text cites 'parágrafo único, inciso I do art. 34', which exists; the parser dropped the parágrafo único."
+ },
+ {
+  "id": 366,
+  "verdict": "misread",
+  "reason": "Lei 8.112 art. 45 §2 (consignment limit) exists as amended by Lei 14.509/2022; parser/corpus gap."
+ },
+ {
+  "id": 398,
+  "verdict": "real",
+  "reason": "LC 87 art. 28 was vetoed, yet art. 20 §4 still requires deliberation 'na forma do art. 28'."
+ },
+ {
+  "id": 432,
+  "verdict": "intended",
+  "reason": "Transitional phase-in deadline that has already passed."
+ },
+ {
+  "id": 433,
+  "verdict": "intended",
+  "reason": "The Programa Seguro-Emprego of Lei 13.189 is extinct, so the citing rule is spent."
+ },
+ {
+  "id": 462,
+  "verdict": "misread",
+  "reason": "Range 'arts. 9º a 14'; arts. 9-11 remain and only part of the range is revoked."
+ },
+ {
+  "id": 463,
+  "verdict": "misread",
+  "reason": "Range 'arts. 15 a 22'; only the endpoint art. 15 is revoked."
+ },
+ {
+  "id": 464,
+  "verdict": "real",
+  "reason": "Lei 7.713 arts. 23 and 24 were revoked, yet art. 5 still computes the tax 'na forma dos arts. 23 e 24'."
+ },
+ {
+  "id": 465,
+  "verdict": "real",
+  "reason": "Lei 7.713 arts. 23 and 24 were revoked, yet art. 5 still computes the tax 'na forma dos arts. 23 e 24'."
+ },
+ {
+  "id": 467,
+  "verdict": "misread",
+  "reason": "Lei 7.713 art. 22 inciso II's status is unclear from the data; possibly an inciso-level corpus gap."
+ },
+ {
+  "id": 468,
+  "verdict": "real",
+  "reason": "Lei 7.713 art. 23 was revoked but art. 48 still lists it."
+ },
+ {
+  "id": 478,
+  "verdict": "intended",
+  "reason": "Amending act that itself renumbered the CLT parágrafo único as §1º; spent amendment."
+ },
+ {
+  "id": 499,
+  "verdict": "real",
+  "reason": "CLT art. 380 was revoked, yet Lei 6.868 art. 4 still applies to its requirement."
+ },
+ {
+  "id": 501,
+  "verdict": "misread",
+  "reason": "CF art. 153 §5 incisos I and II exist (gold IOF sharing); target missing from the corpus."
+ }
+]

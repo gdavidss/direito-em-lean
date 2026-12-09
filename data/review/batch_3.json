@@ -1,0 +1,1424 @@
+[
+ {
+  "id": 1348,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-4862-1965/art-25/par-2",
+  "citing_act": "",
+  "citing_words": [
+   "lei-4862-1965/art-25: O impôsto de renda não será descontado na fonte sôbre os juros e os prêmios de títulos nominativos da dívida pública federal, estadual e municipal.",
+   "lei-4862-1965/art-25/par-2: Para os fins previstos no § 2º do art. 55 da Lei nº 4.728, de 14 de julho de 1965, não se consideram subscritos voluntariàmente os títulos adquiridos pela pessoa física para ficar dispensada do pagamento de tributos."
+  ],
+  "phrase": "§ 2º do art. 55",
+  "target": "lei-4728-1965/art-55/par-2",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A incidência do impôsto de renda na fonte, a que se refere o art. 18 da Lei n. 4.357, de 18 de julho de 1964, sôbre rendimentos de ações ao portador, quando o beneficiário não se identifica, fica reduzida para 25% (vinte e cinco por cento), quando se tratar de sociedade anônima de capital aberto def"
+ },
+ {
+  "id": 1363,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8215-1991/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8215-1991/art-4: Os Juízes Classistas serão nomeados pelo Presidente da República, na forma prevista no art. 684 da Consolidação das Leis do Trabalho e inciso III do parágrafo único do art. 115 da Constituição Federal, dentre nomes constantes de listas tríplices organizadas pelas diretorias das federações e dos sindicatos, inorganizados em federações, com base territorial no Estado do Rio Grande do Norte."
+  ],
+  "phrase": "inciso III do parágrafo único do art. 115",
+  "target": "cf/art-115/par-unico/inc-III",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+ },
+ {
+  "id": 1364,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8251-1991/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8251-1991/art-4: Aos serventuários do Quadro de Pessoal da Justiça dos antigos Territórios Federais de Roraima e Amapá, admitidos através de concurso público, é facultado o direito de integrarem os quadros de pessoal das Seções Judiciárias desses Estados, a critério do Tribunal Regional Federal da 1ª Região, mediante a aplicação do instituto da transferência, previsto no art. 23 da Lei nº 8.112, de 11 de dezembro "
+  ],
+  "phrase": "art. 23",
+  "target": "lei-8112-1990/art-23",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1365,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8233-1991/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8233-1991/art-4: Os Juízes Classistas serão nomeados pelo Presidente da República, na forma prevista no art. 684 da Consolidação das Leis do Trabalho e inciso III do parágrafo único do art. 115 da Constituição Federal, dentre nomes constantes de listas tríplices organizadas pelas diretorias das Federações e dos Sindicatos, inorganizados em Federações com base territorial no Estado de Sergipe."
+  ],
+  "phrase": "inciso III do parágrafo único do art. 115",
+  "target": "cf/art-115/par-unico/inc-III",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+ },
+ {
+  "id": 1367,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8216-1991/art-4/par-3",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8216-1991/art-4: Os vencimentos dos servidores das categorias funcionais de Médico de Saúde Pública, Médico do Trabalho e Médico Veterinário, integrantes do Plano de Classificação de Cargos regido pela Lei nº 5.645, de 1970, aos quais é incorporada a gratificação prevista no Anexo XVIII da Lei nº 7.923, de 1989, são os constantes do Anexo I desta lei.",
+   "lei-8216-1991/art-4/par-3: O regime de quarenta horas semanais de trabalho corresponde a um cargo com duas jornadas de vinte horas semanais de trabalho. O adicional por tempo de serviço previsto no art. 67 da Lei nº 8.112, de 11 de dezembro de 1990, será calculado sobre os vencimentos, sendo assegurada a aposentadoria integral aos atuais ocupantes dos referidos cargos."
+  ],
+  "phrase": "art. 67",
+  "target": "lei-8112-1990/art-67",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1369,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8221-1991/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8221-1991/art-4: Os Juízes Classistas serão nomeados pelo Presidente da República, na forma prevista no art. 684 da Consolidação das Leis do Trabalho e inciso III do parágrafo único do art. 115 da Constituição Federal, dentre nomes constantes de listas tríplices, organizadas pelas diretorias das federações e dos sindicatos, inorganizados em federações, com base territorial no Estado do Piauí."
+  ],
+  "phrase": "inciso III do parágrafo único do art. 115",
+  "target": "cf/art-115/par-unico/inc-III",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+ },
+ {
+  "id": 1373,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8168-1991/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8168-1991/art-5: As relações jurídicas decorrentes das Medidas Provisórias nº 209, de 21 de agosto, nº 228, de 21 de setembro e nº 251, de 24 de outubro, todas do ano de 1990, serão disciplinadas pelo Congresso Nacional, nos termos do disposto no parágrafo único do art. 62 da Constituição."
+  ],
+  "phrase": "parágrafo único do art. 62",
+  "target": "cf/art-62/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional."
+ },
+ {
+  "id": 1385,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9322-1996/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9322-1996/art-4: A quota-parte dos recursos arrecadados a título de contribuição sindical de que trata o inciso IV do art. 589 do Decreto-Lei no 5.452, de 1o de maio de 1943, e os rendimentos de sua aplicação, inclusive os de exercícios anteriores, depositados no Fundo de Amparo ao Trabalhador - FAT, serão utilizados pelo Ministério do Trabalho na realização de despesas com o reaparelhamento das Delegacias Regiona"
+  ],
+  "phrase": "inciso IV do art. 589",
+  "target": "dl-5452-1943/art-589/inc-IV",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Da importância da arrecadação da contribuição sindical serão feitos os seguintes créditos pela Caixa Econômica Federal, na forma das instruções que forem expedidas pelo Ministro do Trabalho:"
+ },
+ {
+  "id": 1388,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9311-1996/art-8/inc-III",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9311-1996/art-8: A alíquota fica reduzida a zero:",
+   "lei-9311-1996/art-8/inc-III: nos lançamentos em contas correntes de depósito das sociedades corretoras de títulos, valores mobiliários e câmbio, das sociedades distribuidoras de títulos e valores mobiliários, das sociedades de investimento e fundos de investimento constituídos nos termos dos arts. 49 e 50 da Lei n° 4.728, de 14 de julho de 1965, das sociedades corretoras de mercadorias e dos serviços de liquidação, compensaçã"
+  ],
+  "phrase": "arts. 49 e 50",
+  "target": "lei-4728-1965/art-49",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1389,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9311-1996/art-8/inc-III",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9311-1996/art-8: A alíquota fica reduzida a zero:",
+   "lei-9311-1996/art-8/inc-III: nos lançamentos em contas correntes de depósito das sociedades corretoras de títulos, valores mobiliários e câmbio, das sociedades distribuidoras de títulos e valores mobiliários, das sociedades de investimento e fundos de investimento constituídos nos termos dos arts. 49 e 50 da Lei n° 4.728, de 14 de julho de 1965, das sociedades corretoras de mercadorias e dos serviços de liquidação, compensaçã"
+  ],
+  "phrase": "arts. 49 e 50",
+  "target": "lei-4728-1965/art-50",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1393,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8219-1991/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8219-1991/art-4: Os Juízes Classistas serão nomeados pelo Presidente da República, na forma prevista no art. 684 da Consolidação das Leis do Trabalho e inciso III do parágrafo único do art. 115 da Constituição Federal, dentre nomes constantes de listas tríplices organizadas pelas diretorias das Federações e dos Sindicatos, inorganizados em Federações, com base territorial no Estado de Alagoas."
+  ],
+  "phrase": "inciso III do parágrafo único do art. 115",
+  "target": "cf/art-115/par-unico/inc-III",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:"
+ },
+ {
+  "id": 1398,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-8211-1991/art-16/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8211-1991/art-16: As despesas com transferências de recursos da União para Estados, Distrito Federal ou Municípios, mediante convênio, acordo, ajuste ou outros instrumentos congêneres, ressalvadas as destinadas a atender estado de calamidade pública e as classificadas como subvenções sociais, só poderão ser concretizadas se a unidade beneficiada comprovar que:",
+   "lei-8211-1991/art-16/par-1: Para efeito do disposto no inciso II deste artigo, são ressalvados os impostos a que se referem o Art. 155, inciso I, alínea \"a\", e o Art. 156, incisos II, III e IV, da Constituição Federal, quando comprovada a ausência dos respectivos fatos geradores."
+  ],
+  "phrase": "Art. 156, incisos II, III e IV",
+  "target": "cf/art-156/inc-IV",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete aos Municípios instituir impostos sobre:"
+ },
+ {
+  "id": 1401,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8211-1991/art-27/inc-III",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8211-1991/art-27: O orçamento da seguridade social compreenderá as dotações destinadas a atender as ações nas áreas de saúde, previdência e assistência social e obedecerá ao definido nos artigos 194, 196, 201 e 203, da Constituição Federal, e contará, dentre outros, com recursos provenientes:",
+   "lei-8211-1991/art-27/inc-III: da contribuição dos servidores públicos de que trata o Art. 231 da Lei nº 8.112, de 11 de dezembro de 1990, regulamentada pelos artigos 9º e 10 da Lei nº 8.162, de 8 de janeiro de 1991, que deverá ser utilizada, prioritariamente, para atender despesas no âmbito dos Encargos Previdenciários da União."
+  ],
+  "phrase": "Art. 231",
+  "target": "lei-8112-1990/art-231",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1405,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-8177-1991/art-1/par-2",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8177-1991/art-1: O Banco Central do Brasil divulgará Taxa Referencial (TR), calculada a partir da remuneração mensal média líquida de impostos, dos depósitos a prazo fixo captados nos bancos comerciais, bancos de investimentos, bancos múltiplos com carteira comercial ou de investimentos, caixas econômicas, ou dos títulos públicos federais, estaduais e municipais, de acordo com metodologia a ser aprovada pelo Conse",
+   "lei-8177-1991/art-1/par-2: As instituições que venham a ser utilizadas como bancos de referência, dentre elas, necessariamente, as dez maiores do País, classificadas pelo volume de depósitos a prazo fixo, estão obrigadas a fornecer as informações de que trata este artigo, segundo normas estabelecidas pelo Conselho Monetário Nacional, sujeitando-se a instituição e seus administradores, no caso de infração às referidas normas"
+  ],
+  "phrase": "art. 44",
+  "target": "lei-4595-1964/art-44",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1407,
+  "cls": "ref-not-in-repo",
+  "tier": "B",
+  "citing": "lei-8177-1991/art-31",
+  "citing_act": "",
+  "citing_words": [
+   "lei-8177-1991/art-31: Os bancos comerciais, os bancos de desenvolvimento, os bancos múltiplos e as caixas econômicas, com carteira comercial ou de investimento, poderão emitir Títulos de Desenvolvimento Econômico (TDE), para captação de recursos destinados ao financiamento de projetos no âmbito do Programa de Fomento à Competitividade Industrial (PFCI), aos quais terão acesso somente as empresas referidas no inciso II "
+  ],
+  "phrase": "inciso II do art. 171",
+  "target": "cf/art-171/inc-II",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1428,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-9429-1996/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-9429-1996/art-4: São extintos os créditos decorrentes de contribuições sociais devidas, a partir de 25 de julho de 1981, pelas entidades beneficentes de assistência social que, nesse período, tenham cumprido o disposto no art. 55 da Lei nº 8.212, de 24 de julho de 1991."
+  ],
+  "phrase": "art. 55",
+  "target": "lei-8212-1991/art-55",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1433,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10451-2002/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10451-2002/art-4: As disposições relativas a preços, custos e taxas de juros, constantes dos arts. 18 a 22 da Lei nº 9.430, de 27 de dezembro de 1996, aplicam-se, também, às operações efetuadas por pessoa física ou jurídica residente ou domiciliada no Brasil, com qualquer pessoa física ou jurídica, ainda que não vinculada, residente ou domiciliada em país ou dependência cuja legislação interna oponha sigilo relativ"
+  ],
+  "phrase": "arts. 18 a 22",
+  "target": "lei-9430-1996/art-18",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1434,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10451-2002/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10451-2002/art-4: As disposições relativas a preços, custos e taxas de juros, constantes dos arts. 18 a 22 da Lei nº 9.430, de 27 de dezembro de 1996, aplicam-se, também, às operações efetuadas por pessoa física ou jurídica residente ou domiciliada no Brasil, com qualquer pessoa física ou jurídica, ainda que não vinculada, residente ou domiciliada em país ou dependência cuja legislação interna oponha sigilo relativ"
+  ],
+  "phrase": "arts. 18 a 22",
+  "target": "lei-9430-1996/art-22",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1465,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-10410-2002/art-11-A/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10410-2002/art-11-A: É vedada a remoção com mudança de sede do servidor recém nomeado antes de decorrido pelo menos 5 (cinco) anos de efetivo exercício na localidade para a qual tenha sido designado para ter o primeiro exercício.",
+   "lei-10410-2002/art-11-A/par-unico: Excluem-se da vedação a que se refere o caput as hipóteses de remoção de que tratam o inciso I e as alíneas a, b e c do inciso III do art. 36 da Lei nº 8.112, de 11 de dezembro de 1990."
+  ],
+  "phrase": "alíneas a, b e c do inciso III do art. 36",
+  "target": "lei-8112-1990/art-36/inc-III/ali-a",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede."
+ },
+ {
+  "id": 1466,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-10410-2002/art-11-A/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10410-2002/art-11-A: É vedada a remoção com mudança de sede do servidor recém nomeado antes de decorrido pelo menos 5 (cinco) anos de efetivo exercício na localidade para a qual tenha sido designado para ter o primeiro exercício.",
+   "lei-10410-2002/art-11-A/par-unico: Excluem-se da vedação a que se refere o caput as hipóteses de remoção de que tratam o inciso I e as alíneas a, b e c do inciso III do art. 36 da Lei nº 8.112, de 11 de dezembro de 1990."
+  ],
+  "phrase": "alíneas a, b e c do inciso III do art. 36",
+  "target": "lei-8112-1990/art-36/inc-III/ali-b",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede."
+ },
+ {
+  "id": 1467,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-10410-2002/art-11-A/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10410-2002/art-11-A: É vedada a remoção com mudança de sede do servidor recém nomeado antes de decorrido pelo menos 5 (cinco) anos de efetivo exercício na localidade para a qual tenha sido designado para ter o primeiro exercício.",
+   "lei-10410-2002/art-11-A/par-unico: Excluem-se da vedação a que se refere o caput as hipóteses de remoção de que tratam o inciso I e as alíneas a, b e c do inciso III do art. 36 da Lei nº 8.112, de 11 de dezembro de 1990."
+  ],
+  "phrase": "alíneas a, b e c do inciso III do art. 36",
+  "target": "lei-8112-1990/art-36/inc-III/ali-c",
+  "target_act": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112, de 11 de dezembro de 1990)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede."
+ },
+ {
+  "id": 1489,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lei-10887-2004/art-7",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10887-2004/art-7: O servidor ocupante de cargo efetivo que tenha completado as exigências para aposentadoria voluntária estabelecidas na alínea a do inciso III do § 1º do art. 40 da Constituição Federal, no § 5º do art. 2º ou no § 1º do art. 3º da Emenda Constitucional nº 41, de 19 de dezembro de 2003, e que opte por permanecer em atividade fará jus a abono de permanência equivalente ao valor da sua contribuição pr"
+  ],
+  "phrase": "alínea a do inciso III do § 1º do art. 40",
+  "target": "cf/art-40/par-1/inc-III/ali-a",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial"
+ },
+ {
+  "id": 1493,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10865-2004/art-8/par-12/inc-XIII",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10865-2004/art-8: As contribuições serão calculadas mediante aplicação, sobre a base de cálculo de que trata o art. 7º desta Lei, das alíquotas:",
+   "lei-10865-2004/art-8/par-12: Ficam reduzidas a 0 (zero) as alíquotas das contribuições, nas hipóteses de importação de:",
+   "lei-10865-2004/art-8/par-12/inc-XIII: preparações compostas não-alcoólicas, classificadas no código 2106.90.10 Ex 01 da Tipi, destinadas à elaboração de bebidas pelas pessoas jurídicas industriais dos produtos referidos no art. 58-A da Lei nº 10.833, de 29 de dezembro de 2003;"
+  ],
+  "phrase": "art. 58-A",
+  "target": "lei-10833-2003/art-58-A",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1497,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10865-2004/art-46/inc-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10865-2004/art-46: Produz efeitos a partir do 1º (primeiro) dia do 4º (quarto) mês subseqüente ao de publicação desta Lei o disposto:",
+   "lei-10865-2004/art-46/inc-I: nos arts. 1º, 12, 50 e art. 51, incisos II e IV, da Lei nº 10.833, de 29 de dezembro de 2003, com a redação dada pelo art. 21 desta Lei;"
+  ],
+  "phrase": "art. 51, incisos II e IV",
+  "target": "lei-10833-2003/art-51",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1498,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10865-2004/art-46/inc-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10865-2004/art-46: Produz efeitos a partir do 1º (primeiro) dia do 4º (quarto) mês subseqüente ao de publicação desta Lei o disposto:",
+   "lei-10865-2004/art-46/inc-I: nos arts. 1º, 12, 50 e art. 51, incisos II e IV, da Lei nº 10.833, de 29 de dezembro de 2003, com a redação dada pelo art. 21 desta Lei;"
+  ],
+  "phrase": "art. 51, incisos II e IV",
+  "target": "lei-10833-2003/art-51/inc-II",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1499,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lei-10865-2004/art-46/inc-I",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10865-2004/art-46: Produz efeitos a partir do 1º (primeiro) dia do 4º (quarto) mês subseqüente ao de publicação desta Lei o disposto:",
+   "lei-10865-2004/art-46/inc-I: nos arts. 1º, 12, 50 e art. 51, incisos II e IV, da Lei nº 10.833, de 29 de dezembro de 2003, com a redação dada pelo art. 21 desta Lei;"
+  ],
+  "phrase": "art. 51, incisos II e IV",
+  "target": "lei-10833-2003/art-51/inc-IV",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1518,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lc-61-1989/art-1/par-2",
+  "citing_act": "",
+  "citing_words": [
+   "lc-61-1989/art-1: A União entregará, do produto da arrecadação do Imposto sobre Produtos Industrializados - IPI, 10% (dez por cento) aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados, nos termos do inciso II e do § 2º do art. 159 da Constituição Federal.",
+   "lc-61-1989/art-1/par-2: Para os fins do inciso I do § 1º desta Lei Complementar, na hipótese de a operação interestadual anterior à exportação ter sido realizada ao abrigo de isenção, total ou parcial, do imposto de que trata a alínea b do inciso I do art. 155 da Constituição Federal, será considerada a unidade federada de origem, ou seja, aquela onde teve início a referida operação interestadual."
+  ],
+  "phrase": "alínea b do inciso I do art. 155",
+  "target": "cf/art-155/inc-I/ali-b",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete aos Estados e ao Distrito Federal instituir impostos sobre:"
+ },
+ {
+  "id": 1525,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lc-176-2020/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "lc-176-2020/art-4: Considera-se implementada a regra de cessação contida no § 2º do art. 91 do Ato das Disposições Constitucionais Transitórias (ADCT)."
+  ],
+  "phrase": "§ 2º do art. 91",
+  "target": "adct/art-91/par-2",
+  "target_act": "ADCT",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1526,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lc-176-2020/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "lc-176-2020/art-5: As transferências de recursos de que tratam os arts. 1º e 2º desta Lei Complementar estão condicionadas à renúncia pelo ente a eventuais direitos contra a União decorrentes do art. 91 do ADCT."
+  ],
+  "phrase": "art. 91",
+  "target": "adct/art-91",
+  "target_act": "ADCT",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1527,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "lc-176-2020/art-5/par-2",
+  "citing_act": "",
+  "citing_words": [
+   "lc-176-2020/art-5: As transferências de recursos de que tratam os arts. 1º e 2º desta Lei Complementar estão condicionadas à renúncia pelo ente a eventuais direitos contra a União decorrentes do art. 91 do ADCT.",
+   "lc-176-2020/art-5/par-2: O ente providenciará a juntada de cópia da declaração de renúncia à pretensão formulada em todas as ações judiciais ajuizadas contra a União que tenham como causa de pedir, direta ou indiretamente, a obrigação prevista no art. 91 do ADCT, a fim de que sejam extintas, com resolução de mérito, na forma da alínea c do inciso III do caput do art. 487 da Lei nº 13.105, de 16 de março de 2015 (Código de"
+  ],
+  "phrase": "art. 91",
+  "target": "adct/art-91",
+  "target_act": "ADCT",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1528,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-7085-1944/art-2",
+  "citing_act": "",
+  "citing_words": [
+   "dl-7085-1944/art-2: No caso de não observância do disposto no art. 90 da Consolidação das Leis do Trabalho, o Serviço de Estatística da Previdência e Trabalho poderá convocar as associações sindicais de grau superior para que apresentem, dentro do prazo de 15 dias, listas tríplices de vogais e suplentes, a serem indicados para a recomposição da respectiva Comissão de Salário Mínimo."
+  ],
+  "phrase": "art. 90",
+  "target": "dl-5452-1943/art-90",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1535,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-10833-2003/art-93/inc-IV",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10833-2003/art-93: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos, em relação:",
+   "lei-10833-2003/art-93/inc-IV: aos arts. 49 a 51 e 53 a 58 desta Lei, a partir do 1º dia do quarto mês subseqüente ao de sua publicação;"
+  ],
+  "phrase": "arts. 49 a 51 e 53 a 58",
+  "target": "lei-10833-2003/art-51",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1536,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lei-10833-2003/art-93/inc-IV",
+  "citing_act": "",
+  "citing_words": [
+   "lei-10833-2003/art-93: Esta Lei entra em vigor na data de sua publicação, produzindo efeitos, em relação:",
+   "lei-10833-2003/art-93/inc-IV: aos arts. 49 a 51 e 53 a 58 desta Lei, a partir do 1º dia do quarto mês subseqüente ao de sua publicação;"
+  ],
+  "phrase": "arts. 49 a 51 e 53 a 58",
+  "target": "lei-10833-2003/art-53",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1553,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "lc-63-1990/art-3/par-1/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lc-63-1990/art-3: 25% (vinte e cinco por cento) do produto da arrecadação do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação serão creditados, pelos Estados, aos respectivos Municípios, conforme os seguintes critérios:",
+   "lc-63-1990/art-3/par-1: O valor adicionado corresponderá, para cada Município:",
+   "lc-63-1990/art-3/par-1/inc-II: nas hipóteses de tributação simplificada a que se refere o parágrafo único do art. 146 da Constituição Federal, e, em outras situações, em que se dispensem os controles de entrada, considerar-se-á como valor adicionado o percentual de 32% (trinta e dois por cento) da receita bruta."
+  ],
+  "phrase": "parágrafo único do art. 146",
+  "target": "cf/art-146/par-unico",
+  "target_act": "Constituição Federal",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Cabe à lei complementar:"
+ },
+ {
+  "id": 1586,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-6887-1944/art-142/inc-I/ali-e",
+  "citing_act": "",
+  "citing_words": [
+   "dl-6887-1944/art-142: Ao Tribunal de Apelação do Distrito Federal, que tem também jurisdição nos Territórios, compete, por si ou suas Câmaras, de acôrdo com as regras fixadas para os julgamentos, no Decreto-lei nº 2.035, de 27 de fevereiro de 1940, e ulteriores alterações:",
+   "dl-6887-1944/art-142/inc-I: Processar e julgar:",
+   "dl-6887-1944/art-142/inc-I/ali-e: os conflitos de jurisdição entre as autoridades judiciárias e administrativas;"
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1587,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-6887-1944/art-142/inc-I/ali-e",
+  "citing_act": "",
+  "citing_words": [
+   "dl-6887-1944/art-142: Ao Tribunal de Apelação do Distrito Federal, que tem também jurisdição nos Territórios, compete, por si ou suas Câmaras, de acôrdo com as regras fixadas para os julgamentos, no Decreto-lei nº 2.035, de 27 de fevereiro de 1940, e ulteriores alterações:",
+   "dl-6887-1944/art-142/inc-I: Processar e julgar:",
+   "dl-6887-1944/art-142/inc-I/ali-e: os conflitos de jurisdição entre as autoridades judiciárias e administrativas;"
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1590,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-6887-1944/art-142/inc-I/ali-e",
+  "citing_act": "",
+  "citing_words": [
+   "dl-6887-1944/art-142: Ao Tribunal de Apelação do Distrito Federal, que tem também jurisdição nos Territórios, compete, por si ou suas Câmaras, de acôrdo com as regras fixadas para os julgamentos, no Decreto-lei nº 2.035, de 27 de fevereiro de 1940, e ulteriores alterações:",
+   "dl-6887-1944/art-142/inc-I: Processar e julgar:",
+   "dl-6887-1944/art-142/inc-I/ali-e: os conflitos de jurisdição entre as autoridades judiciárias e administrativas;"
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1591,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-6887-1944/art-142/inc-I/ali-e",
+  "citing_act": "",
+  "citing_words": [
+   "dl-6887-1944/art-142: Ao Tribunal de Apelação do Distrito Federal, que tem também jurisdição nos Territórios, compete, por si ou suas Câmaras, de acôrdo com as regras fixadas para os julgamentos, no Decreto-lei nº 2.035, de 27 de fevereiro de 1940, e ulteriores alterações:",
+   "dl-6887-1944/art-142/inc-I: Processar e julgar:",
+   "dl-6887-1944/art-142/inc-I/ali-e: os conflitos de jurisdição entre as autoridades judiciárias e administrativas;"
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1607,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-1877-1981/art-3/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1877-1981/art-3: A Gratificação de Atendimento e Habilitação Previdenciários não será considerada como base de cálculo para qualquer vantagem, nem será devida nos afastamentos decorrentes de requisição por qualquer setor, órgão ou entidade, ainda que tal requisição esteja prevista em lei.",
+   "dl-1877-1981/art-3/par-unico: Para os efeitos do disposto no art. 468, parágrafo único, da Consolidação das Leis do Trabalho, a gratificação equipara-se a função de confiança."
+  ],
+  "phrase": "art. 468, parágrafo único",
+  "target": "dl-5452-1943/art-468/par-unico",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Nos contratos individuais de trabalho só é lícita a alteração das respectivas condições por mútuo consentimento, e ainda assim desde que não resultem, direta ou indiretamente, prejuízos ao empregado, sob pena de nulidade da cláusula infringente desta garantia."
+ },
+ {
+  "id": 1611,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-2469-1988/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-2469-1988/art-1: Ficam excluídos de retenção de imposto de renda na fonte os ganhos de capital auferidos nas negociações com títulos e valores mobiliários e os rendimentos distribuídos aos fundos em condomínio, a que se refere o art. 50 da Lei n° 4.728, de 14 de julho de 1965, constituídos na forma prescrita pelo Conselho Monetário Nacional e mantidos com recursos provenientes de conversão de débitos externos bras"
+  ],
+  "phrase": "art. 50",
+  "target": "lei-4728-1965/art-50",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1612,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-2469-1988/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "dl-2469-1988/art-4: Fica isento de imposto de renda o ganho de capital auferido nas negociações com títulos e valores mobiliários pelos demais fundos em condomínio de que trata o art. 1º do Decreto-Lei nº 2.285, de 23 de junho de 1986, e pelas sociedades de investimento a que se refere o art. 49 da Lei nº 4.728, de 14 de julho de 1965, quando constituídos na forma prescrita pelo Conselho Monetário Nacional bem como o"
+  ],
+  "phrase": "art. 49",
+  "target": "lei-4728-1965/art-49",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1613,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-1434-1975/art-2/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1434-1975/art-2: Os recursos da reserva criada na forma do artigo 1º serão distribuídos de acordo com coeficientes individuais de participação, calculados pelo Tribunal de Contas da União, de acordo com os critérios fixados nos artigos 88 a 90 da Lei número 5.172, de 25 de outubro de 1966, sem prejuízo da participação desses Estados, nos termos da legislação em vigor, nos demais recursos do Fundo a que se refere e",
+   "dl-1434-1975/art-2/par-unico: Os coeficientes individuais, calculados na forma do item II do artigo 88 da Lei nº 5.172, de 25 de outubro de 1966, que for em iguais ou superiores a 10, serão reduzidos em 50%, para efeito da distribuição da reserva instituída por este Decreto-lei."
+  ],
+  "phrase": "artigo 88",
+  "target": "lei-5172-1966/art-88",
+  "target_act": "Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1627,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-2285-1986/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-2285-1986/art-1: O tratamento fiscal previsto nos artigos 2º, 4º, e 5º do Decreto-lei nº 1.986, de 28 de dezembro de 1982, aplica-se igualmente aos rendimentos e ganhos de capital dos fundos em condomínio, a que se refere o artigo 50 da Lei nº 4.728, de 14 de junho de 1965, e de que participem pessoas físicas ou jurídicas residentes ou domiciliadas no exterior, desde que atendidas as normas e condições fixadas pel"
+  ],
+  "phrase": "artigo 50",
+  "target": "lei-4728-1965/art-50",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1637,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1338-1974/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1338-1974/art-4: Para utilizar os benefícios fiscais a que se referem as alíneas a a n do artigo 2º, a pessoa física ficará obrigada a manter indisponível, pelo prazo de 2 (dois) anos consecutivos, o investimento incentivado, não importando, quanto ao papel que o represente, a data da emissão ou do vencimento, desde que ainda reste, se for o caso, quando do início da indisponibilidade ou da custódia, prazo igual o"
+  ],
+  "phrase": "alíneas a a n do artigo 2º",
+  "target": "dl-1338-1974/art-2/ali-a",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "wrong-level",
+  "broken_by": null,
+  "target_article_words": "As pessoas físicas poderão reduzir o imposto sobre a renda devido de acordo com a sua declaração em cada exercício, em montante equivalente aos valores que resultarem da aplicação dos percentuais abaixo especificados sobre as quantias que voluntária e efetivamente aplicarem, no ano-base, diretamente"
+ },
+ {
+  "id": 1638,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1338-1974/art-4",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1338-1974/art-4: Para utilizar os benefícios fiscais a que se referem as alíneas a a n do artigo 2º, a pessoa física ficará obrigada a manter indisponível, pelo prazo de 2 (dois) anos consecutivos, o investimento incentivado, não importando, quanto ao papel que o represente, a data da emissão ou do vencimento, desde que ainda reste, se for o caso, quando do início da indisponibilidade ou da custódia, prazo igual o"
+  ],
+  "phrase": "alíneas a a n do artigo 2º",
+  "target": "dl-1338-1974/art-2/ali-n",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "As pessoas físicas poderão reduzir o imposto sobre a renda devido de acordo com a sua declaração em cada exercício, em montante equivalente aos valores que resultarem da aplicação dos percentuais abaixo especificados sobre as quantias que voluntária e efetivamente aplicarem, no ano-base, diretamente"
+ },
+ {
+  "id": 1664,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-4219-1942/art-2/ali-f",
+  "citing_act": "",
+  "citing_words": [
+   "dl-4219-1942/art-2: Ficam acrescentados aos dispositivos seguintes do decreto-lei n. 2.035, de 27 de fevereiro de 1940:",
+   "dl-4219-1942/art-2/ali-f: os recursos, nos casos previstos no art. 557, parágrafo único, do Código de Processo Penal."
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1665,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-4219-1942/art-2/ali-f",
+  "citing_act": "",
+  "citing_words": [
+   "dl-4219-1942/art-2: Ficam acrescentados aos dispositivos seguintes do decreto-lei n. 2.035, de 27 de fevereiro de 1940:",
+   "dl-4219-1942/art-2/ali-f: os recursos, nos casos previstos no art. 557, parágrafo único, do Código de Processo Penal."
+  ],
+  "phrase": "art. 557, parágrafo único",
+  "target": "dl-3689-1941/art-557/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1694,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-214-2025/art-19/par-1/inc-II/ali-a",
+  "citing_act": "",
+  "citing_words": [
+   "lc-214-2025/art-19: Qualquer alteração na legislação federal que reduza ou eleve a arrecadação do IBS ou da CBS:",
+   "lc-214-2025/art-19/par-1: Para fins do disposto no caput deste artigo:",
+   "lc-214-2025/art-19/par-1/inc-II: não serão consideradas:",
+   "lc-214-2025/art-19/par-1/inc-II/ali-a: alterações na alíquota da CBS, nos termos do inciso I do caput e do § 2º do art. 14 desta Lei Complementar; e"
+  ],
+  "phrase": "§ 2º do art. 14",
+  "target": "lc-214-2025/art-14/par-2",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "As alíquotas da CBS e do IBS serão fixadas por lei específica do respectivo ente federativo, nos seguintes termos:"
+ },
+ {
+  "id": 1701,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lc-214-2025/art-149/par-2/inc-II",
+  "citing_act": "",
+  "citing_words": [
+   "lc-214-2025/art-149: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre a venda de automóveis de passageiros de fabricação nacional de, no mínimo, 4 (quatro) portas, inclusive a de acesso ao bagageiro, quando adquiridos por:",
+   "lc-214-2025/art-149/par-2: As reduções de alíquotas de que trata o caput deste artigo somente se aplicam:",
+   "lc-214-2025/art-149/par-2/inc-II: na hipótese do inciso II do caput deste artigo, a automóvel cujo preço de venda ao consumidor, incluídos os tributos incidentes caso não houvesse as reduções e não incluídos os custos necessários para a adaptação a que se refere o § 3º deste artigo, não seja superior a R$ 200.000,00 (duzentos mil reais), limitado o benefício ao valor da operação de até R$ 100.000,00 (cem mil reais)."
+  ],
+  "phrase": "§ 3º",
+  "target": "lc-214-2025/art-149/par-3",
+  "target_act": "",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": null,
+  "target_article_words": "Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre a venda de automóveis de passageiros de fabricação nacional de, no mínimo, 4 (quatro) portas, inclusive a de acesso ao bagageiro, quando adquiridos por:"
+ },
+ {
+  "id": 1702,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "lc-214-2025/art-252/par-7",
+  "citing_act": "",
+  "citing_words": [
+   "lc-214-2025/art-252: O IBS e a CBS incidem, nos termos deste Capítulo, sobre as seguintes operações com bens imóveis:",
+   "lc-214-2025/art-252/par-7: Aplica-se o disposto no § 4º do art. 57 desta Lei Complementar às operações de alienação, locação, cessão onerosa e arrendamento de bem imóvel de propriedade de pessoa física sujeita ao regime regular do IBS e da CBS que não estejam relacionadas ao desenvolvimento de sua atividade econômica."
+  ],
+  "phrase": "§ 4º do art. 57",
+  "target": "lc-214-2025/art-57/par-4",
+  "target_act": "",
+  "planalto_target": "inactive",
+  "kind": "revoked",
+  "broken_by": null,
+  "target_article_words": "Consideram-se de uso ou consumo pessoal:"
+ },
+ {
+  "id": 1703,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "lc-214-2025/art-341-F/par-2/inc-IV",
+  "citing_act": "",
+  "citing_words": [
+   "lc-214-2025/art-341-F: Aplica-se a multa de 75% (setenta e cinco por cento), nos casos de lançamento de ofício:",
+   "lc-214-2025/art-341-F/par-2: Para os efeitos do disposto neste artigo, consideram-se:",
+   "lc-214-2025/art-341-F/par-2/inc-IV: conluio: o ajuste doloso entre 2 (duas) ou mais pessoas naturais ou jurídicas, visando a qualquer dos efeitos referidos nos incisos I a III deste parágrafo;"
+  ],
+  "phrase": "incisos I a III",
+  "target": "lc-214-2025/art-341-F/par-2/inc-III",
+  "target_act": "",
+  "planalto_target": "inactive",
+  "kind": "vetoed",
+  "broken_by": null,
+  "target_article_words": "Aplica-se a multa de 75% (setenta e cinco por cento), nos casos de lançamento de ofício:"
+ },
+ {
+  "id": 1709,
+  "cls": "ref-not-in-repo",
+  "tier": "A",
+  "citing": "lc-214-2025/art-454/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "lc-214-2025/art-454: A partir de 1º de janeiro de 2027, as alíquotas do IPI ficam reduzidas a zero para produtos sujeitos a alíquota inferior a 6,5% (seis inteiros e cinco décimos por cento) prevista na Tabela de Incidência do Imposto sobre Produtos Industrializados - Tipi vigente em 31 de dezembro de 2023 e que tenham:",
+   "lc-214-2025/art-454/par-1: Serão beneficiados por crédito presumido de CBS, nos termos do inciso I do § 2º do art. 450 desta Lei Complementar os produtos:"
+  ],
+  "phrase": "inciso I do § 2º do art. 450",
+  "target": "lc-214-2025/art-450/par-2/inc-I",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1790,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-108-1967/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-108-1967/art-1: Fica elevado para 35% (trinta e cinco por cento) o limite de recolhimento a que se refere o inciso XIV do art. 4º da Lei nº 4.595, de 31 de dezembro de 1964."
+  ],
+  "phrase": "inciso XIV do art. 4º",
+  "target": "lei-4595-1964/art-4/inc-XIV",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete ao Conselho Monetário Nacional, segundo diretrizes estabelecidas pelo Presidente da República: (Vetado)"
+ },
+ {
+  "id": 1824,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-1986-1982/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1986-1982/art-1: As sociedades de investimento a que se refere o artigo 49 da Lei nº 4.728, de 14 de julho de 1965, de cujo capital social participem pessoas físicas ou jurídicas, residentes ou domiciliadas no exterior, farão jus à isenção do imposto de renda prevista no artigo 18 do Decreto-lei nº 1.338, de 23 de julho de 1974, se atenderem às normas e condições que forem fixadas pelo Conselho Monetário Nacional "
+  ],
+  "phrase": "artigo 49",
+  "target": "lei-4728-1965/art-49",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1829,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-1454-1976/art-6",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1454-1976/art-6: À aquisição de quotas de fundos em condomínio referidos nos artigos 49 e 50 da Lei nº 4.728, de 14 de julho de 1965, que tenham por objeto exclusivo a aplicação de seus recursos em carteira diversificada de títulos de renda fixa, não se aplica o benefício fiscal previsto na alínea b do artigo 2º do Decreto-Lei nº 1.338, de 23 de julho de 1974."
+  ],
+  "phrase": "artigos 49 e 50",
+  "target": "lei-4728-1965/art-49",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1830,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-1454-1976/art-6",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1454-1976/art-6: À aquisição de quotas de fundos em condomínio referidos nos artigos 49 e 50 da Lei nº 4.728, de 14 de julho de 1965, que tenham por objeto exclusivo a aplicação de seus recursos em carteira diversificada de títulos de renda fixa, não se aplica o benefício fiscal previsto na alínea b do artigo 2º do Decreto-Lei nº 1.338, de 23 de julho de 1974."
+  ],
+  "phrase": "artigos 49 e 50",
+  "target": "lei-4728-1965/art-50",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1833,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1001-1969/art-240/par-7",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1001-1969/art-240: Subtrair, para si ou para outrem, coisa alheia móvel:",
+   "dl-1001-1969/art-240/par-7: Aos casos previstos nos §§ 4º e 5º são aplicáveis as atenuações a que se referem os §§ 1º e 2º, e aos casos previstos nos §§ 6º e 6º-A é aplicável a atenuação referida no § 2º deste artigo."
+  ],
+  "phrase": "§§ 4º e 5º",
+  "target": "dl-1001-1969/art-240/par-4",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Subtrair, para si ou para outrem, coisa alheia móvel:"
+ },
+ {
+  "id": 1834,
+  "cls": "ref-to-inactive",
+  "tier": "A",
+  "citing": "dl-1001-1969/art-408",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1001-1969/art-408: Praticar qualquer dos crimes de violência carnal definidos nos arts. 232 e 233, em lugar de efetivas operações militares:"
+  ],
+  "phrase": "arts. 232 e 233",
+  "target": "dl-1001-1969/art-233",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1862,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-2072-1983/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-2072-1983/art-1: Os rendimentos auferidos pelos fundos em condomínio referidos no artigo 50 da Lei nº 4.728, de 14 de julho de 1965, e no Decreto-lei nº 157, de 10 de fevereiro de 1967, ficam sujeitos à incidência do imposto de renda na fonte, de acordo com a legislação aplicável a estes rendimentos quando percebidos por pessoas físicas."
+  ],
+  "phrase": "artigo 50",
+  "target": "lei-4728-1965/art-50",
+  "target_act": "Lei do Mercado de Capitais (Lei nº 4.728, de 14 de julho de 1965)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1867,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-1598-1977/art-38-B/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1598-1977/art-38-B: A remuneração, os encargos, as despesas e demais custos, ainda que contabilizados no patrimônio líquido, referentes a instrumentos de capital ou de dívida subordinada, emitidos pela pessoa jurídica, exceto na forma de ações, poderão ser excluídos na determinação do lucro real e da base de cálculo de Contribuição Social sobre o Lucro Líquido quando incorridos.",
+   "dl-1598-1977/art-38-B/par-1: No caso das entidades de que trata o § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, a remuneração e os encargos mencionados no caput poderão, para fins de determinação da base de cálculo das contribuições para o PIS/Pasep e Cofins, ser excluídos ou deduzidos como despesas de operações de intermediação financeira."
+  ],
+  "phrase": "§ 1º do art. 22",
+  "target": "lei-8212-1991/art-22/par-1",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "inactive",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 1874,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-78/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-78: A denúncia não será recebida pelo juiz:",
+   "dl-1002-1969/art-78/par-1: No caso da alínea a , o juiz antes de rejeitar a denúncia, mandará, em despacho fundamentado, remeter o processo ao órgão do Ministério Público para que, dentro do prazo de três dias, contados da data do recebimento dos autos, sejam preenchidos os requisitos que não o tenham sido."
+  ],
+  "phrase": "alínea a , o",
+  "target": "dl-1002-1969/art-78/par-1/ali-a",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "A denúncia não será recebida pelo juiz:"
+ },
+ {
+  "id": 1875,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-78/par-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-78: A denúncia não será recebida pelo juiz:",
+   "dl-1002-1969/art-78/par-1: No caso da alínea a , o juiz antes de rejeitar a denúncia, mandará, em despacho fundamentado, remeter o processo ao órgão do Ministério Público para que, dentro do prazo de três dias, contados da data do recebimento dos autos, sejam preenchidos os requisitos que não o tenham sido."
+  ],
+  "phrase": "alínea a , o",
+  "target": "dl-1002-1969/art-78/par-1/ali-",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "A denúncia não será recebida pelo juiz:"
+ },
+ {
+  "id": 1876,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-109/par-3",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-109: O desaforamento do processo poderá ocorrer:",
+   "dl-1002-1969/art-109/par-3: Nos casos das alíneas c e d , o Superior Tribunal Militar, antes da audiência ao procurador-geral ou a pedido deste, poderá ouvir autoridades a que se refere a alínea b ."
+  ],
+  "phrase": "alíneas c e d , o",
+  "target": "dl-1002-1969/art-109/par-1/ali-",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O desaforamento do processo poderá ocorrer:"
+ },
+ {
+  "id": 1877,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-287/ali-a",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-287: O prazo do edital será conforme o art. 277, nº V:",
+   "dl-1002-1969/art-287/ali-a: de cinco dias, nos casos das alíneas a e b ;"
+  ],
+  "phrase": "alíneas a e b",
+  "target": "dl-1002-1969/art-287/par-unico/ali-a",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O prazo do edital será conforme o art. 277, nº V:"
+ },
+ {
+  "id": 1878,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-287/ali-a",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-287: O prazo do edital será conforme o art. 277, nº V:",
+   "dl-1002-1969/art-287/ali-a: de cinco dias, nos casos das alíneas a e b ;"
+  ],
+  "phrase": "alíneas a e b",
+  "target": "dl-1002-1969/art-287/par-unico/ali-b",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O prazo do edital será conforme o art. 277, nº V:"
+ },
+ {
+  "id": 1879,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-287/ali-b",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-287: O prazo do edital será conforme o art. 277, nº V:",
+   "dl-1002-1969/art-287/ali-b: de quinze dias, no caso da alínea c ;"
+  ],
+  "phrase": "alínea c",
+  "target": "dl-1002-1969/art-287/par-unico/ali-c",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O prazo do edital será conforme o art. 277, nº V:"
+ },
+ {
+  "id": 1880,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-287/ali-c",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-287: O prazo do edital será conforme o art. 277, nº V:",
+   "dl-1002-1969/art-287/ali-c: de vinte dias, no caso da alínea d ;"
+  ],
+  "phrase": "alínea d",
+  "target": "dl-1002-1969/art-287/par-unico/ali-d",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O prazo do edital será conforme o art. 277, nº V:"
+ },
+ {
+  "id": 1881,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-287/ali-d",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-287: O prazo do edital será conforme o art. 277, nº V:",
+   "dl-1002-1969/art-287/ali-d: de vinte a noventa dias, no caso da alínea e ."
+  ],
+  "phrase": "alínea e",
+  "target": "dl-1002-1969/art-287/par-unico/ali-e",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O prazo do edital será conforme o art. 277, nº V:"
+ },
+ {
+  "id": 1882,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1002-1969/art-287/par-unico",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1002-1969/art-287: O prazo do edital será conforme o art. 277, nº V:",
+   "dl-1002-1969/art-287/par-unico: No caso da alínea a , deste artigo, bastará publicar o edital uma só vez."
+  ],
+  "phrase": "alínea a",
+  "target": "dl-1002-1969/art-287/par-unico/ali-a",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "O prazo do edital será conforme o art. 277, nº V:"
+ },
+ {
+  "id": 1888,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-1085-1970/art-1",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1085-1970/art-1: O inciso XIV, do artigo 4º, da Lei nº 4.595, de 31 de dezembro de 1964, alterado pelo Decreto-lei nº 108, de 17.1.67, passa a vigorar com a seguinte redação"
+  ],
+  "phrase": "inciso XIV, do artigo 4º",
+  "target": "lei-4595-1964/art-4/inc-XIV",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete ao Conselho Monetário Nacional, segundo diretrizes estabelecidas pelo Presidente da República: (Vetado)"
+ },
+ {
+  "id": 1937,
+  "cls": "ref-to-inactive",
+  "tier": "B",
+  "citing": "dl-1687-1979/art-5",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1687-1979/art-5: As multas previstas nos artigos 80 e 81 da Lei nº 4.502, de 30 de novembro de 1964, com a redação dada pelo artigo 2º, alterações 22ª e 23ª, do Decreto-lei nº 34, de 18 de novembro de 1966, serão reduzidas para 5% (cinco por cento), se o débito relativo ao imposto sobre produtos industrializados houver sido declarado em documento instituído pela Secretaria da Receita Federal ou por outra forma con"
+  ],
+  "phrase": "artigos 80 e 81",
+  "target": "lei-4502-1964/art-81",
+  "target_act": "",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": ""
+ },
+ {
+  "id": 1951,
+  "cls": "dangling-ref",
+  "tier": "B",
+  "citing": "dl-3931-1941/art-6/par-1/ali-d",
+  "citing_act": "",
+  "citing_words": [
+   "dl-3931-1941/art-6: As ações penais, em que já se tenha iniciado a produção de prova testemunhal, prosseguirão, até a sentença de primeira instância, com o rito estabelecido na lei anterior.",
+   "dl-3931-1941/art-6/par-1: Nos processos cujo julgamento, segundo a lei anterior, competia ao juri e, pelo Código de Processo Penal, cabe a juiz singular:",
+   "dl-3931-1941/art-6/par-1/ali-d: se, havendo sentença de impronúncia, esta passar em julgado, só poderá ser instaurado o processo no caso do art. 409, parágrafo único, do Código de Processo Penal;"
+  ],
+  "phrase": "art. 409, parágrafo único",
+  "target": "dl-3689-1941/art-409/par-unico",
+  "target_act": "Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941)",
+  "planalto_target": "absent",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Apresentada a defesa, o juiz ouvirá o Ministério Público ou o querelante sobre preliminares e documentos, em 5 (cinco) dias."
+ },
+ {
+  "id": 1975,
+  "cls": "dangling-ref",
+  "tier": "A",
+  "citing": "dl-1-1965/art-6",
+  "citing_act": "",
+  "citing_words": [
+   "dl-1-1965/art-6: O Conselho Monetário Nacional, por um período de doze (12) meses, a contar da publicação dêste decreto-lei, é autorizado a elevar até 35% (trinta e cinco por cento) a percentagem a que se refere o art. 4º, inciso XIV, da Lei nº 4.595, de 31 de dezembro de 1964, para os bancos que não observarem o disposto no art. 5º."
+  ],
+  "phrase": "art. 4º, inciso XIV",
+  "target": "lei-4595-1964/art-4/inc-XIV",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "absent",
+  "kind": "absent",
+  "broken_by": null,
+  "target_article_words": "Compete ao Conselho Monetário Nacional, segundo diretrizes estabelecidas pelo Presidente da República: (Vetado)"
+ },
+ {
+  "id": 1993,
+  "cls": "duplicate-designation",
+  "tier": "A",
+  "citing": "lei-8212-1991/art-22/inc-I",
+  "citing_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "citing_words": [
+   "lei-8212-1991/art-22: A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da comercialização da produção, em substituição às previstas nos incisos I e II do art. 22 desta Lei, é",
+   "lei-8212-1991/art-22/inc-I: dois vírgula cinco por cento destinados à Seguridade Social;"
+  ],
+  "phrase": "federal/codigos-e-estatutos/lei-de-custeio-da-seguridade-social/art-022.md:2",
+  "target": "lei-8212-1991/art-22/inc-I",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "dup",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 1994,
+  "cls": "duplicate-designation",
+  "tier": "A",
+  "citing": "lei-8212-1991/art-22/inc-II",
+  "citing_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "citing_words": [
+   "lei-8212-1991/art-22: A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da comercialização da produção, em substituição às previstas nos incisos I e II do art. 22 desta Lei, é",
+   "lei-8212-1991/art-22/inc-II: zero vírgula um por cento para o financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991, e daqueles concedidos em razão do grau de incidência de incapacidade para o trabalho decorrente dos riscos ambientais da atividade."
+  ],
+  "phrase": "federal/codigos-e-estatutos/lei-de-custeio-da-seguridade-social/art-022.md:3",
+  "target": "lei-8212-1991/art-22/inc-II",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "dup",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 2000,
+  "cls": "duplicate-designation",
+  "tier": "A",
+  "citing": "lei-8212-1991/art-22/par-7",
+  "citing_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "citing_words": [
+   "lei-8212-1991/art-22: A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da comercialização da produção, em substituição às previstas nos incisos I e II do art. 22 desta Lei, é",
+   "lei-8212-1991/art-22/par-7: Aplica-se o disposto no § 6º ainda que a pessoa jurídica comercialize resíduos vegetais ou sobras ou partes da produção, desde que a receita bruta decorrente dessa comercialização represente menos de um por cento de sua receita bruta proveniente da comercialização da produção."
+  ],
+  "phrase": "federal/codigos-e-estatutos/lei-de-custeio-da-seguridade-social/art-022.md:13",
+  "target": "lei-8212-1991/art-22/par-7",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "dup",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da "
+ },
+ {
+  "id": 2004,
+  "cls": "duplicate-designation",
+  "tier": "A",
+  "citing": "lei-8212-1991/art-25/par-3",
+  "citing_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "citing_words": [
+   "lei-8212-1991/art-25: A. Equipara-se ao empregador rural pessoa física o consórcio simplificado de produtores rurais, formado pela união de produtores rurais pessoas físicas, que outorgar a um deles poderes para contratar, gerir e demitir trabalhadores para prestação de serviços, exclusivamente, aos seus integrantes, mediante documento registrado em cartório de títulos e documentos.",
+   "lei-8212-1991/art-25/par-3: Os produtores rurais integrantes do consórcio de que trata o caput serão responsáveis solidários em relação às obrigações previdenciárias."
+  ],
+  "phrase": "federal/codigos-e-estatutos/lei-de-custeio-da-seguridade-social/art-025.md:6",
+  "target": "lei-8212-1991/art-25/par-3",
+  "target_act": "Lei Orgânica da Seguridade Social - custeio (Lei nº 8.212, de 24 de julho de 1991)",
+  "planalto_target": "dup",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "A. Equipara-se ao empregador rural pessoa física o consórcio simplificado de produtores rurais, formado pela união de produtores rurais pessoas físicas, que outorgar a um deles poderes para contratar, gerir e demitir trabalhadores para prestação de serviços, exclusivamente, aos seus integrantes, med"
+ },
+ {
+  "id": 2648,
+  "cls": "unbalanced-parentheses",
+  "tier": "A",
+  "citing": "lei-4591-1964/art-44/par-1",
+  "citing_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4591-1964/art-44: Após a concessão do habite-se pela autoridade administrativa, incumbe ao incorporador a averbação da construção em correspondência às frações ideais discriminadas na matrícula do terreno, respondendo perante os adquirentes pelas perdas e danos que resultem da demora no cumprimento dessa obrigação.",
+   "lei-4591-1964/art-44/par-1: Se o incorporador não requerer a averbação ((VETADO) o construtor requerê-la-á (VETADO) sob pena de ficar solidàriamente responsável com o incorporador perante os adquirentes."
+  ],
+  "phrase": "depth 1, lowest 0",
+  "target": "lei-4591-1964/art-44/par-1",
+  "target_act": "Lei de Condomínios e Incorporações (Lei nº 4.591, de 16 de dezembro de 1964)",
+  "planalto_target": "depth 1, low 0",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Após a concessão do habite-se pela autoridade administrativa, incumbe ao incorporador a averbação da construção em correspondência às frações ideais discriminadas na matrícula do terreno, respondendo perante os adquirentes pelas perdas e danos que resultem da demora no cumprimento dessa obrigação."
+ },
+ {
+  "id": 2649,
+  "cls": "unbalanced-parentheses",
+  "tier": "A",
+  "citing": "lei-4595-1964/art-10/inc-I",
+  "citing_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "citing_words": [
+   "lei-4595-1964/art-10: Compete privativamente ao Banco Central da República do Brasil:",
+   "lei-4595-1964/art-10/inc-I: Emitir moeda-papel e moeda metálica, nas condições e limites autorizados pelo Conselho Monetário Nacional (Vetado))."
+  ],
+  "phrase": "depth -1, lowest -1",
+  "target": "lei-4595-1964/art-10/inc-I",
+  "target_act": "Lei do Sistema Financeiro Nacional (Lei nº 4.595, de 31 de dezembro de 1964)",
+  "planalto_target": "depth -1, low -1",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "Compete privativamente ao Banco Central da República do Brasil:"
+ },
+ {
+  "id": 2708,
+  "cls": "unbalanced-parentheses",
+  "tier": "A",
+  "citing": "dl-5452-1943/art-544/inc-IV",
+  "citing_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "citing_words": [
+   "dl-5452-1943/art-544: É livre a associação profissional ou sindical, mas ao empregado sindicalizado é assegurada, em igualdade de condições, preferência:",
+   "dl-5452-1943/art-544/inc-IV: nos loteamentos urbanos ou rurais, promovidos pela União, por seus órgãos de administração direta ou indireta ou sociedades de economia mista;)"
+  ],
+  "phrase": "depth -1, lowest -1",
+  "target": "dl-5452-1943/art-544/inc-IV",
+  "target_act": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452, de 1º de maio de 1943)",
+  "planalto_target": "depth -1, low -1",
+  "kind": null,
+  "broken_by": null,
+  "target_article_words": "É livre a associação profissional ou sindical, mas ao empregado sindicalizado é assegurada, em igualdade de condições, preferência:"
+ }
+]

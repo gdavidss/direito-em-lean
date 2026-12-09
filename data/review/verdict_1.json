@@ -1,0 +1,402 @@
+[
+ {
+  "id": 502,
+  "verdict": "misread",
+  "reason": "CF art. 153 § 5º incisos I and II exist and are in force; the target was flagged only because the corpus lacks those incisos."
+ },
+ {
+  "id": 503,
+  "verdict": "intended",
+  "reason": "1989 income-tax rule tied to the Lei 7.713 regime of its time; the citing rule is spent."
+ },
+ {
+  "id": 505,
+  "verdict": "intended",
+  "reason": "One-time creation of TRT judge posts in 1989 under the original wording of CF art. 115; spent."
+ },
+ {
+  "id": 509,
+  "verdict": "intended",
+  "reason": "1989 income-tax rule tied to the Lei 7.713 regime of its time; the citing rule is spent."
+ },
+ {
+  "id": 511,
+  "verdict": "intended",
+  "reason": "1989 income-tax rule tied to the Lei 7.713 regime of its time; the citing rule is spent."
+ },
+ {
+  "id": 518,
+  "verdict": "intended",
+  "reason": "1989 transitional income-tax rule referring to the Lei 7.713 exemption as then in force."
+ },
+ {
+  "id": 519,
+  "verdict": "intended",
+  "reason": "1989 rule on taxing fund income from Feb 1989, long superseded; cites the fund regime of its time."
+ },
+ {
+  "id": 525,
+  "verdict": "intended",
+  "reason": "LDO for fiscal year 1990 citing the original constitutional text; spent budget-guidelines law."
+ },
+ {
+  "id": 526,
+  "verdict": "intended",
+  "reason": "LDO for fiscal year 1990 citing the original constitutional text; spent budget-guidelines law."
+ },
+ {
+  "id": 532,
+  "verdict": "intended",
+  "reason": "Transition rule for Inamps staff that counts periods for incorporation benefits under the law in force at the time."
+ },
+ {
+  "id": 533,
+  "verdict": "intended",
+  "reason": "One-off 1993 installment program (Feb to Jul 1993) using the Lei 8.212 art. 38 conditions then in force."
+ },
+ {
+  "id": 534,
+  "verdict": "intended",
+  "reason": "One-off 1993 installment program (Feb to Jul 1993) using the Lei 8.212 art. 38 conditions then in force."
+ },
+ {
+  "id": 535,
+  "verdict": "intended",
+  "reason": "One-off 1993 installment program (Feb to Jul 1993) using the Lei 8.212 art. 38 conditions then in force."
+ },
+ {
+  "id": 564,
+  "verdict": "intended",
+  "reason": "1960 Federal District judiciary-organization law superseded by later organization laws; cites the 1941 CPP text of its time."
+ },
+ {
+  "id": 565,
+  "verdict": "intended",
+  "reason": "1960 Federal District judiciary-organization law superseded by later organization laws; cites the 1941 CPP text of its time."
+ },
+ {
+  "id": 579,
+  "verdict": "intended",
+  "reason": "Rule on cumulating incorporated advantages refers to the Lei 8.112 art. 62 regime in force when they were incorporated."
+ },
+ {
+  "id": 587,
+  "verdict": "intended",
+  "reason": "One-off 1994 installment programs using the Lei 8.212 art. 38 conditions then in force."
+ },
+ {
+  "id": 588,
+  "verdict": "real",
+  "reason": "Lei 8.870 art. 25-A § 3 (still operative) cites Lei 8.212 art. 25 § 9, which is vetoed."
+ },
+ {
+  "id": 589,
+  "verdict": "real",
+  "reason": "Lei 8.870 art. 25-A § 3 (still operative) cites Lei 8.212 art. 25 § 9, which is vetoed."
+ },
+ {
+  "id": 632,
+  "verdict": "intended",
+  "reason": "An amending act's provision that inserted paragraphs into CLT art. 86; its effect is exhausted."
+ },
+ {
+  "id": 649,
+  "verdict": "misread",
+  "reason": "The parser merged Lei 8.212 art. 22 with art. 22-A; art. 22 § 1 (financial institutions) is in force and only art. 22-A § 1 was vetoed."
+ },
+ {
+  "id": 651,
+  "verdict": "intended",
+  "reason": "One-off 1995 installment window (180 days after publication) using the Lei 8.212 rules then in force."
+ },
+ {
+  "id": 652,
+  "verdict": "intended",
+  "reason": "One-off 1995 installment window (180 days after publication) using the Lei 8.212 rules then in force."
+ },
+ {
+  "id": 653,
+  "verdict": "intended",
+  "reason": "One-off 1995 installment window (180 days after publication) using the Lei 8.212 rules then in force."
+ },
+ {
+  "id": 654,
+  "verdict": "intended",
+  "reason": "One-off 1995 installment window (180 days after publication) using the Lei 8.212 rules then in force."
+ },
+ {
+  "id": 655,
+  "verdict": "intended",
+  "reason": "One-off 1995 installment window (180 days after publication) using the Lei 8.212 rules then in force."
+ },
+ {
+  "id": 656,
+  "verdict": "intended",
+  "reason": "One-off 1995 installment window (180 days after publication) using the Lei 8.212 rules then in force."
+ },
+ {
+  "id": 657,
+  "verdict": "intended",
+  "reason": "One-off 1995 installment window (180 days after publication) using the Lei 8.212 rules then in force."
+ },
+ {
+  "id": 659,
+  "verdict": "real",
+  "reason": "Lei 9.131 art. 7-C is still operative and requires compliance with Lei 8.212 art. 55, which was revoked."
+ },
+ {
+  "id": 672,
+  "verdict": "intended",
+  "reason": "1996 tax table superseded by later tables; it refers to the Lei 7.713 articles of its time."
+ },
+ {
+  "id": 684,
+  "verdict": "intended",
+  "reason": "The 1966 citing rule itself extinguishes the fee in Lei 4.595 art. 16 § 1, so the reference to dead text is the point."
+ },
+ {
+  "id": 691,
+  "verdict": "intended",
+  "reason": "The citing rule extinguishes the fees created by those CLT provisions, so pointing at repealed text is deliberate."
+ },
+ {
+  "id": 692,
+  "verdict": "intended",
+  "reason": "The citing rule extinguishes the fees created by those CLT provisions, so pointing at repealed text is deliberate."
+ },
+ {
+  "id": 693,
+  "verdict": "intended",
+  "reason": "The citing rule extinguishes the fees created by those CLT provisions, so pointing at repealed text is deliberate."
+ },
+ {
+  "id": 694,
+  "verdict": "intended",
+  "reason": "The citing rule extinguishes the fees created by those CLT provisions, so pointing at repealed text is deliberate."
+ },
+ {
+  "id": 705,
+  "verdict": "intended",
+  "reason": "LDO for fiscal year 1993 citing the provisions in force then; spent budget-guidelines law."
+ },
+ {
+  "id": 706,
+  "verdict": "intended",
+  "reason": "LDO for fiscal year 1993 citing the provisions in force then; spent budget-guidelines law."
+ },
+ {
+  "id": 718,
+  "verdict": "intended",
+  "reason": "One-off rule on the effects of MP 304/1992 under the original wording of CF art. 62."
+ },
+ {
+  "id": 722,
+  "verdict": "intended",
+  "reason": "1992 rule on appointing classist judges, an office abolished by EC 24/1999; spent."
+ },
+ {
+  "id": 723,
+  "verdict": "intended",
+  "reason": "1992 rule on appointing classist judges, an office abolished by EC 24/1999; spent."
+ },
+ {
+  "id": 729,
+  "verdict": "real",
+  "reason": "Lei 11.798 art. 1 is operative and cites CF art. 105 parágrafo único II, which EC 125/2022 renumbered as § 1º."
+ },
+ {
+  "id": 731,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 732,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 733,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 734,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 735,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 736,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 737,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 738,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 740,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 741,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 760,
+  "verdict": "real",
+  "reason": "Lei 10.260 art. 19 is operative and still defines eligible institutions by Lei 8.212 art. 55, which was revoked."
+ },
+ {
+  "id": 768,
+  "verdict": "intended",
+  "reason": "Lists advantages already incorporated under the repealed Lei 8.112 articles; it deliberately names the old legal basis."
+ },
+ {
+  "id": 777,
+  "verdict": "intended",
+  "reason": "Penalty clause of a one-off 2007 rural-debt subsidy program; it refers to the sanction regime then in force."
+ },
+ {
+  "id": 778,
+  "verdict": "misread",
+  "reason": "The parser merged Lei 8.212 art. 22 with art. 22-A; art. 22 § 1 (financial institutions) is in force and only art. 22-A § 1 was vetoed."
+ },
+ {
+  "id": 786,
+  "verdict": "intended",
+  "reason": "The text deliberately names provisions it says the STF declared unconstitutional, in order to settle past debts."
+ },
+ {
+  "id": 787,
+  "verdict": "intended",
+  "reason": "The text deliberately names provisions it says the STF declared unconstitutional, in order to settle past debts."
+ },
+ {
+  "id": 788,
+  "verdict": "intended",
+  "reason": "The text deliberately names provisions it says the STF declared unconstitutional, in order to settle past debts."
+ },
+ {
+  "id": 792,
+  "verdict": "real",
+  "reason": "CF art. 29 XIV still cites art. 28 parágrafo único, which EC 19/1998 renumbered as § 1º."
+ },
+ {
+  "id": 793,
+  "verdict": "real",
+  "reason": "CF art. 96 I e still cites art. 169 parágrafo único, which EC 19/1998 renumbered as § 1º."
+ },
+ {
+  "id": 794,
+  "verdict": "intended",
+  "reason": "ADCT one-time option for public defenders in office in 1987 under the original art. 134."
+ },
+ {
+  "id": 795,
+  "verdict": "intended",
+  "reason": "ADCT transitional provision from the 1988 tax-system transition citing the original art. 192 § 2."
+ },
+ {
+  "id": 798,
+  "verdict": "real",
+  "reason": "ADCT art. 107-A § 6 is in force until the end of 2026 and still refers to the limits of ADCT art. 107, which was revoked."
+ },
+ {
+  "id": 808,
+  "verdict": "real",
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked."
+ },
+ {
+  "id": 809,
+  "verdict": "real",
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked."
+ },
+ {
+  "id": 810,
+  "verdict": "real",
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked."
+ },
+ {
+  "id": 811,
+  "verdict": "real",
+  "reason": "CLT art. 413 parágrafo único is in force and still applies CLT arts. 375, 376 parágrafo único, 378 and 384, all revoked."
+ },
+ {
+  "id": 813,
+  "verdict": "misread",
+  "reason": "'alínea a' refers to alínea a of the art. 515 caput, not to the parágrafo único."
+ },
+ {
+  "id": 814,
+  "verdict": "real",
+  "reason": "CLT art. 555 b, still in the text, cites art. 536, which DL 229/1967 revoked."
+ },
+ {
+  "id": 817,
+  "verdict": "misread",
+  "reason": "The parágrafo único is embedded in the caput text, a parsing artifact rather than a reference."
+ },
+ {
+  "id": 830,
+  "verdict": "misread",
+  "reason": "The range 'arts. 204 a 214' still contains live art. 205; the dead endpoints alone do not make the reference dangling."
+ },
+ {
+  "id": 831,
+  "verdict": "misread",
+  "reason": "The range 'arts. 204 a 214' still contains live art. 205; the dead endpoints alone do not make the reference dangling."
+ },
+ {
+  "id": 832,
+  "verdict": "misread",
+  "reason": "The range 'artigos 72 a 85' still starts at live art. 72; the parser keyed on the missing endpoint."
+ },
+ {
+  "id": 834,
+  "verdict": "real",
+  "reason": "CBA art. 112 I is operative and cites art. 75, which no longer exists."
+ },
+ {
+  "id": 835,
+  "verdict": "real",
+  "reason": "CBA art. 115 V is operative and cites art. 190, which no longer exists."
+ },
+ {
+  "id": 836,
+  "verdict": "real",
+  "reason": "The operative CBA provision cites art. 73 III, which no longer exists."
+ },
+ {
+  "id": 837,
+  "verdict": "real",
+  "reason": "The operative CBA provision cites art. 73 III, which no longer exists."
+ },
+ {
+  "id": 838,
+  "verdict": "real",
+  "reason": "CBA art. 145 II is operative and cites art. 189 I and II, which no longer exist."
+ },
+ {
+  "id": 839,
+  "verdict": "real",
+  "reason": "CBA art. 145 II is operative and cites art. 189 I and II, which no longer exist."
+ },
+ {
+  "id": 840,
+  "verdict": "real",
+  "reason": "CBA art. 145 II is operative and cites art. 189 I and II, which no longer exist."
+ }
+]
